@@ -3,75 +3,75 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7297.49,
-      "change": 114.71,
-      "change_pct": 1.6,
+      "price": 7344.73,
+      "change": 47.24,
+      "change_pct": 0.65,
       "trend_5d": "up"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ",
-      "price": 24129.5,
-      "change": 543.7,
-      "change_pct": 2.31,
+      "price": 24479.21,
+      "change": 349.71,
+      "change_pct": 1.45,
       "trend_5d": "up"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 50774.94,
-      "change": 591.99,
-      "change_pct": 1.18,
+      "price": 50823.73,
+      "change": 48.79,
+      "change_pct": 0.1,
       "trend_5d": "up"
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "price": 23.81,
-      "change": -2.99,
-      "change_pct": -11.16,
+      "price": 21.18,
+      "change": -0.78,
+      "change_pct": -3.55,
       "trend_5d": "down"
     },
     {
       "ticker": "^TNX",
       "name": "US 10yr Yield",
-      "price": 4.94,
-      "change": 0.09,
-      "change_pct": 1.86,
-      "trend_5d": "up"
+      "price": 4.92,
+      "change": -0.02,
+      "change_pct": -0.41,
+      "trend_5d": "flat"
     }
   ],
   "asia_markets": [
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 59396.08,
-      "change": 684.97,
-      "change_pct": 1.17,
+      "price": 60355.85,
+      "change": 285.1,
+      "change_pct": 0.47,
       "trend_5d": "up"
     },
     {
       "ticker": "^HSI",
       "name": "Hang Seng",
-      "price": 22749.16,
-      "change": 54.39,
-      "change_pct": 0.24,
+      "price": 22800.89,
+      "change": -101.54,
+      "change_pct": -0.44,
       "trend_5d": "up"
     },
     {
       "ticker": "000001.SS",
       "name": "Shanghai Composite",
-      "price": 3607.73,
-      "change": 1.24,
-      "change_pct": 0.03,
+      "price": 3653.22,
+      "change": -21.27,
+      "change_pct": -0.58,
       "trend_5d": "up"
     },
     {
       "ticker": "^KS11",
       "name": "KOSPI",
-      "price": 5078.72,
-      "change": 163.04,
-      "change_pct": 3.32,
+      "price": 5284.58,
+      "change": 63.41,
+      "change_pct": 1.21,
       "trend_5d": "up"
     }
   ],
@@ -80,14 +80,10 @@
       "coin_id": "bitcoin",
       "name": "Bitcoin",
       "symbol": "BTC",
-      "current_price": 90350,
-      "change_24h_pct": 1.46,
-      "yoy_change_pct": -34.57,
+      "current_price": 91877,
+      "change_24h_pct": 2.6,
+      "yoy_change_pct": -29.61,
       "history": [
-        {
-          "date": "2025-12-01",
-          "price": 138089.67
-        },
         {
           "date": "2025-12-02",
           "price": 131289.63
@@ -1545,8 +1541,12 @@
           "price": 90205.9
         },
         {
-          "date": "2026-11-30",
-          "price": 90350.9
+          "date": "2026-12-01",
+          "price": 90046.38
+        },
+        {
+          "date": "2026-12-01",
+          "price": 92418.43
         }
       ]
     },
@@ -1554,14 +1554,10 @@
       "coin_id": "ethereum",
       "name": "Ethereum",
       "symbol": "ETH",
-      "current_price": 2496.52,
-      "change_24h_pct": 1.15,
-      "yoy_change_pct": -45.39,
+      "current_price": 2566.22,
+      "change_24h_pct": 2.82,
+      "yoy_change_pct": -39.31,
       "history": [
-        {
-          "date": "2025-12-01",
-          "price": 4570.59
-        },
         {
           "date": "2025-12-02",
           "price": 4254.53
@@ -3019,8 +3015,12 @@
           "price": 2489.49
         },
         {
-          "date": "2026-11-30",
-          "price": 2495.83
+          "date": "2026-12-01",
+          "price": 2515.58
+        },
+        {
+          "date": "2026-12-01",
+          "price": 2582.03
         }
       ]
     }
@@ -3029,9 +3029,9 @@
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.6641,
-      "change_pct": 0.0823,
-      "yoy_change_pct": 1.38,
+      "current_rate": 0.6655,
+      "change_pct": 0.1118,
+      "yoy_change_pct": 1.58,
       "history": [
         {
           "date": "2025-12-01",
@@ -4067,16 +4067,20 @@
         },
         {
           "date": "2026-11-30",
-          "rate": 0.6641
+          "rate": 0.6648
+        },
+        {
+          "date": "2026-12-01",
+          "rate": 0.6655
         }
       ]
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.546,
-      "change_pct": -0.2015,
-      "yoy_change_pct": -4.82,
+      "current_rate": 0.5445,
+      "change_pct": -0.3066,
+      "yoy_change_pct": -5.07,
       "history": [
         {
           "date": "2025-12-01",
@@ -5112,16 +5116,20 @@
         },
         {
           "date": "2026-11-30",
-          "rate": 0.546
+          "rate": 0.5462
+        },
+        {
+          "date": "2026-12-01",
+          "rate": 0.5445
         }
       ]
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.2167,
-      "change_pct": 0.3034,
-      "yoy_change_pct": 6.53,
+      "current_rate": 1.222,
+      "change_pct": 0.4141,
+      "yoy_change_pct": 7.0,
       "history": [
         {
           "date": "2025-12-01",
@@ -6157,15 +6165,19 @@
         },
         {
           "date": "2026-11-30",
-          "rate": 1.2167
+          "rate": 1.217
+        },
+        {
+          "date": "2026-12-01",
+          "rate": 1.222
         }
       ]
     }
   ],
   "world_news": [
     {
-      "headline": "Jess Wilson sworn in as Victoria\u2019s 51st premier after historic election victory",
-      "summary": "<p>Liberal leader becomes state\u2019s first popularly elected female premier, with the Nationals\u2019 Danny O\u2019Brien sworn in as deputy</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Live votes tracker, map and seat counts</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/oct/31/who-is-jess-wilson-mp-victoria-election-2026-liberal-leader-profile-interview-ntwnfb\">Jess Wilson</a> has been officially sworn in as Victoria\u2019s 51st premier at a ceremony at Government House.</p><p>The swearing-in ceremony, conducted by the governor, Margaret Gardner, on Monday morning, follows the Coalition\u2019s emphatic victory at Saturday\u2019s state election.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics\">Continue reading...</a>",
+      "headline": "Estonia closes land border with Russia; Zelenskyy says Kyiv and other Ukrainian cities braced for attack \u2013 Europe live",
+      "summary": "<p>Kremlin promises \u2018political and diplomatic measures\u2019 against Estonia as border closes for six months</p><p>The Reuters news agency has reported multiple explosions heard in the centre of Kyiv in a snap update.</p><p><a href=\"https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates?page=with%3Ablock-6b0e78b28f088c275530fbff#block-6b0e78b28f088c275530fbff\">In an earlier post</a>, we mentioned that the Ukrainian president, Volodymyr Zelenskyy, had warned \u200cof a possible Russian \u200bmissile strike \u2060targeting Kyiv \u200band other \u200bcities this morning. More details soon \u2026</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6175,8 +6187,8 @@
       ]
     },
     {
-      "headline": "ICE agent drags man out of shop, sprays people trying to intervene",
-      "summary": "A federal immigration agent was filmed violently dragging a man out of a grocery store in Lamont, California.",
+      "headline": "Nvidia\u2019s Jensen Huang to appear before US Congress: What to expect",
+      "summary": "The influential tech CEO is likely to be grilled on potential Chinese access to his firm&#039;s technology.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6186,19 +6198,19 @@
       ]
     },
     {
-      "headline": "\u2018At least give us some evidence\u2019: family heartbroken as Macau jails one of its few major pro-democracy figures",
-      "summary": "<p>EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region</p><p>Shortly after the Macau police took him from his home last summer, Au Kam San called his daughter to remind her to take her mother to a hospital appointment that week. \u201cI think I\u2019m going to be here a while,\u201d he told her. No one in the family, least of all Au, foresaw how much of an understatement that would be.</p><p>This month, the 69-year-old was sentenced to 12 and a half years for a host of crimes including subversion. The former legislator \u2013 one of Macau\u2019s few well-known pro-democracy figures \u2013 was the first person ever to be tried under national security laws in the Chinese special administrative region.</p> <a href=\"https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china\">Continue reading...</a>",
+      "headline": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
+      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
-        "The Guardian"
+        "BBC World"
       ]
     },
     {
-      "headline": "Spain\u2019s Feijoo claims election victory, calls for \u2018decisive change\u2019",
-      "summary": "Spain\u2019s conservative People\u2019s Party leader Alberto Nunez Feijoo declared victory.",
+      "headline": "UN investigation says Israel committed war crimes in Lebanon",
+      "summary": "This is a breaking news story.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6208,8 +6220,19 @@
       ]
     },
     {
-      "headline": "Hundreds of Myanmar nationalists protest UN court\u2019s genocide ruling",
-      "summary": "Demonstrators led by Buddhist monks accuse the ICJ&#039;s ruling on Rohingya genocide of being anti-Buddhist.",
+      "headline": "Greens set to be Victorian opposition after securing more seats than Labor in 2026 state election",
+      "summary": "<p>Multiple Labor sources concede they will not win more seats than the minor party after losing government in Victoria state election</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/30/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Victorian election results: live votes tracker, map and seat counts</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The Victorian Greens are set to become the state\u2019s new opposition after securing the historically Labor-held seat of Williamstown on Tuesday.</p><p>The Greens are projected to have won nine seats in Victoria\u2019s lower house after the Coalition\u2019s thumping victory on Saturday. On Tuesday afternoon, Labor had secured just four seats.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion",
+      "summary": "&#039;Their opinions don&#039;t hold any value&#039; and &#039;neither have they anything to offer to Indian cricket&#039;, Gautam Gambhir said.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6219,19 +6242,8 @@
       ]
     },
     {
-      "headline": "US boxing star Charlo labels long-awaited Tszyu fight 'washed and dead'",
-      "summary": "Jermell Charlo doesn't think Tim Tszyu will earn a meeting with him by getting past his next opponent, Erislandy Lara.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "ABC Australia"
-      ]
-    },
-    {
-      "headline": "Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader",
-      "summary": "<p>Former Liberal party executive becomes One Nation\u2019s state leader after Warren Pickering failed to win seat of Pakenham at Saturday\u2019s election</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Live votes tracker, map and seat counts</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Former Liberal party executive Colleen Harkin has been announced as the leader of One Nation Victoria.</p><p>Harkin, who was a member of the Victorian Liberals for two decades, quit the party in June 2026 and switched allegiances to One Nation.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb\">Continue reading...</a>",
+      "headline": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
+      "summary": "<p>Education reduced to informal lessons in tents exposed to unexploded bombs, missiles, military attacks and disease, with 327 children killed during \u2018ceasefire\u2019, says B\u2019Tselem<br /></p><p>Israel\u2019s demolition of schools, killing of teachers and students, and continued imposition of conditions that make attending school unsafe for children are an element of a genocide against Palestinians in Gaza, <a href=\"https://www.btselem.org/gaza_strip/20261201_lessons_in_genocide_israels_destruction_of_the_education_system_in_gaza\">according to the Israeli rights group B\u2019Tselem</a>.</p><p>Israel has destroyed or damaged 98% of schools and 95% of higher education facilities over the past three years and killed 19,200 school-age children, according to the report. It added that the official education system was still shut down, with the few informally operating facilities offering children little protection.</p> <a href=\"https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6241,8 +6253,8 @@
       ]
     },
     {
-      "headline": "Why Argentina\u2019s Congress passed gambling restrictions after years of delay",
-      "summary": "Political insiders say a recent visit from Pope Leo XIV helped propel a long-stagnant bill to unanimous Senate approval.",
+      "headline": "What does Spain\u2019s shift to the right mean for the pro-Palestine movement?",
+      "summary": "A change in Spain&#039;s government policy on Palestine could be a challenge. But it could also present an opportunity.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6252,25 +6264,25 @@
       ]
     },
     {
-      "headline": "Beau Lamarre-Condon\u2019s mother visited son in jail more than 80 times and spoke with him in code, court hears",
-      "summary": "<p>Coleen Lamarre appears in Sydney court accused of perverting the course of justice days after son convicted of murdering Jesse Baird and Luke Davies</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Beau Lamarre-Condon\u2019s mother visited him in jail more than 80 times, speaking with him in code as they allegedly planned to get a witness in his double murder trial to change their evidence.</p><p>Former police officer Coleen Lamarre is accused of attempting to persuade a witness in Lamarre-Condon\u2019s double murder trial to retract his evidence and has been charged with perverting the course of justice.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb\">Continue reading...</a>",
+      "headline": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
-        "The Guardian"
+        "BBC World"
       ]
     },
     {
-      "headline": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
-      "summary": "<p>Woman in a stable condition after she fell several metres at Marvel stadium, with witnesses \u2018nearly vomiting and collapsing\u2019</p><p>A Harry Styles fan has been hospitalised with multiple injuries after she fell from a balcony at the <a href=\"https://www.theguardian.com/music/2026/nov/28/harry-styles-together-together-tour-melbourne-marvel-stadium-review\">singer\u2019s concert in Melbourne</a>.</p><p>Footage taken at the end of the show at Marvel stadium on Saturday night captured the moment the woman lost her balance after she climbed onto the railing to pose for a photo with a friend, then fell several metres onto seats below.</p> <a href=\"https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium\">Continue reading...</a>",
+      "headline": "US kills six people in strike on suspected \u2018narco-vessel\u2019 in Caribbean",
+      "summary": "The US military says it killed six people in a strike on a suspected drug trafficking boat in the Caribbean Sea.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
-        "The Guardian"
+        "Al Jazeera"
       ]
     }
   ],
@@ -6281,174 +6293,174 @@
   "asx_deep_dive": {
     "overview": "AI synthesis unavailable. Showing raw data.",
     "asx200": {
-      "level": 8929.3,
-      "change_pct": 1.08
+      "level": 8998.2,
+      "change_pct": 0.78
     },
     "sectors": [
       {
         "name": "Mining & Resources",
-        "change_pct": 1.27,
+        "change_pct": -0.03,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "RIO",
-            "name": "RIO.AX",
-            "price": 144.6,
-            "change_pct": 1.92,
-            "explanation": "No AI analysis available"
-          },
-          {
             "ticker": "S32",
             "name": "S32.AX",
-            "price": 4.48,
-            "change_pct": 1.82,
+            "price": 4.46,
+            "change_pct": 0.68,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "BHP",
-            "name": "BHP.AX",
-            "price": 55.73,
-            "change_pct": 1.22,
+            "ticker": "FMG",
+            "name": "FMG.AX",
+            "price": 14.18,
+            "change_pct": -0.63,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "MIN",
+            "name": "MIN.AX",
+            "price": 40.63,
+            "change_pct": -0.17,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Banks & Financials",
-        "change_pct": 1.98,
+        "change_pct": 0.61,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "MQG",
-            "name": "MQG.AX",
-            "price": 236.65,
-            "change_pct": 2.55,
-            "explanation": "No AI analysis available"
-          },
-          {
             "ticker": "NAB",
             "name": "NAB.AX",
-            "price": 37.23,
-            "change_pct": 2.48,
+            "price": 37.3,
+            "change_pct": 1.0,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "WBC",
             "name": "WBC.AX",
-            "price": 36.37,
-            "change_pct": 1.76,
+            "price": 36.42,
+            "change_pct": 0.86,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "CBA",
+            "name": "CBA.AX",
+            "price": 171.39,
+            "change_pct": 0.7,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Tech",
-        "change_pct": 1.03,
+        "change_pct": 1.11,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "WTC",
-            "name": "WTC.AX",
-            "price": 56.22,
-            "change_pct": 4.36,
-            "explanation": "No AI analysis available"
-          },
-          {
             "ticker": "CPU",
             "name": "CPU.AX",
-            "price": 47.64,
-            "change_pct": 1.49,
+            "price": 49.69,
+            "change_pct": 3.33,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "TNE",
-            "name": "TNE.AX",
-            "price": 32.17,
-            "change_pct": -0.56,
+            "ticker": "XRO",
+            "name": "XRO.AX",
+            "price": 77.07,
+            "change_pct": 2.75,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "WTC",
+            "name": "WTC.AX",
+            "price": 59.31,
+            "change_pct": 2.26,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Healthcare",
-        "change_pct": -0.46,
+        "change_pct": 1.61,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
             "ticker": "COH",
             "name": "COH.AX",
-            "price": 145.8,
-            "change_pct": -2.49,
+            "price": 149.71,
+            "change_pct": 4.09,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "CSL",
-            "name": "CSL.AX",
-            "price": 205.74,
-            "change_pct": -0.55,
+            "ticker": "PME",
+            "name": "PME.AX",
+            "price": 213.3,
+            "change_pct": 2.42,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "SHL",
             "name": "SHL.AX",
-            "price": 21.66,
-            "change_pct": 0.46,
+            "price": 21.92,
+            "change_pct": 1.76,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Energy",
-        "change_pct": -0.29,
+        "change_pct": 3.06,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
+            "ticker": "WDS",
+            "name": "WDS.AX",
+            "price": 32.75,
+            "change_pct": 3.87,
+            "explanation": "No AI analysis available"
+          },
+          {
             "ticker": "STO",
             "name": "STO.AX",
-            "price": 8.65,
-            "change_pct": -0.8,
+            "price": 8.98,
+            "change_pct": 3.82,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "ORG",
             "name": "ORG.AX",
-            "price": 12.28,
-            "change_pct": -0.65,
-            "explanation": "No AI analysis available"
-          },
-          {
-            "ticker": "WDS",
-            "name": "WDS.AX",
-            "price": 31.47,
-            "change_pct": 0.41,
+            "price": 12.65,
+            "change_pct": 3.01,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "REITs / Property",
-        "change_pct": 0.47,
+        "change_pct": 2.12,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "SCG",
-            "name": "SCG.AX",
-            "price": 3.63,
-            "change_pct": 1.11,
+            "ticker": "GPT",
+            "name": "GPT.AX",
+            "price": 5.18,
+            "change_pct": 3.6,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "CHC",
             "name": "CHC.AX",
-            "price": 22.18,
-            "change_pct": 0.54,
+            "price": 22.55,
+            "change_pct": 2.31,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "MGR",
             "name": "MGR.AX",
-            "price": 1.91,
-            "change_pct": 0.53,
+            "price": 1.94,
+            "change_pct": 2.11,
             "explanation": "No AI analysis available"
           }
         ]
@@ -6459,10 +6471,10 @@
     {
       "ticker": "AMC",
       "name": "Amcor",
-      "price": 68.92,
-      "change_pct": 1.32,
-      "volume_vs_avg": 0.26,
-      "week52_high": 68.92,
+      "price": 68.71,
+      "change_pct": 0.03,
+      "volume_vs_avg": 0.68,
+      "week52_high": 68.71,
       "week52_low": 49.12,
       "news_digest": "AI synthesis unavailable",
       "has_announcement": false
@@ -6470,9 +6482,9 @@
     {
       "ticker": "IHVV",
       "name": "iShares S&P500 ETF",
-      "price": 64.23,
-      "change_pct": 0.3,
-      "volume_vs_avg": 0.71,
+      "price": 64.38,
+      "change_pct": 0.03,
+      "volume_vs_avg": 0.81,
       "week52_high": 68.68,
       "week52_low": 55.76,
       "news_digest": "AI synthesis unavailable",
@@ -6481,10 +6493,10 @@
     {
       "ticker": "JHX",
       "name": "James Hardie",
-      "price": 43.98,
-      "change_pct": 2.18,
-      "volume_vs_avg": 0.41,
-      "week52_high": 43.98,
+      "price": 43.7,
+      "change_pct": 0.21,
+      "volume_vs_avg": 1.17,
+      "week52_high": 43.85,
       "week52_low": 26.02,
       "news_digest": "AI synthesis unavailable",
       "has_announcement": false
@@ -6492,9 +6504,9 @@
     {
       "ticker": "LTR",
       "name": "Liontown Resources",
-      "price": 0.55,
-      "change_pct": -4.35,
-      "volume_vs_avg": 0.55,
+      "price": 0.56,
+      "change_pct": 3.7,
+      "volume_vs_avg": 0.87,
       "week52_high": 2.64,
       "week52_low": 0.53,
       "news_digest": "AI synthesis unavailable",
@@ -6503,9 +6515,9 @@
     {
       "ticker": "MQG",
       "name": "Macquarie Group",
-      "price": 236.87,
-      "change_pct": 2.64,
-      "volume_vs_avg": 0.44,
+      "price": 238.62,
+      "change_pct": -0.07,
+      "volume_vs_avg": 0.74,
       "week52_high": 263.8,
       "week52_low": 185.79,
       "news_digest": "AI synthesis unavailable",
@@ -6515,8 +6527,8 @@
       "ticker": "NIC",
       "name": "Nickel Industries",
       "price": 0.59,
-      "change_pct": 1.72,
-      "volume_vs_avg": 0.54,
+      "change_pct": 0.85,
+      "volume_vs_avg": 0.56,
       "week52_high": 1.1,
       "week52_low": 0.56,
       "news_digest": "AI synthesis unavailable",
@@ -6525,9 +6537,9 @@
     {
       "ticker": "PLS",
       "name": "Pilbara Minerals",
-      "price": 2.61,
-      "change_pct": -1.14,
-      "volume_vs_avg": 0.66,
+      "price": 2.66,
+      "change_pct": 3.1,
+      "volume_vs_avg": 0.59,
       "week52_high": 6.68,
       "week52_low": 2.56,
       "news_digest": "AI synthesis unavailable",
@@ -6536,9 +6548,9 @@
     {
       "ticker": "QRE",
       "name": "Qualitas Real Estate",
-      "price": 9.37,
-      "change_pct": 1.3,
-      "volume_vs_avg": 0.12,
+      "price": 9.49,
+      "change_pct": 0.64,
+      "volume_vs_avg": 9.0,
       "week52_high": 11.04,
       "week52_low": 8.2,
       "news_digest": "AI synthesis unavailable",
@@ -6547,9 +6559,9 @@
     {
       "ticker": "TLS",
       "name": "Telstra",
-      "price": 5.22,
-      "change_pct": 0.38,
-      "volume_vs_avg": 0.28,
+      "price": 5.23,
+      "change_pct": 0.77,
+      "volume_vs_avg": 1.03,
       "week52_high": 5.43,
       "week52_low": 4.52,
       "news_digest": "AI synthesis unavailable",
@@ -6558,9 +6570,9 @@
     {
       "ticker": "WEB",
       "name": "Webjet",
-      "price": 2.68,
-      "change_pct": 1.52,
-      "volume_vs_avg": 0.52,
+      "price": 2.61,
+      "change_pct": -2.61,
+      "volume_vs_avg": 0.96,
       "week52_high": 5.03,
       "week52_low": 2.23,
       "news_digest": "AI synthesis unavailable",
@@ -6569,9 +6581,9 @@
     {
       "ticker": "WOW",
       "name": "Woolworths",
-      "price": 41.74,
-      "change_pct": 0.02,
-      "volume_vs_avg": 0.26,
+      "price": 41.97,
+      "change_pct": 0.36,
+      "volume_vs_avg": 1.08,
       "week52_high": 42.69,
       "week52_low": 28.12,
       "news_digest": "AI synthesis unavailable",
@@ -6580,9 +6592,9 @@
     {
       "ticker": "WQG",
       "name": "WCM Quality Global Growth",
-      "price": 2.07,
-      "change_pct": 1.47,
-      "volume_vs_avg": 0.12,
+      "price": 2.03,
+      "change_pct": -2.4,
+      "volume_vs_avg": 0.88,
       "week52_high": 2.17,
       "week52_low": 1.59,
       "news_digest": "AI synthesis unavailable",
@@ -6592,9 +6604,9 @@
   "culture": [],
   "meta": {
     "briefing_type": "8am",
-    "generated_at": "2026-11-30T13:32:40.651224+11:00",
-    "date": "2026-11-30",
-    "display_date": "Monday 30 November 2026",
-    "display_time": "01:32 PM AEST"
+    "generated_at": "2026-12-01T20:46:59.699363+11:00",
+    "date": "2026-12-01",
+    "display_date": "Tuesday 01 December 2026",
+    "display_time": "08:46 PM AEST"
   }
 }
