@@ -1,0 +1,245 @@
+{
+  "us_markets": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "price": 7344.73,
+      "change": 47.24,
+      "change_pct": 0.65,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24479.21,
+      "change": 349.71,
+      "change_pct": 1.45,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones",
+      "price": 50823.73,
+      "change": 48.79,
+      "change_pct": 0.1,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "price": 21.25,
+      "change": -0.71,
+      "change_pct": -3.23,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10yr Yield",
+      "price": 4.92,
+      "change": -0.02,
+      "change_pct": -0.41,
+      "trend_5d": "flat"
+    }
+  ],
+  "asia_markets": [
+    {
+      "ticker": "^N225",
+      "name": "Nikkei 225",
+      "price": 60355.85,
+      "change": 285.1,
+      "change_pct": 0.47,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^HSI",
+      "name": "Hang Seng",
+      "price": 22800.89,
+      "change": -101.54,
+      "change_pct": -0.44,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "Shanghai Composite",
+      "price": 3653.22,
+      "change": -21.27,
+      "change_pct": -0.58,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^KS11",
+      "name": "KOSPI",
+      "price": 5284.58,
+      "change": 63.41,
+      "change_pct": 1.21,
+      "trend_5d": "up"
+    }
+  ],
+  "commodities": [
+    {
+      "ticker": "GC=F",
+      "name": "Gold",
+      "price": 3679.8,
+      "change_pct": 0.38
+    },
+    {
+      "ticker": "BZ=F",
+      "name": "Brent Crude",
+      "price": 89.08,
+      "change_pct": -6.88
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude",
+      "price": 83.46,
+      "change_pct": 1.29
+    }
+  ],
+  "asx200": {
+    "level": 8998.2,
+    "change_pct": 0.78
+  },
+  "fx": [
+    {
+      "ticker": "AUDUSD=X",
+      "name": "AUD/USD",
+      "current_rate": 0.6655,
+      "change_pct": 0.1118
+    },
+    {
+      "ticker": "NZDUSD=X",
+      "name": "NZD/USD",
+      "current_rate": 0.544,
+      "change_pct": -0.4042
+    },
+    {
+      "ticker": "AUDNZD=X",
+      "name": "AUD/NZD",
+      "current_rate": 1.2231,
+      "change_pct": 0.5062
+    }
+  ],
+  "world_news": [
+    {
+      "headline": "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion",
+      "summary": "&#039;Their opinions don&#039;t hold any value&#039; and &#039;neither have they anything to offer to Indian cricket&#039;, Gautam Gambhir said.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
+      "summary": "<p>Education reduced to informal lessons in tents exposed to unexploded bombs, missiles, military attacks and disease, with 327 children killed during \u2018ceasefire\u2019, says B\u2019Tselem<br /></p><p>Israel\u2019s demolition of schools, killing of teachers and students, and continued imposition of conditions that make attending school unsafe for children are an element of a genocide against Palestinians in Gaza, <a href=\"https://www.btselem.org/gaza_strip/20261201_lessons_in_genocide_israels_destruction_of_the_education_system_in_gaza\">according to the Israeli rights group B\u2019Tselem</a>.</p><p>Israel has destroyed or damaged 98% of schools and 95% of higher education facilities over the past three years and killed 19,200 school-age children, according to the report. It added that the official education system was still shut down, with the few informally operating facilities offering children little protection.</p> <a href=\"https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "What does Spain\u2019s shift to the right mean for the pro-Palestine movement?",
+      "summary": "A change in Spain&#039;s government policy on Palestine could be a challenge. But it could also present an opportunity.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Estonia closes land border with Russia; Zelenskyy says Kyiv and other Ukrainian cities braced for attack \u2013 Europe live",
+      "summary": "<p>Kremlin promises \u2018political and diplomatic measures\u2019 against Estonia as border closes for six months</p><p>Zelenskyy\u2019s warnings were issued as Russia continues to relentlessly launch missile and drone attacks on Ukraine\u2019s civilian infrastructure. As the strikes intensify, so have diplomatic efforts to end the war as European governments seek a more direct role in the negotiations and the US push for an agreement.</p><p>Zelenskyy said he and Nato\u2019s top commander discussed \u201cconcrete options\u201d for security guarantees and the process of resolving the war with Russia on Monday.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "US kills six people in strike on suspected \u2018narco-vessel\u2019 in Caribbean",
+      "summary": "The US military says it killed six people in a strike on a suspected drug trafficking boat in the Caribbean Sea.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Israel\u2019s Eisenkot speaks with Trump amid push to form government",
+      "summary": "The former military chief discusses Iran in first known conversation with the US president.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "UN report shows global human development progress has been derailed",
+      "summary": "The UN says development progress is fragile and uneven, as countries struggle to recover from compounding crises",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+      "summary": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
+      "summary": "<p>Trip underscores importance of Beijing-Pyongyang relationship, with Kim to hold talks with Xi Jinping on \u2018issues of common concern\u2019</p><p>The North Korean leader, Kim Jong-un, arrived in Beijing on Tuesday on a <a href=\"https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping\">surprise trip</a> that reflects his deepening relationship with China.</p><p>Kim arrived on his bulletproof train at around 2pm local time, having departed Pyongyang on Monday evening. An image released by North Korea\u2019s official news agency, KCNA, on Tuesday showed Kim, accompanied by his wife, Ri Sol-ju, apparently chatting to his foreign minister, Choe Son-hui, in front of his train.</p> <a href=\"https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    }
+  ],
+  "narrative": {
+    "us_narrative": "Market narrative unavailable.",
+    "asia_narrative": "Market narrative unavailable."
+  },
+  "meta": {
+    "briefing_type": "7am",
+    "generated_at": "2026-12-01T20:14:32.090255+11:00",
+    "date": "2026-12-01",
+    "display_date": "Tuesday 01 December 2026",
+    "display_time": "08:14 PM AEST"
+  }
+}
