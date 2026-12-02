@@ -3,42 +3,42 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7344.73,
-      "change": 47.24,
-      "change_pct": 0.65,
+      "price": 7401.33,
+      "change": -2.87,
+      "change_pct": -0.04,
       "trend_5d": "up"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ",
-      "price": 24479.21,
-      "change": 349.71,
-      "change_pct": 1.45,
+      "price": 24610.6,
+      "change": -189.45,
+      "change_pct": -0.76,
       "trend_5d": "up"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 50823.73,
-      "change": 48.79,
-      "change_pct": 0.1,
+      "price": 51329.65,
+      "change": 394.32,
+      "change_pct": 0.77,
       "trend_5d": "up"
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "price": 21.18,
-      "change": -0.78,
-      "change_pct": -3.55,
+      "price": 18.95,
+      "change": -0.31,
+      "change_pct": -1.61,
       "trend_5d": "down"
     },
     {
       "ticker": "^TNX",
       "name": "US 10yr Yield",
-      "price": 4.92,
-      "change": -0.02,
-      "change_pct": -0.41,
-      "trend_5d": "flat"
+      "price": 5.07,
+      "change": 0.02,
+      "change_pct": 0.4,
+      "trend_5d": "up"
     }
   ],
   "asia_markets": [
@@ -48,7 +48,7 @@
       "price": 60355.85,
       "change": 285.1,
       "change_pct": 0.47,
-      "trend_5d": "up"
+      "trend_5d": "flat"
     },
     {
       "ticker": "^HSI",
@@ -56,23 +56,23 @@
       "price": 22800.89,
       "change": -101.54,
       "change_pct": -0.44,
-      "trend_5d": "up"
+      "trend_5d": "flat"
     },
     {
       "ticker": "000001.SS",
       "name": "Shanghai Composite",
-      "price": 3653.22,
-      "change": -21.27,
-      "change_pct": -0.58,
-      "trend_5d": "up"
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^KS11",
       "name": "KOSPI",
-      "price": 5284.58,
-      "change": 63.41,
-      "change_pct": 1.21,
-      "trend_5d": "up"
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
     }
   ],
   "crypto": [
@@ -80,14 +80,10 @@
       "coin_id": "bitcoin",
       "name": "Bitcoin",
       "symbol": "BTC",
-      "current_price": 91877,
-      "change_24h_pct": 2.6,
-      "yoy_change_pct": -29.61,
+      "current_price": 89705,
+      "change_24h_pct": -1.85,
+      "yoy_change_pct": -34.97,
       "history": [
-        {
-          "date": "2025-12-02",
-          "price": 131289.63
-        },
         {
           "date": "2025-12-03",
           "price": 138287.0
@@ -1545,8 +1541,12 @@
           "price": 90046.38
         },
         {
-          "date": "2026-12-01",
-          "price": 92418.43
+          "date": "2026-12-02",
+          "price": 90042.4
+        },
+        {
+          "date": "2026-12-02",
+          "price": 89934.72
         }
       ]
     },
@@ -1554,14 +1554,10 @@
       "coin_id": "ethereum",
       "name": "Ethereum",
       "symbol": "ETH",
-      "current_price": 2566.22,
-      "change_24h_pct": 2.82,
-      "yoy_change_pct": -39.31,
+      "current_price": 2507.49,
+      "change_24h_pct": -1.21,
+      "yoy_change_pct": -44.65,
       "history": [
-        {
-          "date": "2025-12-02",
-          "price": 4254.53
-        },
         {
           "date": "2025-12-03",
           "price": 4539.3
@@ -3019,8 +3015,12 @@
           "price": 2515.58
         },
         {
-          "date": "2026-12-01",
-          "price": 2582.03
+          "date": "2026-12-02",
+          "price": 2509.34
+        },
+        {
+          "date": "2026-12-02",
+          "price": 2512.59
         }
       ]
     }
@@ -3029,14 +3029,10 @@
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.6655,
-      "change_pct": 0.1118,
-      "yoy_change_pct": 1.58,
+      "current_rate": 0.6641,
+      "change_pct": 0.4057,
+      "yoy_change_pct": 1.48,
       "history": [
-        {
-          "date": "2025-12-01",
-          "rate": 0.6551
-        },
         {
           "date": "2025-12-02",
           "rate": 0.6544
@@ -4071,21 +4067,21 @@
         },
         {
           "date": "2026-12-01",
-          "rate": 0.6655
+          "rate": 0.6614
+        },
+        {
+          "date": "2026-12-02",
+          "rate": 0.6641
         }
       ]
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.5445,
-      "change_pct": -0.3066,
-      "yoy_change_pct": -5.07,
+      "current_rate": 0.5425,
+      "change_pct": -0.0619,
+      "yoy_change_pct": -5.26,
       "history": [
-        {
-          "date": "2025-12-01",
-          "rate": 0.5736
-        },
         {
           "date": "2025-12-02",
           "rate": 0.5726
@@ -5120,21 +5116,21 @@
         },
         {
           "date": "2026-12-01",
-          "rate": 0.5445
+          "rate": 0.5428
+        },
+        {
+          "date": "2026-12-02",
+          "rate": 0.5425
         }
       ]
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.222,
-      "change_pct": 0.4141,
-      "yoy_change_pct": 7.0,
+      "current_rate": 1.2238,
+      "change_pct": 0.4482,
+      "yoy_change_pct": 7.12,
       "history": [
-        {
-          "date": "2025-12-01",
-          "rate": 1.1421
-        },
         {
           "date": "2025-12-02",
           "rate": 1.1424
@@ -6169,15 +6165,19 @@
         },
         {
           "date": "2026-12-01",
-          "rate": 1.222
+          "rate": 1.2183
+        },
+        {
+          "date": "2026-12-02",
+          "rate": 1.2238
         }
       ]
     }
   ],
   "world_news": [
     {
-      "headline": "Estonia closes land border with Russia; Zelenskyy says Kyiv and other Ukrainian cities braced for attack \u2013 Europe live",
-      "summary": "<p>Kremlin promises \u2018political and diplomatic measures\u2019 against Estonia as border closes for six months</p><p>The Reuters news agency has reported multiple explosions heard in the centre of Kyiv in a snap update.</p><p><a href=\"https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates?page=with%3Ablock-6b0e78b28f088c275530fbff#block-6b0e78b28f088c275530fbff\">In an earlier post</a>, we mentioned that the Ukrainian president, Volodymyr Zelenskyy, had warned \u200cof a possible Russian \u200bmissile strike \u2060targeting Kyiv \u200band other \u200bcities this morning. More details soon \u2026</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates\">Continue reading...</a>",
+      "headline": "Russian drone strikes near Kyiv\u2019s German embassy as eight killed in attacks on Ukraine\u2019s capital \u2013 Europe live",
+      "summary": "<p>Zelenskyy says Russia is \u2018terrorising\u2019 city with daytime attacks </p><p><em>Oh \u2013 interesting.</em></p><p><strong>US secretary of state Marco Rubio is now speaking again in Brussels, and he offers some support \u2013 or at least understanding \u2013 for Poland\u2019s push to shoot down any Russian missiles flying towards Nato airspace over Ukraine.</strong></p><p><em>\u201cAny country in the world that\u2019s being attacked has the right to defend itself. <strong>And if someone shoots a missile at a country, and the country has the capability to shoot it down, it will.</strong></em></p><p><em>I<strong>f they want to shoot it over down over Ukrainian airspace, I\u2019d imagine they\u2019d have to coordinate that with Ukraine, but I don\u2019t know why that would be controversial.</strong></em></p> <a href=\"https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6187,19 +6187,19 @@
       ]
     },
     {
-      "headline": "Nvidia\u2019s Jensen Huang to appear before US Congress: What to expect",
-      "summary": "The influential tech CEO is likely to be grilled on potential Chinese access to his firm&#039;s technology.",
+      "headline": "Iran\u2019s leaders vow to break US naval blockade as government braces for protests",
+      "summary": "<p>Regime nervous about unrest at anniversary of January\u2019s fatal protests amid strait of Hormuz stalemate </p><p>Iran\u2019s leaders have vowed to break the US naval blockade in the strait of Hormuz as the government braces itself for possible street protests triggered by the anniversary of the 2026 uprising, runaway inflation and a \u201cno war, no peace\u201d stalemate with the US that has left its economy in the vice of sanctions.</p><p>The Iranian parliament speaker, Mohammad Bagher Ghalibaf, said if Iran\u2019s negotiating demands were not met by the US, it would seek to raise the cost for the US of the blockade its ships have mounted against Iranian oil exports.</p> <a href=\"https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
-        "Al Jazeera"
+        "The Guardian"
       ]
     },
     {
-      "headline": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
-      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "headline": "Two children and police officer killed by man in New Jersey",
+      "summary": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6209,8 +6209,8 @@
       ]
     },
     {
-      "headline": "UN investigation says Israel committed war crimes in Lebanon",
-      "summary": "This is a breaking news story.",
+      "headline": "17 killed in Indonesia\u2019s Papua region in independence anniversary unrest",
+      "summary": "Police say buildings and vehicles destroyed by mobs as separatists say attacks are retaliation for military operations.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6220,19 +6220,8 @@
       ]
     },
     {
-      "headline": "Greens set to be Victorian opposition after securing more seats than Labor in 2026 state election",
-      "summary": "<p>Multiple Labor sources concede they will not win more seats than the minor party after losing government in Victoria state election</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/30/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Victorian election results: live votes tracker, map and seat counts</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The Victorian Greens are set to become the state\u2019s new opposition after securing the historically Labor-held seat of Williamstown on Tuesday.</p><p>The Greens are projected to have won nine seats in Victoria\u2019s lower house after the Coalition\u2019s thumping victory on Saturday. On Tuesday afternoon, Labor had secured just four seats.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion",
-      "summary": "&#039;Their opinions don&#039;t hold any value&#039; and &#039;neither have they anything to offer to Indian cricket&#039;, Gautam Gambhir said.",
+      "headline": "As US, China deploy weapons into orbit, Is a space war on the horizon?",
+      "summary": "The US, China and Russia move to weaponise space, prompting concerns about future global security.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6242,19 +6231,8 @@
       ]
     },
     {
-      "headline": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
-      "summary": "<p>Education reduced to informal lessons in tents exposed to unexploded bombs, missiles, military attacks and disease, with 327 children killed during \u2018ceasefire\u2019, says B\u2019Tselem<br /></p><p>Israel\u2019s demolition of schools, killing of teachers and students, and continued imposition of conditions that make attending school unsafe for children are an element of a genocide against Palestinians in Gaza, <a href=\"https://www.btselem.org/gaza_strip/20261201_lessons_in_genocide_israels_destruction_of_the_education_system_in_gaza\">according to the Israeli rights group B\u2019Tselem</a>.</p><p>Israel has destroyed or damaged 98% of schools and 95% of higher education facilities over the past three years and killed 19,200 school-age children, according to the report. It added that the official education system was still shut down, with the few informally operating facilities offering children little protection.</p> <a href=\"https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "What does Spain\u2019s shift to the right mean for the pro-Palestine movement?",
-      "summary": "A change in Spain&#039;s government policy on Palestine could be a challenge. But it could also present an opportunity.",
+      "headline": "Yemen\u2019s southern separatists see opening for resurgence after Houthi gains",
+      "summary": "Yemen&#039;s separatist Southern Transitional Council sees an opportunity to capitalise on government losses to the Houthis.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6264,8 +6242,19 @@
       ]
     },
     {
-      "headline": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "headline": "At least three children among four killed by roadside bomb in Pakistan",
+      "summary": "Police say the bomb went off as rickshaws carrying schoolchildren home passed through Bannu city in Khyber Pakhtunkhwa.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Rubio warns Ukraine war risks spreading into other countries",
+      "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6275,8 +6264,19 @@
       ]
     },
     {
-      "headline": "US kills six people in strike on suspected \u2018narco-vessel\u2019 in Caribbean",
-      "summary": "The US military says it killed six people in a strike on a suspected drug trafficking boat in the Caribbean Sea.",
+      "headline": "The S\u00e1nchez era is over as Spain tilts to the right \u2013 but no one knows quite how far",
+      "summary": "<p>Alberto Nunez Feij\u00f3o of the People\u2019s party will likely lead a government that will include a far-right party for the first time since Franco\u2019s dictatorship</p><p><strong>\u2022 </strong><a href=\"https://www.theguardian.com/commentisfree/2018/mar/22/this-is-europe-sign-up-guardian-email-updates\"><strong>Don\u2019t get This Is Europe delivered to your inbox? Sign up here</strong></a></p><p>The bus stops and lamp-posts have been stripped of their campaign posters, the spiky rhetoric of the debates has softened to talk of respect and reconciliation and, after what seems like an eternity, a wrung-out Spain is waiting to see what shape its next government will take.</p><p>Two things, however, are patently obvious.</p> <a href=\"https://www.theguardian.com/world/2026/dec/02/the-sanchez-era-is-over-as-spain-moves-to-the-right-but-no-one-knows-quite-how-far\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "What\u2019s behind Netanyahu\u2019s call for protests against Eisenkot\u2019s coalition?",
+      "summary": "Netanyahu calls for &#039;Zionist unity&#039; as opponents warn against violence.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6293,174 +6293,174 @@
   "asx_deep_dive": {
     "overview": "AI synthesis unavailable. Showing raw data.",
     "asx200": {
-      "level": 8998.2,
-      "change_pct": 0.78
+      "level": 9066.1,
+      "change_pct": 0.75
     },
     "sectors": [
       {
         "name": "Mining & Resources",
-        "change_pct": -0.03,
+        "change_pct": 1.23,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "S32",
-            "name": "S32.AX",
-            "price": 4.46,
-            "change_pct": 0.68,
+            "ticker": "MIN",
+            "name": "MIN.AX",
+            "price": 41.71,
+            "change_pct": 2.66,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "FMG",
             "name": "FMG.AX",
-            "price": 14.18,
-            "change_pct": -0.63,
+            "price": 14.37,
+            "change_pct": 1.34,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "MIN",
-            "name": "MIN.AX",
-            "price": 40.63,
-            "change_pct": -0.17,
+            "ticker": "BHP",
+            "name": "BHP.AX",
+            "price": 56.27,
+            "change_pct": 1.11,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Banks & Financials",
-        "change_pct": 0.61,
+        "change_pct": 0.95,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "NAB",
-            "name": "NAB.AX",
-            "price": 37.3,
-            "change_pct": 1.0,
+            "ticker": "ANZ",
+            "name": "ANZ.AX",
+            "price": 40.15,
+            "change_pct": 1.34,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "WBC",
             "name": "WBC.AX",
-            "price": 36.42,
-            "change_pct": 0.86,
+            "price": 36.79,
+            "change_pct": 1.02,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "CBA",
             "name": "CBA.AX",
-            "price": 171.39,
-            "change_pct": 0.7,
+            "price": 172.95,
+            "change_pct": 0.91,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Tech",
-        "change_pct": 1.11,
+        "change_pct": 1.0,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "CPU",
-            "name": "CPU.AX",
-            "price": 49.69,
-            "change_pct": 3.33,
+            "ticker": "WTC",
+            "name": "WTC.AX",
+            "price": 61.1,
+            "change_pct": 3.02,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "XRO",
             "name": "XRO.AX",
-            "price": 77.07,
-            "change_pct": 2.75,
+            "price": 78.57,
+            "change_pct": 1.95,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "WTC",
-            "name": "WTC.AX",
-            "price": 59.31,
-            "change_pct": 2.26,
+            "ticker": "TNE",
+            "name": "TNE.AX",
+            "price": 30.98,
+            "change_pct": -1.87,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Healthcare",
-        "change_pct": 1.61,
+        "change_pct": 0.18,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
             "ticker": "COH",
             "name": "COH.AX",
-            "price": 149.71,
-            "change_pct": 4.09,
+            "price": 153.21,
+            "change_pct": 2.34,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "RMD",
+            "name": "RMD.AX",
+            "price": 35.6,
+            "change_pct": -1.74,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "PME",
             "name": "PME.AX",
-            "price": 213.3,
-            "change_pct": 2.42,
-            "explanation": "No AI analysis available"
-          },
-          {
-            "ticker": "SHL",
-            "name": "SHL.AX",
-            "price": 21.92,
-            "change_pct": 1.76,
+            "price": 210.55,
+            "change_pct": -1.29,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Energy",
-        "change_pct": 3.06,
+        "change_pct": 3.98,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "WDS",
-            "name": "WDS.AX",
-            "price": 32.75,
-            "change_pct": 3.87,
+            "ticker": "STO",
+            "name": "STO.AX",
+            "price": 10.05,
+            "change_pct": 11.92,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "STO",
-            "name": "STO.AX",
-            "price": 8.98,
-            "change_pct": 3.82,
+            "ticker": "WDS",
+            "name": "WDS.AX",
+            "price": 33.66,
+            "change_pct": 2.78,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "ORG",
             "name": "ORG.AX",
-            "price": 12.65,
-            "change_pct": 3.01,
+            "price": 12.75,
+            "change_pct": 0.79,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "REITs / Property",
-        "change_pct": 2.12,
+        "change_pct": -0.36,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "GPT",
-            "name": "GPT.AX",
-            "price": 5.18,
-            "change_pct": 3.6,
-            "explanation": "No AI analysis available"
-          },
-          {
             "ticker": "CHC",
             "name": "CHC.AX",
-            "price": 22.55,
-            "change_pct": 2.31,
+            "price": 22.27,
+            "change_pct": -1.24,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "MGR",
-            "name": "MGR.AX",
-            "price": 1.94,
-            "change_pct": 2.11,
+            "ticker": "SCG",
+            "name": "SCG.AX",
+            "price": 3.72,
+            "change_pct": 0.81,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "GPT",
+            "name": "GPT.AX",
+            "price": 5.15,
+            "change_pct": -0.58,
             "explanation": "No AI analysis available"
           }
         ]
@@ -6471,9 +6471,9 @@
     {
       "ticker": "AMC",
       "name": "Amcor",
-      "price": 68.71,
-      "change_pct": 0.03,
-      "volume_vs_avg": 0.68,
+      "price": 68.19,
+      "change_pct": -0.76,
+      "volume_vs_avg": 0.79,
       "week52_high": 68.71,
       "week52_low": 49.12,
       "news_digest": "AI synthesis unavailable",
@@ -6482,9 +6482,9 @@
     {
       "ticker": "IHVV",
       "name": "iShares S&P500 ETF",
-      "price": 64.38,
-      "change_pct": 0.03,
-      "volume_vs_avg": 0.81,
+      "price": 64.74,
+      "change_pct": 0.56,
+      "volume_vs_avg": 2.38,
       "week52_high": 68.68,
       "week52_low": 55.76,
       "news_digest": "AI synthesis unavailable",
@@ -6493,9 +6493,9 @@
     {
       "ticker": "JHX",
       "name": "James Hardie",
-      "price": 43.7,
-      "change_pct": 0.21,
-      "volume_vs_avg": 1.17,
+      "price": 43.43,
+      "change_pct": -0.62,
+      "volume_vs_avg": 0.79,
       "week52_high": 43.85,
       "week52_low": 26.02,
       "news_digest": "AI synthesis unavailable",
@@ -6504,9 +6504,9 @@
     {
       "ticker": "LTR",
       "name": "Liontown Resources",
-      "price": 0.56,
-      "change_pct": 3.7,
-      "volume_vs_avg": 0.87,
+      "price": 0.57,
+      "change_pct": 0.88,
+      "volume_vs_avg": 0.79,
       "week52_high": 2.64,
       "week52_low": 0.53,
       "news_digest": "AI synthesis unavailable",
@@ -6515,9 +6515,9 @@
     {
       "ticker": "MQG",
       "name": "Macquarie Group",
-      "price": 238.62,
-      "change_pct": -0.07,
-      "volume_vs_avg": 0.74,
+      "price": 240.2,
+      "change_pct": 0.66,
+      "volume_vs_avg": 0.72,
       "week52_high": 263.8,
       "week52_low": 185.79,
       "news_digest": "AI synthesis unavailable",
@@ -6527,8 +6527,8 @@
       "ticker": "NIC",
       "name": "Nickel Industries",
       "price": 0.59,
-      "change_pct": 0.85,
-      "volume_vs_avg": 0.56,
+      "change_pct": 0.0,
+      "volume_vs_avg": 0.66,
       "week52_high": 1.1,
       "week52_low": 0.56,
       "news_digest": "AI synthesis unavailable",
@@ -6537,9 +6537,9 @@
     {
       "ticker": "PLS",
       "name": "Pilbara Minerals",
-      "price": 2.66,
-      "change_pct": 3.1,
-      "volume_vs_avg": 0.59,
+      "price": 2.75,
+      "change_pct": 3.38,
+      "volume_vs_avg": 0.46,
       "week52_high": 6.68,
       "week52_low": 2.56,
       "news_digest": "AI synthesis unavailable",
@@ -6548,20 +6548,20 @@
     {
       "ticker": "QRE",
       "name": "Qualitas Real Estate",
-      "price": 9.49,
-      "change_pct": 0.64,
-      "volume_vs_avg": 9.0,
+      "price": 9.62,
+      "change_pct": 1.37,
+      "volume_vs_avg": 0.29,
       "week52_high": 11.04,
-      "week52_low": 8.2,
+      "week52_low": 8.25,
       "news_digest": "AI synthesis unavailable",
       "has_announcement": false
     },
     {
       "ticker": "TLS",
       "name": "Telstra",
-      "price": 5.23,
-      "change_pct": 0.77,
-      "volume_vs_avg": 1.03,
+      "price": 5.27,
+      "change_pct": 0.76,
+      "volume_vs_avg": 1.06,
       "week52_high": 5.43,
       "week52_low": 4.52,
       "news_digest": "AI synthesis unavailable",
@@ -6570,9 +6570,9 @@
     {
       "ticker": "WEB",
       "name": "Webjet",
-      "price": 2.61,
-      "change_pct": -2.61,
-      "volume_vs_avg": 0.96,
+      "price": 2.67,
+      "change_pct": 2.3,
+      "volume_vs_avg": 1.01,
       "week52_high": 5.03,
       "week52_low": 2.23,
       "news_digest": "AI synthesis unavailable",
@@ -6581,9 +6581,9 @@
     {
       "ticker": "WOW",
       "name": "Woolworths",
-      "price": 41.97,
-      "change_pct": 0.36,
-      "volume_vs_avg": 1.08,
+      "price": 42.38,
+      "change_pct": 0.98,
+      "volume_vs_avg": 0.99,
       "week52_high": 42.69,
       "week52_low": 28.12,
       "news_digest": "AI synthesis unavailable",
@@ -6592,9 +6592,9 @@
     {
       "ticker": "WQG",
       "name": "WCM Quality Global Growth",
-      "price": 2.03,
-      "change_pct": -2.4,
-      "volume_vs_avg": 0.88,
+      "price": 1.99,
+      "change_pct": -1.97,
+      "volume_vs_avg": 0.68,
       "week52_high": 2.17,
       "week52_low": 1.59,
       "news_digest": "AI synthesis unavailable",
@@ -6604,9 +6604,9 @@
   "culture": [],
   "meta": {
     "briefing_type": "8am",
-    "generated_at": "2026-12-01T20:46:59.699363+11:00",
-    "date": "2026-12-01",
-    "display_date": "Tuesday 01 December 2026",
-    "display_time": "08:46 PM AEST"
+    "generated_at": "2026-12-03T03:38:20.193047+11:00",
+    "date": "2026-12-03",
+    "display_date": "Thursday 03 December 2026",
+    "display_time": "03:38 AM AEST"
   }
 }
