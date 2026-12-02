@@ -1,0 +1,245 @@
+{
+  "us_markets": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "price": 7395.66,
+      "change": -8.54,
+      "change_pct": -0.12,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24611.91,
+      "change": -188.14,
+      "change_pct": -0.76,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones",
+      "price": 51230.09,
+      "change": 294.76,
+      "change_pct": 0.58,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "price": 19.33,
+      "change": 0.07,
+      "change_pct": 0.36,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10yr Yield",
+      "price": 5.07,
+      "change": 0.02,
+      "change_pct": 0.4,
+      "trend_5d": "up"
+    }
+  ],
+  "asia_markets": [
+    {
+      "ticker": "^N225",
+      "name": "Nikkei 225",
+      "price": 60355.85,
+      "change": 285.1,
+      "change_pct": 0.47,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^HSI",
+      "name": "Hang Seng",
+      "price": 22663.35,
+      "change": -137.54,
+      "change_pct": -0.6,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "Shanghai Composite",
+      "price": 3667.76,
+      "change": 14.54,
+      "change_pct": 0.4,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^KS11",
+      "name": "KOSPI",
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
+    }
+  ],
+  "commodities": [
+    {
+      "ticker": "GC=F",
+      "name": "Gold",
+      "price": 3673.6,
+      "change_pct": 1.27
+    },
+    {
+      "ticker": "BZ=F",
+      "name": "Brent Crude",
+      "price": 93.05,
+      "change_pct": -1.84
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude",
+      "price": 87.58,
+      "change_pct": 1.35
+    }
+  ],
+  "asx200": {
+    "level": 9066.1,
+    "change_pct": 0.75
+  },
+  "fx": [
+    {
+      "ticker": "AUDUSD=X",
+      "name": "AUD/USD",
+      "current_rate": 0.664,
+      "change_pct": 0.3991
+    },
+    {
+      "ticker": "NZDUSD=X",
+      "name": "NZD/USD",
+      "current_rate": 0.5429,
+      "change_pct": 0.0195
+    },
+    {
+      "ticker": "AUDNZD=X",
+      "name": "AUD/NZD",
+      "current_rate": 1.223,
+      "change_pct": 0.3866
+    }
+  ],
+  "world_news": [
+    {
+      "headline": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Rubio warns Ukraine war risks spreading into other countries",
+      "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Russian drone strikes near Kyiv\u2019s German embassy as eight killed in attacks on Ukraine\u2019s capital \u2013 Europe live",
+      "summary": "<p>Zelenskyy says Russia is \u2018terrorising\u2019 city with daytime attacks </p><p><em>Oh \u2013 interesting.</em></p><p><strong>US secretary of state Marco Rubio is now speaking again in Brussels, and he offers some support \u2013 or at least understanding \u2013 for Poland\u2019s push to shoot down any Russian missiles flying towards Nato airspace over Ukraine.</strong></p><p><em>\u201cAny country in the world that\u2019s being attacked has the right to defend itself. <strong>And if someone shoots a missile at a country, and the country has the capability to shoot it down, it will.</strong></em></p><p><em>I<strong>f they want to shoot it over down over Ukrainian airspace, I\u2019d imagine they\u2019d have to coordinate that with Ukraine, but I don\u2019t know why that would be controversial.</strong></em></p> <a href=\"https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "The S\u00e1nchez era is over as Spain tilts to the right \u2013 but no one knows quite how far",
+      "summary": "<p>Alberto Nunez Feij\u00f3o of the People\u2019s party will likely lead a government that will include a far-right party for the first time since Franco\u2019s dictatorship</p><p><strong>\u2022 </strong><a href=\"https://www.theguardian.com/commentisfree/2018/mar/22/this-is-europe-sign-up-guardian-email-updates\"><strong>Don\u2019t get This Is Europe delivered to your inbox? Sign up here</strong></a></p><p>The bus stops and lamp-posts have been stripped of their campaign posters, the spiky rhetoric of the debates has softened to talk of respect and reconciliation and, after what seems like an eternity, a wrung-out Spain is waiting to see what shape its next government will take.</p><p>Two things, however, are patently obvious.</p> <a href=\"https://www.theguardian.com/world/2026/dec/02/the-sanchez-era-is-over-as-spain-moves-to-the-right-but-no-one-knows-quite-how-far\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Paraguay's ex-first lady arrested in wake of bank collapse",
+      "summary": "Leticia Ocampos, wife of jailed former President Santiago Pe\u00f1a, is suspected of money laundering, which she denies.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Russia says detained Japanese reporter was not operating as a journalist",
+      "summary": "Foreign Ministry accuses Yuki Imai of acting &#039;counter to the stated objectives of journalistic work&#039;.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Several people killed in Russian strike on Ukraine bus station",
+      "summary": "At least six people have been killed and 12 injured in a Russian strike on a bus station in Ukraine\u2019s Kharkiv.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "CAF Awards 2026 live: Winners, reactions and latest news",
+      "summary": "Follow our news and the winners&#039; announcement from the 2026 CAF Awards ceremony in Lagos, Nigeria, at 18:00 GMT.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Photos: Winter storm, flooding brings misery to millions in besieged Gaza",
+      "summary": "More than 20,000 flooded tents in Gaza camps highlight urgent humanitarian crisis as winter storm intensifies.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    }
+  ],
+  "narrative": {
+    "us_narrative": "Market narrative unavailable.",
+    "asia_narrative": "Market narrative unavailable."
+  },
+  "meta": {
+    "briefing_type": "7am",
+    "generated_at": "2026-12-03T02:55:48.316538+11:00",
+    "date": "2026-12-03",
+    "display_date": "Thursday 03 December 2026",
+    "display_time": "02:55 AM AEST"
+  }
+}
