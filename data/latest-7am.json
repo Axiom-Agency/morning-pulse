@@ -3,41 +3,41 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7395.66,
-      "change": -8.54,
-      "change_pct": -0.12,
+      "price": 7401.13,
+      "change": -0.13,
+      "change_pct": -0.0,
       "trend_5d": "up"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ",
-      "price": 24611.91,
-      "change": -188.14,
-      "change_pct": -0.76,
+      "price": 24757.67,
+      "change": 68.66,
+      "change_pct": 0.28,
       "trend_5d": "up"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 51230.09,
-      "change": 294.76,
-      "change_pct": 0.58,
+      "price": 51116.04,
+      "change": -141.28,
+      "change_pct": -0.28,
       "trend_5d": "up"
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "price": 19.33,
-      "change": 0.07,
-      "change_pct": 0.36,
+      "price": 18.87,
+      "change": 0.49,
+      "change_pct": 2.67,
       "trend_5d": "down"
     },
     {
       "ticker": "^TNX",
       "name": "US 10yr Yield",
-      "price": 5.07,
-      "change": 0.02,
-      "change_pct": 0.4,
+      "price": 5.08,
+      "change": 0.0,
+      "change_pct": 0.0,
       "trend_5d": "up"
     }
   ],
@@ -45,9 +45,9 @@
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 60355.85,
-      "change": 285.1,
-      "change_pct": 0.47,
+      "price": 60632.73,
+      "change": 276.88,
+      "change_pct": 0.46,
       "trend_5d": "flat"
     },
     {
@@ -56,22 +56,22 @@
       "price": 22663.35,
       "change": -137.54,
       "change_pct": -0.6,
-      "trend_5d": "up"
+      "trend_5d": "flat"
     },
     {
       "ticker": "000001.SS",
       "name": "Shanghai Composite",
-      "price": 3667.76,
-      "change": 14.54,
-      "change_pct": 0.4,
-      "trend_5d": "up"
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^KS11",
       "name": "KOSPI",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
+      "price": 5348.86,
+      "change": 64.28,
+      "change_pct": 1.22,
       "trend_5d": "flat"
     }
   ],
@@ -79,50 +79,50 @@
     {
       "ticker": "GC=F",
       "name": "Gold",
-      "price": 3673.6,
-      "change_pct": 1.27
+      "price": 3780.5,
+      "change_pct": 2.74
     },
     {
       "ticker": "BZ=F",
       "name": "Brent Crude",
-      "price": 93.05,
-      "change_pct": -1.84
+      "price": 90.17,
+      "change_pct": -5.41
     },
     {
       "ticker": "CL=F",
       "name": "WTI Crude",
-      "price": 87.58,
-      "change_pct": 1.35
+      "price": 84.35,
+      "change_pct": -3.03
     }
   ],
   "asx200": {
-    "level": 9066.1,
-    "change_pct": 0.75
+    "level": 9121.6,
+    "change_pct": 0.61
   },
   "fx": [
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.664,
-      "change_pct": 0.3991
+      "current_rate": 0.6628,
+      "change_pct": 0.0736
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.5429,
-      "change_pct": 0.0195
+      "current_rate": 0.5395,
+      "change_pct": -0.3652
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.223,
-      "change_pct": 0.3866
+      "current_rate": 1.2283,
+      "change_pct": 0.4966
     }
   ],
   "world_news": [
     {
-      "headline": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+      "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -132,19 +132,8 @@
       ]
     },
     {
-      "headline": "Rubio warns Ukraine war risks spreading into other countries",
-      "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "headline": "Russian drone strikes near Kyiv\u2019s German embassy as eight killed in attacks on Ukraine\u2019s capital \u2013 Europe live",
-      "summary": "<p>Zelenskyy says Russia is \u2018terrorising\u2019 city with daytime attacks </p><p><em>Oh \u2013 interesting.</em></p><p><strong>US secretary of state Marco Rubio is now speaking again in Brussels, and he offers some support \u2013 or at least understanding \u2013 for Poland\u2019s push to shoot down any Russian missiles flying towards Nato airspace over Ukraine.</strong></p><p><em>\u201cAny country in the world that\u2019s being attacked has the right to defend itself. <strong>And if someone shoots a missile at a country, and the country has the capability to shoot it down, it will.</strong></em></p><p><em>I<strong>f they want to shoot it over down over Ukrainian airspace, I\u2019d imagine they\u2019d have to coordinate that with Ukraine, but I don\u2019t know why that would be controversial.</strong></em></p> <a href=\"https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates\">Continue reading...</a>",
+      "headline": "Head of Canada\u2019s human rights museum resigns over Palestine exhibit controversy",
+      "summary": "<p>Isha Khan told staff of her departure after Nakba exhibition drew heavy criticism from Jewish Canadian groups</p><p>The head of Canada\u2019s human rights museum has resigned amid mounting controversy over an exhibition exploring the historical displacement of Palestinians.</p><p>On Thursday, Isha Khan, a former human rights lawyer, told staff at the Winnipeg-based Canadian Museum for Human Rights that she would leave the national museum after six years as chief executive officer.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -154,8 +143,8 @@
       ]
     },
     {
-      "headline": "The S\u00e1nchez era is over as Spain tilts to the right \u2013 but no one knows quite how far",
-      "summary": "<p>Alberto Nunez Feij\u00f3o of the People\u2019s party will likely lead a government that will include a far-right party for the first time since Franco\u2019s dictatorship</p><p><strong>\u2022 </strong><a href=\"https://www.theguardian.com/commentisfree/2018/mar/22/this-is-europe-sign-up-guardian-email-updates\"><strong>Don\u2019t get This Is Europe delivered to your inbox? Sign up here</strong></a></p><p>The bus stops and lamp-posts have been stripped of their campaign posters, the spiky rhetoric of the debates has softened to talk of respect and reconciliation and, after what seems like an eternity, a wrung-out Spain is waiting to see what shape its next government will take.</p><p>Two things, however, are patently obvious.</p> <a href=\"https://www.theguardian.com/world/2026/dec/02/the-sanchez-era-is-over-as-spain-moves-to-the-right-but-no-one-knows-quite-how-far\">Continue reading...</a>",
+      "headline": "US plans to send 500 international troops to Gaza \u2013 with no winter relief for Palestinians",
+      "summary": "<p>Maj Gen Jasper Jeffers describes vague mission to \u2018establish security and control and facilitate demilitarisation\u2019 </p><p>The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague and limited mandate that offered no meaningful relief to Palestinians enduring a fourth winter of displacement under attack.</p><p>The US president, Donald Trump, is pushing for progress on his <a href=\"https://www.theguardian.com/world/2026/aug/09/israel-rejects-us-led-15-point-gaza-peace-plan-says-netanyahu\">stalled \u201cpeace plan\u201d</a> for Gaza. Over a year after a nominal ceasefire agreement, Israeli attacks have killed more than 1,400 Palestinians, reconstruction has not begun, and Israeli limits on aid shipments are causing immense suffering.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -165,8 +154,63 @@
       ]
     },
     {
-      "headline": "Paraguay's ex-first lady arrested in wake of bank collapse",
-      "summary": "Leticia Ocampos, wife of jailed former President Santiago Pe\u00f1a, is suspected of money laundering, which she denies.",
+      "headline": "Manchester United crisis: How much would Premier League relegation cost?",
+      "summary": "Man United face Coventry on Saturday in what is seen as a must win in scrap against the financial hazard of relegation.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Russia summons UK and French ambassadors over dubious transcript of alleged plot to aid Ukraine",
+      "summary": "<p>The Kremlin\u2019s embrace of the transcript seems to bolster its strategy of portraying France and the UK as hostile powers</p><p>Russia\u2019s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious transcript of a phone call in which Andy Burnham and <a href=\"https://www.theguardian.com/world/emmanuel-macron\">Emmanuel Macron</a> supposedly plotted to aid <a href=\"https://www.theguardian.com/world/ukraine\">Ukraine</a> in order to seize Kaliningrad and drive <a href=\"https://www.theguardian.com/world/russia\">Russia</a> \u201cback into the steppes\u201d.</p><p>A purported Japanese-language transcript of their phone call, which the UK and France have both called fake, was first posted by an anonymous blogger and then widely reported in Russian state media, before being endorsed by <a href=\"https://www.theguardian.com/world/vladimir-putin\">Vladimir Putin</a>\u2019s personal spokesman on Thursday.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Jared Kushner sues publisher over book claiming he controlled \u2018slush fund\u2019",
+      "summary": "The book alleges Kushner received billions from Middle Eastern leaders in his role as a senior government adviser.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Norway drops Nobel Peace Prize chair in unprecedented move",
+      "summary": "Norway\u2019s ruling party declined to renominate Nobel Peace Prize chair for a second term, breaking a 125-year tradition.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Lebanon\u2019s government faces test of will in clashes with Hezbollah over arms shipment",
+      "summary": "<p>Seizure of explosives destined for militants has sparked country\u2019s sharpest civil confrontation in almost 20 years</p><p>In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The soldiers at the checkpoint, noticing that the minivan was overloaded, waved it to the side for a routine inspection. What they found inside was anything but ordinary: the vehicle was packed full of hundreds of pounds of explosives. Its two drivers were arrested.</p><p>Three months later, what was supposed to be a routine traffic stop has turned into a case that has rocked Lebanon. The explosives were destined for Hezbollah militants in the south of the country and, according to the group, were essential to the group\u2019s ability to protect Lebanon from Israel. The Lebanese government disagreed, saying the state should be the sole owner of arms and the only party that could take the decision to go to war with Israel.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -176,52 +220,8 @@
       ]
     },
     {
-      "headline": "Russia says detained Japanese reporter was not operating as a journalist",
-      "summary": "Foreign Ministry accuses Yuki Imai of acting &#039;counter to the stated objectives of journalistic work&#039;.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Several people killed in Russian strike on Ukraine bus station",
-      "summary": "At least six people have been killed and 12 injured in a Russian strike on a bus station in Ukraine\u2019s Kharkiv.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "CAF Awards 2026 live: Winners, reactions and latest news",
-      "summary": "Follow our news and the winners&#039; announcement from the 2026 CAF Awards ceremony in Lagos, Nigeria, at 18:00 GMT.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "headline": "Photos: Winter storm, flooding brings misery to millions in besieged Gaza",
-      "summary": "More than 20,000 flooded tents in Gaza camps highlight urgent humanitarian crisis as winter storm intensifies.",
+      "headline": "Ethiopia\u2019s PM Abiy Ahmed to become president amid constitutional overhaul",
+      "summary": "Ethiopia will adopt a presidential system in 2027, to replace the current parliamentary republic.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -237,9 +237,9 @@
   },
   "meta": {
     "briefing_type": "7am",
-    "generated_at": "2026-12-03T02:55:48.316538+11:00",
-    "date": "2026-12-03",
-    "display_date": "Thursday 03 December 2026",
-    "display_time": "02:55 AM AEST"
+    "generated_at": "2026-12-04T07:24:50.847225+11:00",
+    "date": "2026-12-04",
+    "display_date": "Friday 04 December 2026",
+    "display_time": "07:24 AM AEST"
   }
 }
