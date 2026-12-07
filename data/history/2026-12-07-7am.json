@@ -1,0 +1,245 @@
+{
+  "us_markets": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "price": 7297.07,
+      "change": -108.91,
+      "change_pct": -1.47,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24186.78,
+      "change": -586.24,
+      "change_pct": -2.37,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones",
+      "price": 50760.79,
+      "change": -396.08,
+      "change_pct": -0.77,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "price": 21.67,
+      "change": 3.21,
+      "change_pct": 17.39,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10yr Yield",
+      "price": 5.02,
+      "change": -0.06,
+      "change_pct": -1.18,
+      "trend_5d": "up"
+    }
+  ],
+  "asia_markets": [
+    {
+      "ticker": "^N225",
+      "name": "Nikkei 225",
+      "price": 59572.07,
+      "change": -372.66,
+      "change_pct": -0.62,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^HSI",
+      "name": "Hang Seng",
+      "price": 22272.52,
+      "change": -264.1,
+      "change_pct": -1.17,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "Shanghai Composite",
+      "price": 3618.69,
+      "change": -45.33,
+      "change_pct": -1.24,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^KS11",
+      "name": "KOSPI",
+      "price": 5167.48,
+      "change": -74.07,
+      "change_pct": -1.41,
+      "trend_5d": "down"
+    }
+  ],
+  "commodities": [
+    {
+      "ticker": "GC=F",
+      "name": "Gold",
+      "price": 3798.0,
+      "change_pct": 0.39
+    },
+    {
+      "ticker": "BZ=F",
+      "name": "Brent Crude",
+      "price": 92.57,
+      "change_pct": 1.03
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude",
+      "price": 83.98,
+      "change_pct": 1.0
+    }
+  ],
+  "asx200": {
+    "level": 9153.4,
+    "change_pct": -0.09
+  },
+  "fx": [
+    {
+      "ticker": "AUDUSD=X",
+      "name": "AUD/USD",
+      "current_rate": 0.6574,
+      "change_pct": -0.7045
+    },
+    {
+      "ticker": "NZDUSD=X",
+      "name": "NZD/USD",
+      "current_rate": 0.5373,
+      "change_pct": -0.3046
+    },
+    {
+      "ticker": "AUDNZD=X",
+      "name": "AUD/NZD",
+      "current_rate": 1.2231,
+      "change_pct": -0.4331
+    }
+  ],
+  "world_news": [
+    {
+      "headline": "Eisenkot says he's ready to form Israeli government",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Eisenkot wants to be different from Netanyahu",
+      "summary": "Al Jazeera\u2019s Marwan Bishara says Eisenkot\u2019s bid to replace Netanyahu is a turning point for Israeli politics.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Context as Eisenkot says he has formed a new government in Israel",
+      "summary": "Gadi Eisenkot says he is ready to present a new government to Israel\u2019s parliament, potentially ending Netanyahu&#039;s rule.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Houthis strike Riyadh\u2019s Al Faisaliah Tower and power plant on Saudi resort island",
+      "summary": "<p>Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security</p><p>Yemen\u2019s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia\u2019s capital and a power plant on the kingdom\u2019s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war.</p><p>The drone strike on Al Faisaliah Tower in Riyadh, the <a href=\"https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile\">second such attack in days</a> on a high-rise, caused a blast to ring out around the city centre. Police cordoned off an area around the 267-metre (875-foot) tower as ambulances attended the scene.</p> <a href=\"https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "New coach out to prevent AFLW player exodus from struggling Saints",
+      "summary": "St Kilda names former Brisbane assistant coach Phil Lovett as the Saints new AFLW coach and his first task is to convince a trio of players, including forward Jesse Tawhiao-Wardlaw, to stay.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "ABC Australia"
+      ]
+    },
+    {
+      "headline": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
+      "summary": "<p>Liberal senator defamed Central Land Council chief executive Les Turner in a media release </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land council $150,000 in damages over a defamatory press release.</p><p>The Central Land Council chief executive, Lesley Turner, <a href=\"https://www.theguardian.com/australia-news/2025/oct/28/jacinta-nampijinpa-price-didnt-care-about-making-false-claims-defamation-trial-told\">sued Price over a July 2024 media release</a> that claimed there was a no-confidence motion against him.</p><p><strong><a href=\"https://www.theguardian.com/australia-news/2026/aug/28/politics-really-newsletter-guardian-australia-free-best-daily-auspol-email-subscribe?CMP=copyembed\">Sign up for Guardian Australia\u2019s Politics, really newsletter here</a></strong></p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "US military launches another boat strike in Caribbean Sea, killing two",
+      "summary": "The death toll from Donald Trump&#039;s boat-strike campaign has risen to more than 250 since its launch in September 2025.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Justice on wheels: Inside Harare\u2019s new mobile courtroom",
+      "summary": "Mobile courtrooms bring justice closer to Zimbabwe\u2019s underserved communities.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Rugby 7s 'trailblazer' joins NRLW premiers, Aussies claim Cape Town silver",
+      "summary": "The Sydney Roosters sign an Australian rugby sevens great, as they look ahead to their NRLW premiership defence in 2027.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "ABC Australia"
+      ]
+    }
+  ],
+  "narrative": {
+    "us_narrative": "Market narrative unavailable.",
+    "asia_narrative": "Market narrative unavailable."
+  },
+  "meta": {
+    "briefing_type": "7am",
+    "generated_at": "2026-12-07T12:43:45.463495+11:00",
+    "date": "2026-12-07",
+    "display_date": "Monday 07 December 2026",
+    "display_time": "12:43 PM AEST"
+  }
+}

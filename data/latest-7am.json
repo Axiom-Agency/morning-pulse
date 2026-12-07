@@ -3,41 +3,41 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7401.13,
-      "change": -0.13,
-      "change_pct": -0.0,
-      "trend_5d": "up"
+      "price": 7297.07,
+      "change": -108.91,
+      "change_pct": -1.47,
+      "trend_5d": "down"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ",
-      "price": 24757.67,
-      "change": 68.66,
-      "change_pct": 0.28,
-      "trend_5d": "up"
+      "price": 24186.78,
+      "change": -586.24,
+      "change_pct": -2.37,
+      "trend_5d": "down"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 51116.04,
-      "change": -141.28,
-      "change_pct": -0.28,
-      "trend_5d": "up"
+      "price": 50760.79,
+      "change": -396.08,
+      "change_pct": -0.77,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "price": 18.87,
-      "change": 0.49,
-      "change_pct": 2.67,
+      "price": 21.67,
+      "change": 3.21,
+      "change_pct": 17.39,
       "trend_5d": "down"
     },
     {
       "ticker": "^TNX",
       "name": "US 10yr Yield",
-      "price": 5.08,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "price": 5.02,
+      "change": -0.06,
+      "change_pct": -1.18,
       "trend_5d": "up"
     }
   ],
@@ -45,84 +45,84 @@
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 60632.73,
-      "change": 276.88,
-      "change_pct": 0.46,
-      "trend_5d": "flat"
+      "price": 59572.07,
+      "change": -372.66,
+      "change_pct": -0.62,
+      "trend_5d": "down"
     },
     {
       "ticker": "^HSI",
       "name": "Hang Seng",
-      "price": 22663.35,
-      "change": -137.54,
-      "change_pct": -0.6,
+      "price": 22272.52,
+      "change": -264.1,
+      "change_pct": -1.17,
       "trend_5d": "flat"
     },
     {
       "ticker": "000001.SS",
       "name": "Shanghai Composite",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
+      "price": 3618.69,
+      "change": -45.33,
+      "change_pct": -1.24,
       "trend_5d": "flat"
     },
     {
       "ticker": "^KS11",
       "name": "KOSPI",
-      "price": 5348.86,
-      "change": 64.28,
-      "change_pct": 1.22,
-      "trend_5d": "flat"
+      "price": 5167.48,
+      "change": -74.07,
+      "change_pct": -1.41,
+      "trend_5d": "down"
     }
   ],
   "commodities": [
     {
       "ticker": "GC=F",
       "name": "Gold",
-      "price": 3780.5,
-      "change_pct": 2.74
+      "price": 3798.0,
+      "change_pct": 0.39
     },
     {
       "ticker": "BZ=F",
       "name": "Brent Crude",
-      "price": 90.17,
-      "change_pct": -5.41
+      "price": 92.57,
+      "change_pct": 1.03
     },
     {
       "ticker": "CL=F",
       "name": "WTI Crude",
-      "price": 84.35,
-      "change_pct": -3.03
+      "price": 83.98,
+      "change_pct": 1.0
     }
   ],
   "asx200": {
-    "level": 9121.6,
-    "change_pct": 0.61
+    "level": 9153.4,
+    "change_pct": -0.09
   },
   "fx": [
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.6628,
-      "change_pct": 0.0736
+      "current_rate": 0.6574,
+      "change_pct": -0.7045
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.5395,
-      "change_pct": -0.3652
+      "current_rate": 0.5373,
+      "change_pct": -0.3046
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.2283,
-      "change_pct": 0.4966
+      "current_rate": 1.2231,
+      "change_pct": -0.4331
     }
   ],
   "world_news": [
     {
-      "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "headline": "Eisenkot says he's ready to form Israeli government",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -132,30 +132,8 @@
       ]
     },
     {
-      "headline": "Head of Canada\u2019s human rights museum resigns over Palestine exhibit controversy",
-      "summary": "<p>Isha Khan told staff of her departure after Nakba exhibition drew heavy criticism from Jewish Canadian groups</p><p>The head of Canada\u2019s human rights museum has resigned amid mounting controversy over an exhibition exploring the historical displacement of Palestinians.</p><p>On Thursday, Isha Khan, a former human rights lawyer, told staff at the Winnipeg-based Canadian Museum for Human Rights that she would leave the national museum after six years as chief executive officer.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "US plans to send 500 international troops to Gaza \u2013 with no winter relief for Palestinians",
-      "summary": "<p>Maj Gen Jasper Jeffers describes vague mission to \u2018establish security and control and facilitate demilitarisation\u2019 </p><p>The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague and limited mandate that offered no meaningful relief to Palestinians enduring a fourth winter of displacement under attack.</p><p>The US president, Donald Trump, is pushing for progress on his <a href=\"https://www.theguardian.com/world/2026/aug/09/israel-rejects-us-led-15-point-gaza-peace-plan-says-netanyahu\">stalled \u201cpeace plan\u201d</a> for Gaza. Over a year after a nominal ceasefire agreement, Israeli attacks have killed more than 1,400 Palestinians, reconstruction has not begun, and Israeli limits on aid shipments are causing immense suffering.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Manchester United crisis: How much would Premier League relegation cost?",
-      "summary": "Man United face Coventry on Saturday in what is seen as a must win in scrap against the financial hazard of relegation.",
+      "headline": "Eisenkot wants to be different from Netanyahu",
+      "summary": "Al Jazeera\u2019s Marwan Bishara says Eisenkot\u2019s bid to replace Netanyahu is a turning point for Israeli politics.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -165,19 +143,8 @@
       ]
     },
     {
-      "headline": "Russia summons UK and French ambassadors over dubious transcript of alleged plot to aid Ukraine",
-      "summary": "<p>The Kremlin\u2019s embrace of the transcript seems to bolster its strategy of portraying France and the UK as hostile powers</p><p>Russia\u2019s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious transcript of a phone call in which Andy Burnham and <a href=\"https://www.theguardian.com/world/emmanuel-macron\">Emmanuel Macron</a> supposedly plotted to aid <a href=\"https://www.theguardian.com/world/ukraine\">Ukraine</a> in order to seize Kaliningrad and drive <a href=\"https://www.theguardian.com/world/russia\">Russia</a> \u201cback into the steppes\u201d.</p><p>A purported Japanese-language transcript of their phone call, which the UK and France have both called fake, was first posted by an anonymous blogger and then widely reported in Russian state media, before being endorsed by <a href=\"https://www.theguardian.com/world/vladimir-putin\">Vladimir Putin</a>\u2019s personal spokesman on Thursday.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Jared Kushner sues publisher over book claiming he controlled \u2018slush fund\u2019",
-      "summary": "The book alleges Kushner received billions from Middle Eastern leaders in his role as a senior government adviser.",
+      "headline": "Context as Eisenkot says he has formed a new government in Israel",
+      "summary": "Gadi Eisenkot says he is ready to present a new government to Israel\u2019s parliament, potentially ending Netanyahu&#039;s rule.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -187,19 +154,8 @@
       ]
     },
     {
-      "headline": "Norway drops Nobel Peace Prize chair in unprecedented move",
-      "summary": "Norway\u2019s ruling party declined to renominate Nobel Peace Prize chair for a second term, breaking a 125-year tradition.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Lebanon\u2019s government faces test of will in clashes with Hezbollah over arms shipment",
-      "summary": "<p>Seizure of explosives destined for militants has sparked country\u2019s sharpest civil confrontation in almost 20 years</p><p>In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The soldiers at the checkpoint, noticing that the minivan was overloaded, waved it to the side for a routine inspection. What they found inside was anything but ordinary: the vehicle was packed full of hundreds of pounds of explosives. Its two drivers were arrested.</p><p>Three months later, what was supposed to be a routine traffic stop has turned into a case that has rocked Lebanon. The explosives were destined for Hezbollah militants in the south of the country and, according to the group, were essential to the group\u2019s ability to protect Lebanon from Israel. The Lebanese government disagreed, saying the state should be the sole owner of arms and the only party that could take the decision to go to war with Israel.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel\">Continue reading...</a>",
+      "headline": "Houthis strike Riyadh\u2019s Al Faisaliah Tower and power plant on Saudi resort island",
+      "summary": "<p>Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security</p><p>Yemen\u2019s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia\u2019s capital and a power plant on the kingdom\u2019s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war.</p><p>The drone strike on Al Faisaliah Tower in Riyadh, the <a href=\"https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile\">second such attack in days</a> on a high-rise, caused a blast to ring out around the city centre. Police cordoned off an area around the 267-metre (875-foot) tower as ambulances attended the scene.</p> <a href=\"https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -209,8 +165,30 @@
       ]
     },
     {
-      "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+      "headline": "New coach out to prevent AFLW player exodus from struggling Saints",
+      "summary": "St Kilda names former Brisbane assistant coach Phil Lovett as the Saints new AFLW coach and his first task is to convince a trio of players, including forward Jesse Tawhiao-Wardlaw, to stay.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "ABC Australia"
+      ]
+    },
+    {
+      "headline": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
+      "summary": "<p>Liberal senator defamed Central Land Council chief executive Les Turner in a media release </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land council $150,000 in damages over a defamatory press release.</p><p>The Central Land Council chief executive, Lesley Turner, <a href=\"https://www.theguardian.com/australia-news/2025/oct/28/jacinta-nampijinpa-price-didnt-care-about-making-false-claims-defamation-trial-told\">sued Price over a July 2024 media release</a> that claimed there was a no-confidence motion against him.</p><p><strong><a href=\"https://www.theguardian.com/australia-news/2026/aug/28/politics-really-newsletter-guardian-australia-free-best-daily-auspol-email-subscribe?CMP=copyembed\">Sign up for Guardian Australia\u2019s Politics, really newsletter here</a></strong></p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -220,14 +198,36 @@
       ]
     },
     {
-      "headline": "Ethiopia\u2019s PM Abiy Ahmed to become president amid constitutional overhaul",
-      "summary": "Ethiopia will adopt a presidential system in 2027, to replace the current parliamentary republic.",
+      "headline": "US military launches another boat strike in Caribbean Sea, killing two",
+      "summary": "The death toll from Donald Trump&#039;s boat-strike campaign has risen to more than 250 since its launch in September 2025.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
         "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Justice on wheels: Inside Harare\u2019s new mobile courtroom",
+      "summary": "Mobile courtrooms bring justice closer to Zimbabwe\u2019s underserved communities.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Rugby 7s 'trailblazer' joins NRLW premiers, Aussies claim Cape Town silver",
+      "summary": "The Sydney Roosters sign an Australian rugby sevens great, as they look ahead to their NRLW premiership defence in 2027.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "ABC Australia"
       ]
     }
   ],
@@ -237,9 +237,9 @@
   },
   "meta": {
     "briefing_type": "7am",
-    "generated_at": "2026-12-04T07:24:50.847225+11:00",
-    "date": "2026-12-04",
-    "display_date": "Friday 04 December 2026",
-    "display_time": "07:24 AM AEST"
+    "generated_at": "2026-12-07T12:43:45.463495+11:00",
+    "date": "2026-12-07",
+    "display_date": "Monday 07 December 2026",
+    "display_time": "12:43 PM AEST"
   }
 }
