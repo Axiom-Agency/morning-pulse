@@ -3,41 +3,41 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7222.54,
-      "change": -74.53,
-      "change_pct": -1.02,
+      "price": 7257.08,
+      "change": 34.54,
+      "change_pct": 0.48,
       "trend_5d": "down"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ",
-      "price": 23826.04,
-      "change": -360.74,
-      "change_pct": -1.49,
+      "price": 24026.11,
+      "change": 200.07,
+      "change_pct": 0.84,
       "trend_5d": "down"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 50420.61,
-      "change": -340.18,
-      "change_pct": -0.67,
+      "price": 50738.8,
+      "change": 318.19,
+      "change_pct": 0.63,
       "trend_5d": "down"
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "price": 23.26,
-      "change": 1.59,
-      "change_pct": 7.34,
+      "price": 21.83,
+      "change": -1.43,
+      "change_pct": -6.15,
       "trend_5d": "up"
     },
     {
       "ticker": "^TNX",
       "name": "US 10yr Yield",
       "price": 5.0,
-      "change": -0.02,
-      "change_pct": -0.4,
+      "change": -0.0,
+      "change_pct": -0.0,
       "trend_5d": "down"
     }
   ],
@@ -45,33 +45,33 @@
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 59982.38,
-      "change": 359.02,
-      "change_pct": 0.6,
+      "price": 59345.89,
+      "change": -666.44,
+      "change_pct": -1.11,
       "trend_5d": "down"
     },
     {
       "ticker": "^HSI",
       "name": "Hang Seng",
-      "price": 22582.77,
-      "change": 230.91,
-      "change_pct": 1.03,
+      "price": 22324.93,
+      "change": -227.85,
+      "change_pct": -1.01,
       "trend_5d": "down"
     },
     {
       "ticker": "000001.SS",
       "name": "Shanghai Composite",
-      "price": 3638.18,
-      "change": 37.56,
-      "change_pct": 1.04,
+      "price": 3618.89,
+      "change": -20.7,
+      "change_pct": -0.57,
       "trend_5d": "down"
     },
     {
       "ticker": "^KS11",
       "name": "KOSPI",
-      "price": 5316.75,
-      "change": 92.81,
-      "change_pct": 1.78,
+      "price": 5280.95,
+      "change": -47.46,
+      "change_pct": -0.89,
       "trend_5d": "down"
     }
   ],
@@ -79,50 +79,72 @@
     {
       "ticker": "GC=F",
       "name": "Gold",
-      "price": 3810.7,
-      "change_pct": 0.68
+      "price": 3806.9,
+      "change_pct": 0.58
     },
     {
       "ticker": "BZ=F",
       "name": "Brent Crude",
-      "price": 89.6,
-      "change_pct": -0.32
+      "price": 88.37,
+      "change_pct": -1.69
     },
     {
       "ticker": "CL=F",
       "name": "WTI Crude",
-      "price": 81.24,
-      "change_pct": -0.43
+      "price": 82.3,
+      "change_pct": 0.87
     }
   ],
   "asx200": {
-    "level": 9135.8,
-    "change_pct": -0.07
+    "level": 9094.7,
+    "change_pct": -0.45
   },
   "fx": [
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.6577,
-      "change_pct": -0.1381
+      "current_rate": 0.6595,
+      "change_pct": 0.2214
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.5408,
-      "change_pct": 0.5549
+      "current_rate": 0.5435,
+      "change_pct": 0.6549
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.2158,
-      "change_pct": -0.7145
+      "current_rate": 1.2136,
+      "change_pct": -0.3907
     }
   ],
   "world_news": [
     {
-      "headline": "Messi to consider football future \u2018year by year\u2019 after difficult period",
-      "summary": "The star forward led Argentina to the World Cup final in July before losing his father, Jorge, the following month.",
+      "headline": "Alan Jones\u2019s graphic texts about alleged victim\u2019s genitals were not \u2018just meaningless banter\u2019, prosecutor says",
+      "summary": "<p>Crown tells trial messages from veteran broadcaster appear to be \u2018implicit invitation to sexual activity\u2019</p><ul><li><p>Listen to the podcast <a href=\"https://www.theguardian.com/australia-news/series/alan-jones-on-trial\">Alan Jones on Trial</a></p></li><li><p><a href=\"https://www.theguardian.com/media/article/2024/aug/28/weekly-beast-email-austrailan-media-diary-free-newsletter-subscribe-sign-up?CMP=cvau_sfl\">Sign up for Guardian Australia\u2019s free weekly media newsletter here</a></p></li></ul><p>Alan Jones\u2019s graphic texts about the genitals of a man he allegedly indecently assaulted are not banter but a sign of sexual attraction, prosecutors have argued.</p><p>The former top-rating radio host, 85, is accused of acting on sexual interest in men significantly younger than himself by kissing and groping them without invitation or consent.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Houthis hit Saudi Arabia\u2019s landmark Kingdom Tower in latest attack on Riyadh",
+      "summary": "<p>Thirteen people were injured in the attack, which is the third strike on a major skyscraper in the Saudi capital in a week</p><p>Saudi Arabia\u2019s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in yet another strike by the Iran-aligned \u2060group on a Saudi landmark.</p><p>Thirteen people \u2060were injured when a \u200bprojectile launched by Yemen\u2019s Houthis struck the tower in Riyadh, Saudi Arabia\u2019s civil defence authority said in the early hours of Wednesday.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "AI is \u2018slipping beyond our control\u2019, top Microsoft executive warns",
+      "summary": "Microsoft&#039;s second-ranking executive calls for \u2018bolder approach\u2019 to AI regulation, \u2018comprehensive\u2019 federal legislation.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -132,30 +154,8 @@
       ]
     },
     {
-      "headline": "Super Netball defies player opposition with new rules",
-      "summary": "Super Netball will go ahead with a series of rule changes for the 2027 season despite vocal opposition from players and umpires.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "ABC Australia"
-      ]
-    },
-    {
-      "headline": "Trump demands \u2018retribution\u2019 over fatal subway attack",
-      "summary": "US President Donald Trump called a 13-year-old murder suspect an \u2018animal\u2019 in the fatal beating of a Chinese chef in NYC.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Two years after Assad, optimism gives way to realism in Syria",
-      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -165,8 +165,41 @@
       ]
     },
     {
-      "headline": "ICE officer kicked in head as their suspect escapes",
-      "summary": "An ICE agent was kicked in the face by a bystander while pinning a man down during an arrest in Los Angeles.",
+      "headline": "Tasmanian salmon farms granted emergency permit for florfenicol to manage disease",
+      "summary": "<p>Conservation groups, fishers and the Greens express concerns about use of antibiotic under permit valid for seven months</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Australia\u2019s veterinary medicines regulator has granted an emergency permit allowing the use of the antibiotic florfenicol in farmed salmon in <a href=\"https://www.theguardian.com/australia-news/tasmania\">Tasmania</a>, amid concerns from conservation groups, fishers and the Greens.</p><p>The Australian Pesticides and Veterinary Medicines Authority (APVMA) on Wednesday said it had granted the permit for use in the state\u2019s south-east \u201cfollowing a rigorous scientific assessment\u201d.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/09/tasmanian-salmon-farms-antibiotic-florfenicol-emergency-permit\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+      "summary": "<p>Minister for cybersecurity says it used to take years for bad actors to find and exploit vulnerabilities, but now it can be done in just 31 minutes</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Tony Burke has warned that cyber-attackers have access to tools that were previously \u201cunheard of\u201d as Woolworths\u2019 website and apps remain offline after <a href=\"https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack\">a second cyber-attack</a> in less than a week.</p><p>Woolworths on Wednesday assured customers they could still make purchases in-person as all stores remained open and its Everyday Rewards service was still operational after the breach, which it first reported on Tuesday.</p><p><strong><a href=\"https://www.theguardian.com/email-newsletters?CMP=copyembed&amp;CMP=emailbutton\">Sign up for the Breaking News Australia email</a></strong></p> <a href=\"https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court",
+      "summary": "<p>Simon Peter Carman appeared confused as he faced court accused of murdering Tunchanok Donhomla, 17, and stuffing her body in a suitcase</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The Australian man accused of murdering a Thai teenager found dumped in a suitcase has voiced deep concerns about his defence case, arguing with his lawyers in court and asking a translator to change parts of his statement.</p><p>Simon Peter Carman, from Perth, appeared confused by the case and started delivering his version of events from the sidelines of his three-day trial in Pattaya provincial court on Tuesday.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "US Supreme Court weighs Arizona\u2019s proof-of-citizenship voter requirements",
+      "summary": "Republicans have largely backed the requirements, while advocacy groups warn they could disenfranchise eligible voters.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -176,58 +209,25 @@
       ]
     },
     {
-      "headline": "Perth Bears announce sanction for Mal Meninga",
-      "summary": "Perth Bears announce the punishment for inaugural coach Mal Meninga after he was charged with drink driving earlier this week.",
+      "headline": "An economic \u2018reckoning\u2019? US Treasury\u2019s Bessent announces new Iran sanctions",
+      "summary": "The Treasury Department targets shipping companies, individuals and two tankers as part of Operation Economic Outcast.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
-        "ABC Australia"
+        "Al Jazeera"
       ]
     },
     {
-      "headline": "Woolworths online shopping shut down after second cyber-attack",
-      "summary": "<p>Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Woolworths has shut down its online shopping services, with customers unable to access either the app or website, after the second cyber-attack on the company within days.</p><p>People trying to access the company\u2019s website on Tuesday afternoon found a message saying: \u201cWe understand this is an inconvenience. We\u2019re currently fixing the issue, and we\u2019ll have the website back as soon as possible. Thank you.\u201d</p> <a href=\"https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack\">Continue reading...</a>",
+      "headline": "Brazilian crime boss expelled by Bolivia after hospital shootout",
+      "summary": "Bolivia has expelled alleged Brazilian crime boss Engir Junior de Almeida Maia a day after a brazen hospital shootout.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
-      "summary": "<p>Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A Sydney accountant allegedly spied for China\u2019s civilian intelligence agency by compiling information on Australian leaders and hiring a private investigator, the Australian federal police has said.</p><p>Yixin Shen, a 40-year-old Australian citizen, has been charged with intentional foreign interference and knowingly supporting a foreign intelligence agency after being arrested in the Sydney CBD on Tuesday morning.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "\u2018My goal is to get to Saudi Arabia\u2019: the east Africans trapped in Yemen",
-      "summary": "<p>Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes</p><p>In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate and told them to get out. They would have to walk the rest of the way.</p><p>It took Daniel, 25, and his relatives a week to reach Aden after walking hundreds of miles, their only rest given by the occasional lorry driver who would pick up hitchhikers. Once in Aden Daniel was surprised to find there was no work for him \u2013 and the friends he knew from Ethiopia were sleeping in the streets.</p> <a href=\"https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "More than half of EU residents now face curbs on speech and protest, report finds",
-      "summary": "<p>France, Italy and Germany among countries rated \u2018obstructed\u2019 by Civicus Monitor after year of crackdowns in bloc</p><p>Fundamental democratic freedoms are being eroded across the EU, with more than half the bloc\u2019s population living in countries where the right to protest, speak freely and organise is now significantly restricted, according to a stark global assessment.</p><p>Portugal and Sweden this year joined a growing list of EU member states sliding backwards on basic civil liberties as mass arrests of demonstrators, police violence and threats against journalists increasingly test the bloc\u2019s record on human rights, <a href=\"https://web.civicus.org/GlobalFindings2026\">the report</a> found.</p> <a href=\"https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
+        "Al Jazeera"
       ]
     }
   ],
@@ -237,9 +237,9 @@
   },
   "meta": {
     "briefing_type": "7am",
-    "generated_at": "2026-12-08T17:38:49.033474+11:00",
-    "date": "2026-12-08",
-    "display_date": "Tuesday 08 December 2026",
-    "display_time": "05:38 PM AEST"
+    "generated_at": "2026-12-09T15:31:54.981347+11:00",
+    "date": "2026-12-09",
+    "display_date": "Wednesday 09 December 2026",
+    "display_time": "03:31 PM AEST"
   }
 }
