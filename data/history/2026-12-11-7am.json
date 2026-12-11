@@ -1,0 +1,245 @@
+{
+  "us_markets": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "price": 7046.57,
+      "change": -211.5,
+      "change_pct": -2.91,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "price": 23334.34,
+      "change": -729.04,
+      "change_pct": -3.03,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones",
+      "price": 49148.59,
+      "change": -1586.58,
+      "change_pct": -3.13,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "price": 27.03,
+      "change": 0.8,
+      "change_pct": 3.05,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10yr Yield",
+      "price": 4.93,
+      "change": -0.01,
+      "change_pct": -0.2,
+      "trend_5d": "down"
+    }
+  ],
+  "asia_markets": [
+    {
+      "ticker": "^N225",
+      "name": "Nikkei 225",
+      "price": 57564.61,
+      "change": -2249.43,
+      "change_pct": -3.76,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^HSI",
+      "name": "Hang Seng",
+      "price": 22227.41,
+      "change": -197.02,
+      "change_pct": -0.88,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "Shanghai Composite",
+      "price": 3629.1,
+      "change": -23.61,
+      "change_pct": -0.65,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^KS11",
+      "name": "KOSPI",
+      "price": 5064.32,
+      "change": -286.77,
+      "change_pct": -5.36,
+      "trend_5d": "down"
+    }
+  ],
+  "commodities": [
+    {
+      "ticker": "GC=F",
+      "name": "Gold",
+      "price": 3751.9,
+      "change_pct": 0.16
+    },
+    {
+      "ticker": "BZ=F",
+      "name": "Brent Crude",
+      "price": 84.13,
+      "change_pct": -6.71
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude",
+      "price": 77.98,
+      "change_pct": -4.8
+    }
+  ],
+  "asx200": {
+    "level": 8874.8,
+    "change_pct": -2.44
+  },
+  "fx": [
+    {
+      "ticker": "AUDUSD=X",
+      "name": "AUD/USD",
+      "current_rate": 0.6532,
+      "change_pct": -1.0407
+    },
+    {
+      "ticker": "NZDUSD=X",
+      "name": "NZD/USD",
+      "current_rate": 0.5398,
+      "change_pct": -0.7519
+    },
+    {
+      "ticker": "AUDNZD=X",
+      "name": "AUD/NZD",
+      "current_rate": 1.21,
+      "change_pct": -0.304
+    }
+  ],
+  "world_news": [
+    {
+      "headline": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Impact 'very real', says security analyst who says he exploited flaws",
+      "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "French PM faces no-confidence motions over social security budget plans for 2027 \u2013 Europe live",
+      "summary": "<p>S\u00e9bastien Lecornu has made a concession to Marine Le Pen\u2019s National Rally in a bid to win their support</p><p>Meanwhile, <strong>I am also monitoring reports of a car explosion near Sophia Square in central Kyiv, and the capital\u2019s mayor Vitaly Klitschko said \u201cpreliminary report suggest fatalities\u201d,</strong> without providing further details.</p><p>A Reuters \u200bwitness \u200cheard a \u200cloud blast and \u200csaw two bodies near the burning vehicle. A large cloud of smoke \u200crose from the site as emergency \u200bworkers tackled the fire.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Tropical cyclone in Indian Ocean makes meteorological history",
+      "summary": "<p>Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia</p><p>Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern hemisphere. On Monday, it was just over 500km (310 miles) south of the equator. This is unusual as the <a href=\"https://www.theguardian.com/science/2003/nov/13/research.science\">Coriolis effect</a> \u2013 a consequence of the Earth\u2019s rotation that causes storms to spin \u2013 weakens towards the equator, making it much harder for a cyclone to develop and maintain strong rotation at very low latitudes. Cyclones also naturally drift towards the poles. Bertrand\u2019s ability to intensify so close to the equator, despite both of these factors, makes it one of the more remarkable storms of the year.</p><p>Meanwhile, the winter season in parts of China, Taiwan and Japan took a sabbatical this week, with temperatures soaring to values resembling those typically observed in mid-spring. Conditions in Tokyo reached 21.9C (71.4F) on Tuesday, the third consecutive day in which the Japanese capital exceeded 20C. According to the Japan Meteorological Agency, the last time such a streak occurred during December was in 1890.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Australian government says \u2018AI in the hands of criminal gangs\u2019 behind hack attacks on supermarkets and services",
+      "summary": "<p>Intelligence agency boss says there are \u2018literally hundreds of criminal cyber actors involved\u2019</p><ul><li><p><a href=\"https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates\">LIVE: Australia cyber-attacks \u2013 latest news and updates</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The prime minister, Anthony Albanese, says he knows people are concerned about this week\u2019s cyber-attacks but the community should be reassured the nation had been \u201cpreparing for this\u201d and Australia was not being singled out.</p><p>Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department.</p><p><strong><a href=\"https://www.theguardian.com/email-newsletters?CMP=copyembed&amp;CMP=emailbutton\">Sign up for the Breaking News Australia email</a></strong></p> <a href=\"https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Infantino\u2019s presidency rival Tashima says FIFA faces \u2018final crossroads\u2019",
+      "summary": "Kozo Tashima expresses concern for FIFA&#039;s future should president Gianni Infantino be re-elected in the March election.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Who\u2019s who in Israeli Prime Minister Gadi Eisenkot\u2019s new cabinet?",
+      "summary": "The cabinet boasts a heavy security profile with a former head of Shin Bet and retired major-general amongst its ranks.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Fury vs Joshua: Unhyped and years late, but \u2018huge\u2019 fight is finally here",
+      "summary": "Tyson Fury and Anthony Joshua are past their prime, but the British heavyweights still present a compelling match-up.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Watch: The woman erasing tattoos of her ex's name from her body",
+      "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "BAE Systems wins \u00a33.9bn deal with RAF weeks after revealing job cut plans",
+      "summary": "<p>Wes Streeting says firm\u2019s 10-year MoD contract helps to make \u2018war less likely\u2019 as Europe faces increased threats</p><p>BAE Systems has been awarded a \u00a33.9bn contract to assist the Royal Air Force with fighter jet maintenance and support, weeks after Britain\u2019s biggest defence contractor announced plans <a href=\"https://www.theguardian.com/business/2026/nov/19/bae-to-slash-1000-jobs-across-head-office-and-air-business-to-streamline-orders\">to cut more than 1,000 jobs</a>.</p><p>The defence secretary, Wes Streeting, said the deal with the UK Ministry of Defence would help make \u201cwar less likely\u201d as Europe faces increased threats from Russia and Iran.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    }
+  ],
+  "narrative": {
+    "us_narrative": "Market narrative unavailable.",
+    "asia_narrative": "Market narrative unavailable."
+  },
+  "meta": {
+    "briefing_type": "7am",
+    "generated_at": "2026-12-11T20:58:27.861635+11:00",
+    "date": "2026-12-11",
+    "display_date": "Friday 11 December 2026",
+    "display_time": "08:58 PM AEST"
+  }
+}

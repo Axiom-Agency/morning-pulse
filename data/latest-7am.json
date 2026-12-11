@@ -3,41 +3,41 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7258.07,
-      "change": 0.99,
-      "change_pct": 0.01,
+      "price": 7046.57,
+      "change": -211.5,
+      "change_pct": -2.91,
       "trend_5d": "down"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ",
-      "price": 24063.38,
-      "change": 37.27,
-      "change_pct": 0.16,
+      "price": 23334.34,
+      "change": -729.04,
+      "change_pct": -3.03,
       "trend_5d": "down"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 50735.17,
-      "change": -3.63,
-      "change_pct": -0.01,
+      "price": 49148.59,
+      "change": -1586.58,
+      "change_pct": -3.13,
       "trend_5d": "down"
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "price": 21.79,
-      "change": 1.06,
-      "change_pct": 5.11,
+      "price": 27.03,
+      "change": 0.8,
+      "change_pct": 3.05,
       "trend_5d": "up"
     },
     {
       "ticker": "^TNX",
       "name": "US 10yr Yield",
-      "price": 4.94,
-      "change": -0.06,
-      "change_pct": -1.2,
+      "price": 4.93,
+      "change": -0.01,
+      "change_pct": -0.2,
       "trend_5d": "down"
     }
   ],
@@ -45,117 +45,84 @@
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 59814.04,
-      "change": 459.05,
-      "change_pct": 0.77,
+      "price": 57564.61,
+      "change": -2249.43,
+      "change_pct": -3.76,
       "trend_5d": "down"
     },
     {
       "ticker": "^HSI",
       "name": "Hang Seng",
-      "price": 22424.43,
-      "change": -18.86,
-      "change_pct": -0.08,
-      "trend_5d": "up"
+      "price": 22227.41,
+      "change": -197.02,
+      "change_pct": -0.88,
+      "trend_5d": "down"
     },
     {
       "ticker": "000001.SS",
       "name": "Shanghai Composite",
-      "price": 3652.71,
-      "change": 17.64,
-      "change_pct": 0.49,
+      "price": 3629.1,
+      "change": -23.61,
+      "change_pct": -0.65,
       "trend_5d": "up"
     },
     {
       "ticker": "^KS11",
       "name": "KOSPI",
-      "price": 5351.09,
-      "change": 90.21,
-      "change_pct": 1.71,
-      "trend_5d": "up"
+      "price": 5064.32,
+      "change": -286.77,
+      "change_pct": -5.36,
+      "trend_5d": "down"
     }
   ],
   "commodities": [
     {
       "ticker": "GC=F",
       "name": "Gold",
-      "price": 3793.6,
-      "change_pct": -0.22
+      "price": 3751.9,
+      "change_pct": 0.16
     },
     {
       "ticker": "BZ=F",
       "name": "Brent Crude",
-      "price": 89.43,
-      "change_pct": -0.3
+      "price": 84.13,
+      "change_pct": -6.71
     },
     {
       "ticker": "CL=F",
       "name": "WTI Crude",
-      "price": 81.68,
-      "change_pct": -0.4
+      "price": 77.98,
+      "change_pct": -4.8
     }
   ],
   "asx200": {
-    "level": 9096.5,
-    "change_pct": 0.13
+    "level": 8874.8,
+    "change_pct": -2.44
   },
   "fx": [
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.6568,
-      "change_pct": -0.1346
+      "current_rate": 0.6532,
+      "change_pct": -1.0407
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.5401,
-      "change_pct": -0.2306
+      "current_rate": 0.5398,
+      "change_pct": -0.7519
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.2159,
-      "change_pct": 0.0749
+      "current_rate": 1.21,
+      "change_pct": -0.304
     }
   ],
   "world_news": [
     {
-      "headline": "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
-      "summary": "The legal dispute revolves around who has the legitimate authority to represent the Venezuelan state.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Eisenkot\u2019s minority government set for confidence vote",
-      "summary": "Eisenkot\u2019s minority government set for confidence vote",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Bunnings hit by cyber-attack as Chemist Warehouse goes offline and Woolworths faces class action threat",
-      "summary": "<p>At least 15 companies report data breaches as cybersecurity minister says businesses need to provide \u2018security over service\u2019</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/10/australia-cyber-attack-woolworths-auspost-explained\">As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now?</a></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/australian-reader-callout-woolworths-nab-australia-post-online-outage-cyber-attacks-data-breach\">Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>At least 15 Australian companies have now reported being affected by cyber-attacks that have resulted in millions of customers\u2019 data being accessed, with the government urging people to protect themselves in a new era of \u201cconstant\u201d breaches.</p><p>Late on Thursday, hardware company Bunnings became the latest victim, with parent company Wesfarmers telling the Australian Stock Exchange 70,000 customers and supplier records had been accessed in a cyber security incident.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-      "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+      "headline": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -165,8 +132,52 @@
       ]
     },
     {
-      "headline": "Storms claim more victims as they batter Gaza\u2019s displaced population",
-      "summary": "At least 15 people have died as a result of the winds and rain lashing the enclave.",
+      "headline": "Impact 'very real', says security analyst who says he exploited flaws",
+      "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "French PM faces no-confidence motions over social security budget plans for 2027 \u2013 Europe live",
+      "summary": "<p>S\u00e9bastien Lecornu has made a concession to Marine Le Pen\u2019s National Rally in a bid to win their support</p><p>Meanwhile, <strong>I am also monitoring reports of a car explosion near Sophia Square in central Kyiv, and the capital\u2019s mayor Vitaly Klitschko said \u201cpreliminary report suggest fatalities\u201d,</strong> without providing further details.</p><p>A Reuters \u200bwitness \u200cheard a \u200cloud blast and \u200csaw two bodies near the burning vehicle. A large cloud of smoke \u200crose from the site as emergency \u200bworkers tackled the fire.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Tropical cyclone in Indian Ocean makes meteorological history",
+      "summary": "<p>Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia</p><p>Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern hemisphere. On Monday, it was just over 500km (310 miles) south of the equator. This is unusual as the <a href=\"https://www.theguardian.com/science/2003/nov/13/research.science\">Coriolis effect</a> \u2013 a consequence of the Earth\u2019s rotation that causes storms to spin \u2013 weakens towards the equator, making it much harder for a cyclone to develop and maintain strong rotation at very low latitudes. Cyclones also naturally drift towards the poles. Bertrand\u2019s ability to intensify so close to the equator, despite both of these factors, makes it one of the more remarkable storms of the year.</p><p>Meanwhile, the winter season in parts of China, Taiwan and Japan took a sabbatical this week, with temperatures soaring to values resembling those typically observed in mid-spring. Conditions in Tokyo reached 21.9C (71.4F) on Tuesday, the third consecutive day in which the Japanese capital exceeded 20C. According to the Japan Meteorological Agency, the last time such a streak occurred during December was in 1890.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Australian government says \u2018AI in the hands of criminal gangs\u2019 behind hack attacks on supermarkets and services",
+      "summary": "<p>Intelligence agency boss says there are \u2018literally hundreds of criminal cyber actors involved\u2019</p><ul><li><p><a href=\"https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates\">LIVE: Australia cyber-attacks \u2013 latest news and updates</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The prime minister, Anthony Albanese, says he knows people are concerned about this week\u2019s cyber-attacks but the community should be reassured the nation had been \u201cpreparing for this\u201d and Australia was not being singled out.</p><p>Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department.</p><p><strong><a href=\"https://www.theguardian.com/email-newsletters?CMP=copyembed&amp;CMP=emailbutton\">Sign up for the Breaking News Australia email</a></strong></p> <a href=\"https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Infantino\u2019s presidency rival Tashima says FIFA faces \u2018final crossroads\u2019",
+      "summary": "Kozo Tashima expresses concern for FIFA&#039;s future should president Gianni Infantino be re-elected in the March election.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -176,8 +187,8 @@
       ]
     },
     {
-      "headline": "At least 12 dead as powerful storm hits Paraguay\u2019s capital",
-      "summary": "At least 12 people were killed after violent storms tore through Asuncion, Paraguay leaving most without power.",
+      "headline": "Who\u2019s who in Israeli Prime Minister Gadi Eisenkot\u2019s new cabinet?",
+      "summary": "The cabinet boasts a heavy security profile with a former head of Shin Bet and retired major-general amongst its ranks.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -187,19 +198,8 @@
       ]
     },
     {
-      "headline": "Best heads to Eels and Turbo brothers re-sign with Manly",
-      "summary": "Parramatta has pulled off a major recruitment coup with New South Wales and Australian centre Bradman Best to join the club from Newcastle in 2028.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "ABC Australia"
-      ]
-    },
-    {
-      "headline": "When Israeli raids in occupied West Bank homes kill",
-      "summary": "There has been a spate of deaths caused by brain haemorrhages and other conditions following Israeli raids on homes.",
+      "headline": "Fury vs Joshua: Unhyped and years late, but \u2018huge\u2019 fight is finally here",
+      "summary": "Tyson Fury and Anthony Joshua are past their prime, but the British heavyweights still present a compelling match-up.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -209,19 +209,19 @@
       ]
     },
     {
-      "headline": "Cyberattacks against Australia\u2019s retailers expand",
-      "summary": "At least 14 Australian companies, including Woolworths and Australia Post, have reported cyberattacks.",
+      "headline": "Watch: The woman erasing tattoos of her ex's name from her body",
+      "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
-        "Al Jazeera"
+        "BBC World"
       ]
     },
     {
-      "headline": "Thursday briefing: In one German state, the far-right AfD is now in power \u2013 what happens next?",
-      "summary": "<p>In today\u2019s newsletter: The AfD\u2019s victory in Saxony-Anhalt has exposed the weakness in Germany\u2019s frontier against the far right, and the rise of populism across Europe</p><p></p><p>Good morning. Ulrich Siegmund, Germany\u2019s first far-right state premier since the second world war, made clear yesterday his plans to forge ahead with a 100 day, 10-point programme that will slash asylum seeker benefits, cut funding to the regional public broadcaster citing its liberal bias and start a deportation offensive, after tens of thousands of citizens took to the streets across the country to protest against the rise of Alternative f\u00fcr Deutschland (AfD).</p><p>Siegmund, who has elected an <a href=\"https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt\">all-male cabinet</a>, was elected to the role of state premier on Tuesday, after the nativist party, classified as extremist by Germany\u2019s security services, triumphed with 44% of the vote in elections in the eastern German state of Saxony-Anhalt this September.</p><p><em><strong>UK news </strong></em>| Women and girls <a href=\"https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves\">are being increasingly \u201ctargeted,</a> controlled and abused\u201d by AI and tech devices, the attorney general has said.</p><p><em><strong>BBC </strong></em>| The BBC <a href=\"https://www.theguardian.com/media/2026/dec/09/bbc-future-funding-licence-andy-burnham\">will \u201ccease to exist\u201d</a> in its current form in just a few years without serious reform to its licence fee, the culture secretary has said, as a decision over its future funding was delayed until next week.</p><p><em><strong>United Nations </strong></em>| The United Arab Emirates <a href=\"https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan\">tried to \u201cbully\u201d a UN investigator </a>who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh\u2019s bid to lead the United Nations.</p><p><em><strong>Europe </strong></em>| Arrests and court proceedings in Europe have revealed further details about <a href=\"https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots\">clandestine Iranian networks</a> across the continent, deepening concerns about the extent of Tehran\u2019s secret campaign of sabotage and violence.</p><p><em><strong>Italy </strong></em>| Italy has struck a deal with the US to build the first home for humans on the moon \u2013 a move the Italian prime minister, <a href=\"https://www.theguardian.com/world/giorgia-meloni\">Giorgia Meloni</a>, hailed as a \u201csignificant achievement\u201d.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next\">Continue reading...</a>",
+      "headline": "BAE Systems wins \u00a33.9bn deal with RAF weeks after revealing job cut plans",
+      "summary": "<p>Wes Streeting says firm\u2019s 10-year MoD contract helps to make \u2018war less likely\u2019 as Europe faces increased threats</p><p>BAE Systems has been awarded a \u00a33.9bn contract to assist the Royal Air Force with fighter jet maintenance and support, weeks after Britain\u2019s biggest defence contractor announced plans <a href=\"https://www.theguardian.com/business/2026/nov/19/bae-to-slash-1000-jobs-across-head-office-and-air-business-to-streamline-orders\">to cut more than 1,000 jobs</a>.</p><p>The defence secretary, Wes Streeting, said the deal with the UK Ministry of Defence would help make \u201cwar less likely\u201d as Europe faces increased threats from Russia and Iran.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -237,9 +237,9 @@
   },
   "meta": {
     "briefing_type": "7am",
-    "generated_at": "2026-12-10T19:42:32.074173+11:00",
-    "date": "2026-12-10",
-    "display_date": "Thursday 10 December 2026",
-    "display_time": "07:42 PM AEST"
+    "generated_at": "2026-12-11T20:58:27.861635+11:00",
+    "date": "2026-12-11",
+    "display_date": "Friday 11 December 2026",
+    "display_time": "08:58 PM AEST"
   }
 }
