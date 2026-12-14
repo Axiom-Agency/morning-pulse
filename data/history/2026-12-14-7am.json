@@ -1,0 +1,245 @@
+{
+  "us_markets": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "price": 7066.17,
+      "change": 19.6,
+      "change_pct": 0.28,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "price": 23587.96,
+      "change": 253.62,
+      "change_pct": 1.09,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones",
+      "price": 48993.88,
+      "change": -154.71,
+      "change_pct": -0.31,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "price": 22.94,
+      "change": -0.31,
+      "change_pct": -1.33,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10yr Yield",
+      "price": 4.88,
+      "change": -0.05,
+      "change_pct": -1.01,
+      "trend_5d": "down"
+    }
+  ],
+  "asia_markets": [
+    {
+      "ticker": "^N225",
+      "name": "Nikkei 225",
+      "price": 58683.56,
+      "change": 1118.95,
+      "change_pct": 1.94,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^HSI",
+      "name": "Hang Seng",
+      "price": 22332.37,
+      "change": 104.96,
+      "change_pct": 0.47,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "Shanghai Composite",
+      "price": 3632.58,
+      "change": 3.48,
+      "change_pct": 0.1,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^KS11",
+      "name": "KOSPI",
+      "price": 5131.24,
+      "change": 66.92,
+      "change_pct": 1.32,
+      "trend_5d": "down"
+    }
+  ],
+  "commodities": [
+    {
+      "ticker": "GC=F",
+      "name": "Gold",
+      "price": 3709.8,
+      "change_pct": -0.91
+    },
+    {
+      "ticker": "BZ=F",
+      "name": "Brent Crude",
+      "price": 83.85,
+      "change_pct": -1.09
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude",
+      "price": 77.99,
+      "change_pct": 1.02
+    }
+  ],
+  "asx200": {
+    "level": 8865.7,
+    "change_pct": -0.1
+  },
+  "fx": [
+    {
+      "ticker": "AUDUSD=X",
+      "name": "AUD/USD",
+      "current_rate": 0.6502,
+      "change_pct": 0.136
+    },
+    {
+      "ticker": "NZDUSD=X",
+      "name": "NZD/USD",
+      "current_rate": 0.5373,
+      "change_pct": 0.4427
+    },
+    {
+      "ticker": "AUDNZD=X",
+      "name": "AUD/NZD",
+      "current_rate": 1.21,
+      "change_pct": -0.3122
+    }
+  ],
+  "world_news": [
+    {
+      "headline": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 \u2013 Europe live",
+      "summary": "<p>Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia</p><p><strong>EU foreign policy chief Kaja Kallas has insisted Ukraine\u2019s Volodymyr Zelenskyy \u201cshould be there\u201d at the G20 summit in Miami starting later today,</strong> as the war in Ukraine continues to affect not just Europe, but also other continents and continues to be an urgent global issue.</p><p>The EU will be represented by some of its member states, including France\u2019s <strong>Emmanuel Macron</strong>, Germany\u2019s <strong>Friedrich Merz </strong>and Italy\u2019s <strong>Giorgia Meloni</strong>, as well as the Commission\u2019s president <strong>Ursula von der Leyen</strong> and the Council\u2019s president <strong>Ant\u00f3nio Costa. Poland</strong> is also attending, although not as a full member.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Hundreds observe minute\u2019s silence at Bondi beach to mark one year since terror attack \u2013 as it happened",
+      "summary": "<p>This blog is now closed</p><p><strong>Governor general says surf lifesavers showed \u2018what courage looks like\u2019</strong></p><p>The governor general, <strong>Sam Mostyn</strong>, spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear.</p><p>They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it.</p><p>It doesn\u2019t matter who they\u2019re saving, they\u2019re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary.</p> <a href=\"https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Burnham will call out Putin if he joins G20 via video",
+      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Big Build inquiry hears CFMEU became \u2018more akin to a bikie club\u2019 than union, as Mick Gatto attends as spectator",
+      "summary": "<p>Union administrator Michael Crosby gives frank assessment to royal commission into alleged corruption in Victoria\u2019s construction sector</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The man tasked with reforming the CFMEU has told Victoria\u2019s Big Build royal commission it had begun to resemble a bikie club more than a union.</p><p>The union administrator, Michael Crosby, gave a frank assessment of the CFMEU\u2019s organised crime links to the royal commission into alleged corruption in Victoria\u2019s construction sector on Monday.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
+      "summary": "After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Meta users \u2018having trouble\u2019 accessing Instagram, Facebook and WhatsApp across the world",
+      "summary": "<p>Thousands report issues accessing social media platforms, according to outage tracker site Downdetector</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates\">Business live \u2013 latest updates</a></p></li></ul><p>Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp, according to outage tracker site Downdetector.</p><p>More than 40,000 users had reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, according to Downdetector.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "\u2018Killing\u2019 of students in farm marks another grim year for Indian Muslims",
+      "summary": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Mussolini, Lazio & the legacy of fascism",
+      "summary": "Game Theory explores why Mussolini\u2019s legacy continues to surface in Italian football",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Is the Trump administration abandoning Lebanon?",
+      "summary": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Nacc finds \u2018serious corrupt conduct\u2019 by agency head who gave $77,000 contract to friend he had \u2018romantic\u2019 feelings for",
+      "summary": "<p>Former health official John Dicer did not declare conflict of interest with consultant despite lending her $46,000 to buy property, anti-corruption watchdog report finds</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A former aged care agency head engaged in \u201cserious corrupt conduct\u201d after rubber stamping a $77,000 consultancy contract for a close personal friend, and then offering her a role as his deputy, the <a href=\"https://www.theguardian.com/australia-news/national-anti-corruption-commission\">anti-corruption watchdog</a> has found.</p><p>The former aged care pricing commissioner (ACPC), John Dicer, had also not declared any conflicts of interest with the consultant, despite loaning her $46,000 to buy a property in Sydney and confessing of his \u201cromantic\u201d feelings for her.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    }
+  ],
+  "narrative": {
+    "us_narrative": "Market narrative unavailable.",
+    "asia_narrative": "Market narrative unavailable."
+  },
+  "meta": {
+    "briefing_type": "7am",
+    "generated_at": "2026-12-14T19:53:27.631773+11:00",
+    "date": "2026-12-14",
+    "display_date": "Monday 14 December 2026",
+    "display_time": "07:53 PM AEST"
+  }
+}
