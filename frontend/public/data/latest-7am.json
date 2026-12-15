@@ -3,41 +3,41 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7066.17,
-      "change": 19.6,
-      "change_pct": 0.28,
+      "price": 6997.55,
+      "change": 12.97,
+      "change_pct": 0.19,
       "trend_5d": "down"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ",
-      "price": 23587.96,
-      "change": 253.62,
-      "change_pct": 1.09,
+      "price": 23450.44,
+      "change": 141.69,
+      "change_pct": 0.61,
       "trend_5d": "down"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 48993.88,
-      "change": -154.71,
-      "change_pct": -0.31,
+      "price": 48423.78,
+      "change": -75.77,
+      "change_pct": -0.16,
       "trend_5d": "down"
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "price": 22.94,
-      "change": -0.31,
-      "change_pct": -1.33,
+      "price": 23.86,
+      "change": -0.75,
+      "change_pct": -3.05,
       "trend_5d": "up"
     },
     {
       "ticker": "^TNX",
       "name": "US 10yr Yield",
-      "price": 4.88,
-      "change": -0.05,
-      "change_pct": -1.01,
+      "price": 4.87,
+      "change": 0.01,
+      "change_pct": 0.21,
       "trend_5d": "down"
     }
   ],
@@ -45,33 +45,33 @@
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 58683.56,
-      "change": 1118.95,
-      "change_pct": 1.94,
+      "price": 58198.21,
+      "change": -485.35,
+      "change_pct": -0.83,
       "trend_5d": "down"
     },
     {
       "ticker": "^HSI",
       "name": "Hang Seng",
-      "price": 22332.37,
-      "change": 104.96,
-      "change_pct": 0.47,
+      "price": 22126.36,
+      "change": -206.01,
+      "change_pct": -0.92,
       "trend_5d": "down"
     },
     {
       "ticker": "000001.SS",
       "name": "Shanghai Composite",
-      "price": 3632.58,
-      "change": 3.48,
-      "change_pct": 0.1,
-      "trend_5d": "flat"
+      "price": 3627.56,
+      "change": -5.02,
+      "change_pct": -0.14,
+      "trend_5d": "down"
     },
     {
       "ticker": "^KS11",
       "name": "KOSPI",
-      "price": 5131.24,
-      "change": 66.92,
-      "change_pct": 1.32,
+      "price": 5010.04,
+      "change": -121.2,
+      "change_pct": -2.36,
       "trend_5d": "down"
     }
   ],
@@ -79,50 +79,50 @@
     {
       "ticker": "GC=F",
       "name": "Gold",
-      "price": 3709.8,
-      "change_pct": -0.91
+      "price": 3701.5,
+      "change_pct": 0.32
     },
     {
       "ticker": "BZ=F",
       "name": "Brent Crude",
-      "price": 83.85,
-      "change_pct": -1.09
+      "price": 82.36,
+      "change_pct": -2.85
     },
     {
       "ticker": "CL=F",
       "name": "WTI Crude",
-      "price": 77.99,
-      "change_pct": 1.02
+      "price": 76.6,
+      "change_pct": -1.19
     }
   ],
   "asx200": {
-    "level": 8865.7,
-    "change_pct": -0.1
+    "level": 8838.3,
+    "change_pct": -0.31
   },
   "fx": [
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.6502,
-      "change_pct": 0.136
+      "current_rate": 0.6451,
+      "change_pct": -1.1057
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.5373,
-      "change_pct": 0.4427
+      "current_rate": 0.536,
+      "change_pct": -0.5093
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.21,
-      "change_pct": -0.3122
+      "current_rate": 1.2033,
+      "change_pct": -0.617
     }
   ],
   "world_news": [
     {
-      "headline": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 \u2013 Europe live",
-      "summary": "<p>Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia</p><p><strong>EU foreign policy chief Kaja Kallas has insisted Ukraine\u2019s Volodymyr Zelenskyy \u201cshould be there\u201d at the G20 summit in Miami starting later today,</strong> as the war in Ukraine continues to affect not just Europe, but also other continents and continues to be an urgent global issue.</p><p>The EU will be represented by some of its member states, including France\u2019s <strong>Emmanuel Macron</strong>, Germany\u2019s <strong>Friedrich Merz </strong>and Italy\u2019s <strong>Giorgia Meloni</strong>, as well as the Commission\u2019s president <strong>Ursula von der Leyen</strong> and the Council\u2019s president <strong>Ant\u00f3nio Costa. Poland</strong> is also attending, although not as a full member.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates\">Continue reading...</a>",
+      "headline": "Far-right AfD leader to set up \u2018remigration\u2019 unit in Saxony-Anhalt \u2013 Europe live",
+      "summary": "<p>Ulrich Siegmund also says he plans to introduce a \u2018mandatory work requirement\u2019 for asylum seekers in German state</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster\">Saxony-Anhalt\u2019s far-right government moves to exit public broadcaster</a></p></li><li><p><a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions\">Rise of the far right in Germany \u2013 Kate Connolly and Philip Oltermann answer your questions</a></p></li></ul><p>Let\u2019s bring you a bit more on the AfD\u2019s controversial media plans, which will be discussed tomorrow\u2026</p><p><strong>As they continue their Q&amp;A, I will keep an eye on their exchanges,</strong> but also look for other topics to bring you from across Europe.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -132,8 +132,8 @@
       ]
     },
     {
-      "headline": "Hundreds observe minute\u2019s silence at Bondi beach to mark one year since terror attack \u2013 as it happened",
-      "summary": "<p>This blog is now closed</p><p><strong>Governor general says surf lifesavers showed \u2018what courage looks like\u2019</strong></p><p>The governor general, <strong>Sam Mostyn</strong>, spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear.</p><p>They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it.</p><p>It doesn\u2019t matter who they\u2019re saving, they\u2019re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary.</p> <a href=\"https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb\">Continue reading...</a>",
+      "headline": "Burnham will be baffled by \u2018strategic defeat\u2019 row about Russia. It has been the Whitehall line for years",
+      "summary": "<p>His comments, criticised by Boris Johnson, echoes those of MI6 head this month and top Nato commander in October</p><p>Andy Burnham had intended to arrive at the G20 in Miami having landed a tough message blaming Russia for a <a href=\"https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector\">cyber-attack on the UK energy sector</a> in June, and to be at the forefront of European leaders criticising Putin.</p><p>So he will have been shocked to find himself criticised for going soft on Russia by the former prime minister Boris Johnson. He was also criticised by Johnson\u2019s close ally and the former defence secretary, Ben Wallace.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -143,8 +143,52 @@
       ]
     },
     {
-      "headline": "Burnham will call out Putin if he joins G20 via video",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "headline": "The rise of the far right in Germany \u2013 Kate Connolly and Philip Oltermann are answering your questions",
+      "summary": "<p>Can the AfD\u2019s victory in Saxony-Anhalt be contained? Put your questions to our Berlin correspondent and European culture editor.</p><p><strong>Ask a question: log in or sign up </strong><a href=\"https://profile.theguardian.com/signin\"><strong>here</strong></a></p> <a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "UN report warns of AI safety risk to children\u2019s safety",
+      "summary": "A new UN report identifies 10 areas in which artificial intelligence could harm children.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "From Cold War to Star Wars: Is space the next battlefield?",
+      "summary": "Al Jazeera\u2019s Ahmed Ghoneim explores the space race and if outer space will be the new battlefield.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Iran hardliners upset after sidelined reformist Khatami calls for change",
+      "summary": "Former President Mohammad Khatami believes people are \u2018exhausted\u2019, but the Islamic Republic must remain in power.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Tesla's self-driving system approved for whole of EU",
+      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -154,8 +198,8 @@
       ]
     },
     {
-      "headline": "Big Build inquiry hears CFMEU became \u2018more akin to a bikie club\u2019 than union, as Mick Gatto attends as spectator",
-      "summary": "<p>Union administrator Michael Crosby gives frank assessment to royal commission into alleged corruption in Victoria\u2019s construction sector</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The man tasked with reforming the CFMEU has told Victoria\u2019s Big Build royal commission it had begun to resemble a bikie club more than a union.</p><p>The union administrator, Michael Crosby, gave a frank assessment of the CFMEU\u2019s organised crime links to the royal commission into alleged corruption in Victoria\u2019s construction sector on Monday.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb\">Continue reading...</a>",
+      "headline": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix",
+      "summary": "<p><strong>Exclusive</strong>: Daughter of Geoffrey Victor Skinner wants his body exhumed and buried with his son in family\u2019s plot</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A Sydney father was mistakenly buried in an unmarked grave with six strangers, including a dead baby, prompting his devastated family to demand urgent reforms to Australia\u2019s destitute burial system.</p><p>Geoffrey Victor Skinner, 72, died of pancreatic cancer in 2018. He was deemed a \u201cperson without means\u201d \u2013 someone too poor to afford their own funeral.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -165,19 +209,8 @@
       ]
     },
     {
-      "headline": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
-      "summary": "After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Meta users \u2018having trouble\u2019 accessing Instagram, Facebook and WhatsApp across the world",
-      "summary": "<p>Thousands report issues accessing social media platforms, according to outage tracker site Downdetector</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates\">Business live \u2013 latest updates</a></p></li></ul><p>Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp, according to outage tracker site Downdetector.</p><p>More than 40,000 users had reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, according to Downdetector.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia\">Continue reading...</a>",
+      "headline": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
+      "summary": "<p>Record number believe country headed in wrong direction \u2013 but there is one silver lining for Labor</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Australians end 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries.</p><p>Anthony Albanese\u2019s personal approval rating remains at historic rock-bottom, while nearly half of voters said this year was worse than they anticipated and that they expected 2027 would be worse again. But in a rare silver lining for Labor, the vast majority of Australians <a href=\"https://www.theguardian.com/australia-news/2026/dec/01/more-affordable-homes-mean-house-prices-must-come-down-this-is-a-hard-truth\">want house prices to keep falling </a>or level out, with only a slim minority wanting property to increase again.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -187,41 +220,8 @@
       ]
     },
     {
-      "headline": "\u2018Killing\u2019 of students in farm marks another grim year for Indian Muslims",
-      "summary": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Mussolini, Lazio & the legacy of fascism",
-      "summary": "Game Theory explores why Mussolini\u2019s legacy continues to surface in Italian football",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Is the Trump administration abandoning Lebanon?",
-      "summary": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Nacc finds \u2018serious corrupt conduct\u2019 by agency head who gave $77,000 contract to friend he had \u2018romantic\u2019 feelings for",
-      "summary": "<p>Former health official John Dicer did not declare conflict of interest with consultant despite lending her $46,000 to buy property, anti-corruption watchdog report finds</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A former aged care agency head engaged in \u201cserious corrupt conduct\u201d after rubber stamping a $77,000 consultancy contract for a close personal friend, and then offering her a role as his deputy, the <a href=\"https://www.theguardian.com/australia-news/national-anti-corruption-commission\">anti-corruption watchdog</a> has found.</p><p>The former aged care pricing commissioner (ACPC), John Dicer, had also not declared any conflicts of interest with the consultant, despite loaning her $46,000 to buy a property in Sydney and confessing of his \u201cromantic\u201d feelings for her.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb\">Continue reading...</a>",
+      "headline": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+      "summary": "<p>UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers</p><p>Nearly 300 people were recorded to have been killed between 2-10 December in a security operation against criminal gangs in Carrefour, Haiti, the UN has said, adding that the true figures were likely to be higher.</p><p>The UN human rights chief, Volker T\u00fcrk, said the soaring toll raised questions about \u201cthe manner in which these operations were conducted\u201d.</p> <a href=\"https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -237,9 +237,9 @@
   },
   "meta": {
     "briefing_type": "7am",
-    "generated_at": "2026-12-14T19:53:27.631773+11:00",
-    "date": "2026-12-14",
-    "display_date": "Monday 14 December 2026",
-    "display_time": "07:53 PM AEST"
+    "generated_at": "2026-12-16T01:54:33.081487+11:00",
+    "date": "2026-12-16",
+    "display_date": "Wednesday 16 December 2026",
+    "display_time": "01:54 AM AEST"
   }
 }

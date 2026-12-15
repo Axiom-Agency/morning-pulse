@@ -1,0 +1,245 @@
+{
+  "us_markets": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "price": 6997.55,
+      "change": 12.97,
+      "change_pct": 0.19,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "price": 23450.44,
+      "change": 141.69,
+      "change_pct": 0.61,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones",
+      "price": 48423.78,
+      "change": -75.77,
+      "change_pct": -0.16,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "price": 23.86,
+      "change": -0.75,
+      "change_pct": -3.05,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10yr Yield",
+      "price": 4.87,
+      "change": 0.01,
+      "change_pct": 0.21,
+      "trend_5d": "down"
+    }
+  ],
+  "asia_markets": [
+    {
+      "ticker": "^N225",
+      "name": "Nikkei 225",
+      "price": 58198.21,
+      "change": -485.35,
+      "change_pct": -0.83,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^HSI",
+      "name": "Hang Seng",
+      "price": 22126.36,
+      "change": -206.01,
+      "change_pct": -0.92,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "Shanghai Composite",
+      "price": 3627.56,
+      "change": -5.02,
+      "change_pct": -0.14,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^KS11",
+      "name": "KOSPI",
+      "price": 5010.04,
+      "change": -121.2,
+      "change_pct": -2.36,
+      "trend_5d": "down"
+    }
+  ],
+  "commodities": [
+    {
+      "ticker": "GC=F",
+      "name": "Gold",
+      "price": 3701.5,
+      "change_pct": 0.32
+    },
+    {
+      "ticker": "BZ=F",
+      "name": "Brent Crude",
+      "price": 82.36,
+      "change_pct": -2.85
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude",
+      "price": 76.6,
+      "change_pct": -1.19
+    }
+  ],
+  "asx200": {
+    "level": 8838.3,
+    "change_pct": -0.31
+  },
+  "fx": [
+    {
+      "ticker": "AUDUSD=X",
+      "name": "AUD/USD",
+      "current_rate": 0.6451,
+      "change_pct": -1.1057
+    },
+    {
+      "ticker": "NZDUSD=X",
+      "name": "NZD/USD",
+      "current_rate": 0.536,
+      "change_pct": -0.5093
+    },
+    {
+      "ticker": "AUDNZD=X",
+      "name": "AUD/NZD",
+      "current_rate": 1.2033,
+      "change_pct": -0.617
+    }
+  ],
+  "world_news": [
+    {
+      "headline": "Far-right AfD leader to set up \u2018remigration\u2019 unit in Saxony-Anhalt \u2013 Europe live",
+      "summary": "<p>Ulrich Siegmund also says he plans to introduce a \u2018mandatory work requirement\u2019 for asylum seekers in German state</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster\">Saxony-Anhalt\u2019s far-right government moves to exit public broadcaster</a></p></li><li><p><a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions\">Rise of the far right in Germany \u2013 Kate Connolly and Philip Oltermann answer your questions</a></p></li></ul><p>Let\u2019s bring you a bit more on the AfD\u2019s controversial media plans, which will be discussed tomorrow\u2026</p><p><strong>As they continue their Q&amp;A, I will keep an eye on their exchanges,</strong> but also look for other topics to bring you from across Europe.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Burnham will be baffled by \u2018strategic defeat\u2019 row about Russia. It has been the Whitehall line for years",
+      "summary": "<p>His comments, criticised by Boris Johnson, echoes those of MI6 head this month and top Nato commander in October</p><p>Andy Burnham had intended to arrive at the G20 in Miami having landed a tough message blaming Russia for a <a href=\"https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector\">cyber-attack on the UK energy sector</a> in June, and to be at the forefront of European leaders criticising Putin.</p><p>So he will have been shocked to find himself criticised for going soft on Russia by the former prime minister Boris Johnson. He was also criticised by Johnson\u2019s close ally and the former defence secretary, Ben Wallace.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "The rise of the far right in Germany \u2013 Kate Connolly and Philip Oltermann are answering your questions",
+      "summary": "<p>Can the AfD\u2019s victory in Saxony-Anhalt be contained? Put your questions to our Berlin correspondent and European culture editor.</p><p><strong>Ask a question: log in or sign up </strong><a href=\"https://profile.theguardian.com/signin\"><strong>here</strong></a></p> <a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "UN report warns of AI safety risk to children\u2019s safety",
+      "summary": "A new UN report identifies 10 areas in which artificial intelligence could harm children.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "From Cold War to Star Wars: Is space the next battlefield?",
+      "summary": "Al Jazeera\u2019s Ahmed Ghoneim explores the space race and if outer space will be the new battlefield.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Iran hardliners upset after sidelined reformist Khatami calls for change",
+      "summary": "Former President Mohammad Khatami believes people are \u2018exhausted\u2019, but the Islamic Republic must remain in power.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Tesla's self-driving system approved for whole of EU",
+      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix",
+      "summary": "<p><strong>Exclusive</strong>: Daughter of Geoffrey Victor Skinner wants his body exhumed and buried with his son in family\u2019s plot</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A Sydney father was mistakenly buried in an unmarked grave with six strangers, including a dead baby, prompting his devastated family to demand urgent reforms to Australia\u2019s destitute burial system.</p><p>Geoffrey Victor Skinner, 72, died of pancreatic cancer in 2018. He was deemed a \u201cperson without means\u201d \u2013 someone too poor to afford their own funeral.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
+      "summary": "<p>Record number believe country headed in wrong direction \u2013 but there is one silver lining for Labor</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Australians end 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries.</p><p>Anthony Albanese\u2019s personal approval rating remains at historic rock-bottom, while nearly half of voters said this year was worse than they anticipated and that they expected 2027 would be worse again. But in a rare silver lining for Labor, the vast majority of Australians <a href=\"https://www.theguardian.com/australia-news/2026/dec/01/more-affordable-homes-mean-house-prices-must-come-down-this-is-a-hard-truth\">want house prices to keep falling </a>or level out, with only a slim minority wanting property to increase again.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+      "summary": "<p>UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers</p><p>Nearly 300 people were recorded to have been killed between 2-10 December in a security operation against criminal gangs in Carrefour, Haiti, the UN has said, adding that the true figures were likely to be higher.</p><p>The UN human rights chief, Volker T\u00fcrk, said the soaring toll raised questions about \u201cthe manner in which these operations were conducted\u201d.</p> <a href=\"https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    }
+  ],
+  "narrative": {
+    "us_narrative": "Market narrative unavailable.",
+    "asia_narrative": "Market narrative unavailable."
+  },
+  "meta": {
+    "briefing_type": "7am",
+    "generated_at": "2026-12-16T01:54:33.081487+11:00",
+    "date": "2026-12-16",
+    "display_date": "Wednesday 16 December 2026",
+    "display_time": "01:54 AM AEST"
+  }
+}
