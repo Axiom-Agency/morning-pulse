@@ -3,75 +3,75 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 6963.22,
-      "change": -21.36,
-      "change_pct": -0.31,
-      "trend_5d": "down"
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ",
-      "price": 23327.07,
-      "change": 18.32,
-      "change_pct": 0.08,
-      "trend_5d": "down"
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 48187.92,
-      "change": -311.63,
-      "change_pct": -0.64,
-      "trend_5d": "down"
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "price": 24.3,
-      "change": -0.31,
-      "change_pct": -1.26,
-      "trend_5d": "up"
+      "price": 24.29,
+      "change": -0.32,
+      "change_pct": -1.3,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^TNX",
       "name": "US 10yr Yield",
-      "price": 4.87,
-      "change": 0.01,
-      "change_pct": 0.21,
-      "trend_5d": "down"
+      "price": 4.86,
+      "change": -0.02,
+      "change_pct": -0.41,
+      "trend_5d": "flat"
     }
   ],
   "asia_markets": [
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 58683.56,
-      "change": 1118.95,
-      "change_pct": 1.94,
+      "price": 58033.11,
+      "change": -650.45,
+      "change_pct": -1.11,
       "trend_5d": "flat"
     },
     {
       "ticker": "^HSI",
       "name": "Hang Seng",
-      "price": 22126.36,
-      "change": -206.01,
-      "change_pct": -0.92,
-      "trend_5d": "down"
+      "price": 21956.81,
+      "change": -375.56,
+      "change_pct": -1.68,
+      "trend_5d": "flat"
     },
     {
       "ticker": "000001.SS",
       "name": "Shanghai Composite",
-      "price": 3627.56,
-      "change": -5.02,
-      "change_pct": -0.14,
-      "trend_5d": "down"
+      "price": 3622.14,
+      "change": -10.44,
+      "change_pct": -0.29,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^KS11",
       "name": "KOSPI",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
+      "price": 5039.69,
+      "change": -91.55,
+      "change_pct": -1.78,
       "trend_5d": "flat"
     }
   ],
@@ -80,14 +80,10 @@
       "coin_id": "bitcoin",
       "name": "Bitcoin",
       "symbol": "BTC",
-      "current_price": 69384,
-      "change_24h_pct": -4.62,
-      "yoy_change_pct": -46.78,
+      "current_price": 68252,
+      "change_24h_pct": -1.36,
+      "yoy_change_pct": -48.83,
       "history": [
-        {
-          "date": "2025-12-16",
-          "price": 130276.75
-        },
         {
           "date": "2025-12-17",
           "price": 132876.46
@@ -1545,8 +1541,12 @@
           "price": 70832.17
         },
         {
-          "date": "2026-12-15",
-          "price": 69330.86
+          "date": "2026-12-16",
+          "price": 68827.03
+        },
+        {
+          "date": "2026-12-16",
+          "price": 67996.3
         }
       ]
     },
@@ -1554,14 +1554,10 @@
       "coin_id": "ethereum",
       "name": "Ethereum",
       "symbol": "ETH",
-      "current_price": 2136.07,
-      "change_24h_pct": -6.07,
-      "yoy_change_pct": -52.32,
+      "current_price": 2126.95,
+      "change_24h_pct": -0.06,
+      "yoy_change_pct": -52.77,
       "history": [
-        {
-          "date": "2025-12-16",
-          "price": 4468.37
-        },
         {
           "date": "2025-12-17",
           "price": 4480.52
@@ -3019,8 +3015,12 @@
           "price": 2144.04
         },
         {
-          "date": "2026-12-15",
-          "price": 2130.31
+          "date": "2026-12-16",
+          "price": 2145.31
+        },
+        {
+          "date": "2026-12-16",
+          "price": 2116.05
         }
       ]
     }
@@ -3029,14 +3029,10 @@
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.6435,
-      "change_pct": -1.3603,
-      "yoy_change_pct": -3.2,
+      "current_rate": 0.6402,
+      "change_pct": -0.8003,
+      "yoy_change_pct": -3.61,
       "history": [
-        {
-          "date": "2025-12-15",
-          "rate": 0.6647
-        },
         {
           "date": "2025-12-16",
           "rate": 0.6642
@@ -4071,21 +4067,21 @@
         },
         {
           "date": "2026-12-15",
-          "rate": 0.6435
+          "rate": 0.6454
+        },
+        {
+          "date": "2026-12-16",
+          "rate": 0.6402
         }
       ]
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.5355,
-      "change_pct": -0.6052,
-      "yoy_change_pct": -7.7,
+      "current_rate": 0.5334,
+      "change_pct": -0.279,
+      "yoy_change_pct": -7.81,
       "history": [
-        {
-          "date": "2025-12-15",
-          "rate": 0.5802
-        },
         {
           "date": "2025-12-16",
           "rate": 0.5786
@@ -5120,21 +5116,21 @@
         },
         {
           "date": "2026-12-15",
-          "rate": 0.5355
+          "rate": 0.5349
+        },
+        {
+          "date": "2026-12-16",
+          "rate": 0.5334
         }
       ]
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.2013,
-      "change_pct": -0.7772,
-      "yoy_change_pct": 4.86,
+      "current_rate": 1.1999,
+      "change_pct": -0.5421,
+      "yoy_change_pct": 4.54,
       "history": [
-        {
-          "date": "2025-12-15",
-          "rate": 1.1456
-        },
         {
           "date": "2025-12-16",
           "rate": 1.1478
@@ -6169,48 +6165,19 @@
         },
         {
           "date": "2026-12-15",
-          "rate": 1.2013
+          "rate": 1.2064
+        },
+        {
+          "date": "2026-12-16",
+          "rate": 1.1999
         }
       ]
     }
   ],
   "world_news": [
     {
-      "headline": "The rise of the far right in Germany \u2013 Kate Connolly and Philip Oltermann are answering your questions",
-      "summary": "<p>Can the AfD\u2019s victory in Saxony-Anhalt be contained? Put your questions to our Berlin correspondent and European culture editor.</p><p><strong>Ask a question: log in or sign up </strong><a href=\"https://profile.theguardian.com/signin\"><strong>here</strong></a></p><p><strong><a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions#comment-176249641\">Mikeyboy</a> asks</strong>: There seems to be split happening between the East and West of Germany now with the East having sympathy for autocratic Russian like leadership, why is this and could it lead to the old pre wall divisions.</p><p><strong><a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions#comment-176249646\">meaningfulvote</a> adds: </strong>Is this still a legacy of re-unification in 1989?</p><p>Hi <a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions#comment-176249641\">Mikeyboy</a> and <a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions#comment-176249646\">meaningfulvote</a>, I thought I\u2019d try to answer your questions together as they\u2019ve landed in the same area. While it\u2019s undeniably the case that the AfD has experienced its electoral breakthrough in the eastern states, I think we\u2019ve got to a place now where we can no longer say: this is just a GDR hangover. The AfD was founded in western Germany by western Germans, and it\u2019s currently polling in second place across the west: in Lower Saxony, North-Rhine Westphalia, Rhineland Palatinate, Baden-W\u00fcrttemberg, Hesse, the Saarland and Bavaria. You can\u2019t explain that away with the mistakes of re-unification. That said, I think it\u2019s also right to say the authority of the big established parties of the political centre, the <em>Volksparteien</em>, has crumbled quicker in the east than in the west. This is in part because these had shorter roots in these parts of the country or less credibility \u2013 the Social Democrats were banned in the GDR, after all. And my impression is that to many eastern Germans political authority looks different to how it looks to many voters in the west: engaging yourself politically doesn\u2019t mean joining a party, a union or a <em>Verein</em>, but going to a rally or a march (the AfD still has the lowest membership numbers of all the parties in the Bundestag). And it means that the AfD\u2019s anarchic, disorganised appearance is perceived as a plus. As to the question of whether there was enough integration after the wall came down, to meet the aspirations of those in east: let\u2019s remember that just before the AfD entered the Bundestag for the first time, the German chancellor, the German president, and the leader of the opposition in parliament were all politicians who had grown up in the east.</p><p>I think the problem with the \u201cthey will eat themselves from within\u201d view is that that is exactly what we have seen happening to the AfD for the last thirteen years. But in practice that seems to mean the more moderate figures in the AfD get eaten by the hardliners, and the nativists become ever stronger.</p> <a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Far-right AfD leader to set up \u2018remigration\u2019 unit in Saxony-Anhalt \u2013 Europe live",
-      "summary": "<p>Ulrich Siegmund also says he plans to introduce a \u2018mandatory work requirement\u2019 for asylum seekers in German state</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster\">Saxony-Anhalt\u2019s far-right government moves to exit public broadcaster</a></p></li><li><p><a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions\">Rise of the far right in Germany \u2013 Kate Connolly and Philip Oltermann answer your questions</a></p></li></ul><p>Let\u2019s bring you a bit more on the AfD\u2019s controversial media plans, which will be discussed tomorrow\u2026</p><p><strong>As they continue their Q&amp;A, I will keep an eye on their exchanges,</strong> but also look for other topics to bring you from across Europe.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "headline": "Gaza\u2019s conjoined newborn twins need urgent evacuation",
-      "summary": "Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.",
+      "headline": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+      "summary": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6220,19 +6187,8 @@
       ]
     },
     {
-      "headline": "When does a hate crime become terrorism?",
-      "summary": "After the deadly Milwaukee shooting, how does the US distinguish hate crimes from terrorism, and why does it matter?",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Germany\u2019s first far-right state leader vows to open office to oversee mass deportations",
-      "summary": "<p>Saxony-Anhalt premier Ulrich Siegmund also promises compulsory work for asylum seekers in inaugural address to state parliament</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates\">Europe live \u2013 latest updates</a></p></li></ul><p>Germany\u2019s first far-right state leader since the second world war has said his new administration will immediately set up an office to oversee the mass deportation of unauthorised migrants and enforce mandatory work for asylum seekers.</p><p><a href=\"https://www.theguardian.com/world/2026/dec/08/ulrich-siegmund-far-right-german-state-leader-afd-masks-extremist-agenda\">Ulrich Siegmund</a>, the Alternative f\u00fcr Deutschland\u2019s (AfD) premier of Saxony-Anhalt, claimed in his inaugural address to the state parliament in Magdeburg on Tuesday that his <a href=\"https://www.theguardian.com/world/2026/sep/06/saxony-anhalt-germany-afd-exit-poll-ulrich-siegmund\">narrow victory in September\u2019s state elections</a> showed \u201ca level of desire for change not seen since 1990\u201d, the year of German reunification.</p> <a href=\"https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations\">Continue reading...</a>",
+      "headline": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief \u2013\u00a0Europe live",
+      "summary": "<p>The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine\u2019s leadership at G20 summit </p><p>Meanwhile, <strong>US envoys Steve Witkoff and Jared Kushner arrived in Belarus for the second day of a large-scale prisoners exchange between Ukraine and Russia.</strong></p><p>It is expected to be <strong>the largest prisoner exchange since the start of Moscow\u2019s full-scale invasion,</strong> allowing more than 3,400 prisoners to return home. Some 1,000 were swapped on Tuesday.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6242,8 +6198,8 @@
       ]
     },
     {
-      "headline": "Burnham will be baffled by \u2018strategic defeat\u2019 row about Russia. It has been the Whitehall line for years",
-      "summary": "<p>His comments, criticised by Boris Johnson, echoes those of MI6 head this month and top Nato commander in October</p><p>Andy Burnham had intended to arrive at the G20 in Miami having landed a tough message blaming Russia for a <a href=\"https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector\">cyber-attack on the UK energy sector</a> in June, and to be at the forefront of European leaders criticising Putin.</p><p>So he will have been shocked to find himself criticised for going soft on Russia by the former prime minister Boris Johnson. He was also criticised by Johnson\u2019s close ally, the former defence secretary Ben Wallace.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato\">Continue reading...</a>",
+      "headline": "Woolworths says online shopping won\u2019t return until 2027 after cyber-attacks",
+      "summary": "<p>In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update\">Australia cyber-attacks: what we know so far</a></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/australian-reader-callout-woolworths-nab-australia-post-online-outage-cyber-attacks-data-breach\">Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks</a></p></li></ul><p>Woolworths says its online shopping services won\u2019t return until 2027 after two cyber-attacks, while the Nationals are calling for its chief executive to be hauled in front of an inquiry to explain why regional producers are paying the price for the supermarket chain\u2019s \u201cstuff-ups\u201d.</p><p>\u201cWe know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,\u201d Woolworths CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6253,8 +6209,8 @@
       ]
     },
     {
-      "headline": "UN report warns of AI safety risk to children\u2019s safety",
-      "summary": "A new UN report identifies 10 areas in which artificial intelligence could harm children.",
+      "headline": "Mapping the growing threats facing mosques across the US",
+      "summary": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6264,8 +6220,8 @@
       ]
     },
     {
-      "headline": "From Cold War to Star Wars: Is space the next battlefield?",
-      "summary": "Al Jazeera\u2019s Ahmed Ghoneim explores the space race and if outer space will be the new battlefield.",
+      "headline": "Argentina\u2019s Milei rejects AI regulation at G20, backs Trump\u2019s stance",
+      "summary": "Argentina&#039;s Milei rejects AI regulation at G20, backs Trump&#039;s stance",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6275,8 +6231,52 @@
       ]
     },
     {
-      "headline": "Iran hardliners upset after sidelined reformist Khatami calls for change",
-      "summary": "Former President Mohammad Khatami believes people are \u2018exhausted\u2019, but the Islamic Republic must remain in power.",
+      "headline": "Genocide is Israel\u2019s crime, not Netanyahu\u2019s alone",
+      "summary": "By embracing Eisenkot\u2019s government, world leaders are helping Israel whitewash the genocide in Gaza.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Thousands gather in Thailand for Queen Mother Sirikit\u2019s funeral",
+      "summary": "Sirikit&#039;s remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "How Europe\u2019s Palestine allies have moved to normalise ties with Israel",
+      "summary": "Israel\u2019s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "In India\u2019s Assam, state-led demolitions leave Muslims homeless, vulnerable",
+      "summary": "Thousands of Bengali-origin Muslims have been displaced amid an intensified eviction drive in the past several months.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "AI is opening a new frontier of exploitation in the Global South",
+      "summary": "Tech companies are extracting not just cheap labour but also skills and knowledge accumulated over generations.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6293,174 +6293,174 @@
   "asx_deep_dive": {
     "overview": "AI synthesis unavailable. Showing raw data.",
     "asx200": {
-      "level": 8838.3,
-      "change_pct": -0.31
+      "level": 8721.8,
+      "change_pct": -1.62
     },
     "sectors": [
       {
         "name": "Mining & Resources",
-        "change_pct": -0.28,
+        "change_pct": 1.28,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "FMG",
-            "name": "FMG.AX",
-            "price": 13.59,
-            "change_pct": 1.65,
+            "ticker": "MIN",
+            "name": "MIN.AX",
+            "price": 41.47,
+            "change_pct": 3.8,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "S32",
+            "name": "S32.AX",
+            "price": 4.53,
+            "change_pct": 1.8,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "RIO",
             "name": "RIO.AX",
-            "price": 145.53,
-            "change_pct": -1.46,
-            "explanation": "No AI analysis available"
-          },
-          {
-            "ticker": "MIN",
-            "name": "MIN.AX",
-            "price": 39.95,
-            "change_pct": -1.16,
+            "price": 146.56,
+            "change_pct": 0.71,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Banks & Financials",
-        "change_pct": -2.07,
+        "change_pct": -3.12,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "NAB",
-            "name": "NAB.AX",
-            "price": 35.66,
-            "change_pct": -2.83,
-            "explanation": "No AI analysis available"
-          },
-          {
             "ticker": "WBC",
             "name": "WBC.AX",
-            "price": 34.69,
-            "change_pct": -2.28,
+            "price": 32.86,
+            "change_pct": -5.28,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "MQG",
-            "name": "MQG.AX",
-            "price": 225.07,
-            "change_pct": -1.8,
+            "ticker": "CBA",
+            "name": "CBA.AX",
+            "price": 157.35,
+            "change_pct": -4.5,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "ANZ",
+            "name": "ANZ.AX",
+            "price": 36.81,
+            "change_pct": -2.88,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Tech",
-        "change_pct": 1.19,
+        "change_pct": 0.05,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "XRO",
-            "name": "XRO.AX",
-            "price": 81.19,
-            "change_pct": 2.29,
+            "ticker": "WTC",
+            "name": "WTC.AX",
+            "price": 55.29,
+            "change_pct": 1.45,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "TNE",
+            "name": "TNE.AX",
+            "price": 29.99,
+            "change_pct": -1.35,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "REA",
             "name": "REA.AX",
-            "price": 161.0,
-            "change_pct": 1.44,
-            "explanation": "No AI analysis available"
-          },
-          {
-            "ticker": "CPU",
-            "name": "CPU.AX",
-            "price": 48.95,
-            "change_pct": 0.91,
+            "price": 159.37,
+            "change_pct": -1.01,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Healthcare",
-        "change_pct": 1.25,
+        "change_pct": -0.75,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "PME",
-            "name": "PME.AX",
-            "price": 221.92,
-            "change_pct": 2.87,
+            "ticker": "COH",
+            "name": "COH.AX",
+            "price": 161.54,
+            "change_pct": -1.24,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "COH",
-            "name": "COH.AX",
-            "price": 163.57,
-            "change_pct": 1.87,
+            "ticker": "PME",
+            "name": "PME.AX",
+            "price": 219.31,
+            "change_pct": -1.18,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "RMD",
             "name": "RMD.AX",
-            "price": 37.3,
-            "change_pct": 1.61,
+            "price": 36.96,
+            "change_pct": -0.91,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Energy",
-        "change_pct": -0.73,
+        "change_pct": -0.45,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "STO",
-            "name": "STO.AX",
-            "price": 8.89,
-            "change_pct": -2.31,
-            "explanation": "No AI analysis available"
-          },
-          {
             "ticker": "WDS",
             "name": "WDS.AX",
-            "price": 31.63,
-            "change_pct": -1.09,
+            "price": 31.22,
+            "change_pct": -1.3,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "AGL",
-            "name": "AGL.AX",
-            "price": 9.25,
-            "change_pct": 0.98,
+            "ticker": "ORG",
+            "name": "ORG.AX",
+            "price": 12.17,
+            "change_pct": -1.06,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "STO",
+            "name": "STO.AX",
+            "price": 8.94,
+            "change_pct": 0.56,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "REITs / Property",
-        "change_pct": 1.28,
+        "change_pct": -0.93,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
             "ticker": "GMG",
             "name": "GMG.AX",
-            "price": 28.58,
-            "change_pct": 4.73,
+            "price": 28.17,
+            "change_pct": -1.43,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "CHC",
+            "name": "CHC.AX",
+            "price": 20.48,
+            "change_pct": -1.11,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "MGR",
             "name": "MGR.AX",
-            "price": 1.92,
-            "change_pct": 1.32,
-            "explanation": "No AI analysis available"
-          },
-          {
-            "ticker": "GPT",
-            "name": "GPT.AX",
-            "price": 4.92,
-            "change_pct": 0.41,
+            "price": 1.9,
+            "change_pct": -1.04,
             "explanation": "No AI analysis available"
           }
         ]
@@ -6471,9 +6471,9 @@
     {
       "ticker": "AMC",
       "name": "Amcor",
-      "price": 66.04,
-      "change_pct": 0.17,
-      "volume_vs_avg": 0.93,
+      "price": 63.87,
+      "change_pct": -3.29,
+      "volume_vs_avg": 1.41,
       "week52_high": 68.71,
       "week52_low": 49.12,
       "news_digest": "AI synthesis unavailable",
@@ -6482,9 +6482,9 @@
     {
       "ticker": "IHVV",
       "name": "iShares S&P500 ETF",
-      "price": 61.72,
-      "change_pct": -0.8,
-      "volume_vs_avg": 0.45,
+      "price": 60.71,
+      "change_pct": -1.64,
+      "volume_vs_avg": 0.71,
       "week52_high": 68.68,
       "week52_low": 55.76,
       "news_digest": "AI synthesis unavailable",
@@ -6493,9 +6493,9 @@
     {
       "ticker": "JHX",
       "name": "James Hardie",
-      "price": 39.38,
-      "change_pct": -0.28,
-      "volume_vs_avg": 0.81,
+      "price": 38.26,
+      "change_pct": -2.84,
+      "volume_vs_avg": 0.75,
       "week52_high": 43.85,
       "week52_low": 26.02,
       "news_digest": "AI synthesis unavailable",
@@ -6504,9 +6504,9 @@
     {
       "ticker": "LTR",
       "name": "Liontown Resources",
-      "price": 0.52,
-      "change_pct": -1.89,
-      "volume_vs_avg": 0.95,
+      "price": 0.56,
+      "change_pct": 6.67,
+      "volume_vs_avg": 1.38,
       "week52_high": 2.64,
       "week52_low": 0.51,
       "news_digest": "AI synthesis unavailable",
@@ -6515,9 +6515,9 @@
     {
       "ticker": "MQG",
       "name": "Macquarie Group",
-      "price": 225.07,
-      "change_pct": -1.8,
-      "volume_vs_avg": 1.24,
+      "price": 223.15,
+      "change_pct": -0.85,
+      "volume_vs_avg": 0.77,
       "week52_high": 263.8,
       "week52_low": 185.79,
       "news_digest": "AI synthesis unavailable",
@@ -6526,9 +6526,9 @@
     {
       "ticker": "NIC",
       "name": "Nickel Industries",
-      "price": 0.55,
-      "change_pct": -0.9,
-      "volume_vs_avg": 0.96,
+      "price": 0.56,
+      "change_pct": 2.75,
+      "volume_vs_avg": 1.65,
       "week52_high": 1.1,
       "week52_low": 0.55,
       "news_digest": "AI synthesis unavailable",
@@ -6537,9 +6537,9 @@
     {
       "ticker": "PLS",
       "name": "Pilbara Minerals",
-      "price": 2.46,
-      "change_pct": -0.0,
-      "volume_vs_avg": 0.34,
+      "price": 2.66,
+      "change_pct": 8.13,
+      "volume_vs_avg": 0.71,
       "week52_high": 6.68,
       "week52_low": 2.4,
       "news_digest": "AI synthesis unavailable",
@@ -6549,8 +6549,8 @@
       "ticker": "QRE",
       "name": "Qualitas Real Estate",
       "price": 9.47,
-      "change_pct": -0.32,
-      "volume_vs_avg": 0.21,
+      "change_pct": -0.0,
+      "volume_vs_avg": 0.13,
       "week52_high": 11.04,
       "week52_low": 8.33,
       "news_digest": "AI synthesis unavailable",
@@ -6559,9 +6559,9 @@
     {
       "ticker": "TLS",
       "name": "Telstra",
-      "price": 5.28,
-      "change_pct": 0.96,
-      "volume_vs_avg": 1.18,
+      "price": 5.16,
+      "change_pct": -2.27,
+      "volume_vs_avg": 0.89,
       "week52_high": 5.43,
       "week52_low": 4.52,
       "news_digest": "AI synthesis unavailable",
@@ -6570,9 +6570,9 @@
     {
       "ticker": "WEB",
       "name": "Webjet",
-      "price": 2.9,
-      "change_pct": 4.32,
-      "volume_vs_avg": 0.5,
+      "price": 2.86,
+      "change_pct": -1.38,
+      "volume_vs_avg": 0.42,
       "week52_high": 5.03,
       "week52_low": 2.23,
       "news_digest": "AI synthesis unavailable",
@@ -6581,9 +6581,9 @@
     {
       "ticker": "WOW",
       "name": "Woolworths",
-      "price": 37.58,
-      "change_pct": 0.7,
-      "volume_vs_avg": 1.93,
+      "price": 37.2,
+      "change_pct": -1.01,
+      "volume_vs_avg": 1.57,
       "week52_high": 42.69,
       "week52_low": 28.12,
       "news_digest": "AI synthesis unavailable",
@@ -6592,9 +6592,9 @@
     {
       "ticker": "WQG",
       "name": "WCM Quality Global Growth",
-      "price": 1.85,
-      "change_pct": -5.37,
-      "volume_vs_avg": 1.3,
+      "price": 1.9,
+      "change_pct": 2.7,
+      "volume_vs_avg": 0.92,
       "week52_high": 2.14,
       "week52_low": 1.57,
       "news_digest": "AI synthesis unavailable",
@@ -6604,9 +6604,9 @@
   "culture": [],
   "meta": {
     "briefing_type": "8am",
-    "generated_at": "2026-12-16T02:19:37.836054+11:00",
+    "generated_at": "2026-12-16T20:28:26.762869+11:00",
     "date": "2026-12-16",
     "display_date": "Wednesday 16 December 2026",
-    "display_time": "02:19 AM AEST"
+    "display_time": "08:28 PM AEST"
   }
 }
