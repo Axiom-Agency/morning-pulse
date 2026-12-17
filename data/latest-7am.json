@@ -3,75 +3,75 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
+      "price": 6893.46,
+      "change": -91.12,
+      "change_pct": -1.3,
       "trend_5d": "flat"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "trend_5d": "flat"
+      "price": 23448.5,
+      "change": 342.07,
+      "change_pct": 1.48,
+      "trend_5d": "up"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "trend_5d": "flat"
+      "price": 47916.42,
+      "change": 202.91,
+      "change_pct": 0.43,
+      "trend_5d": "down"
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "price": 24.4,
-      "change": -0.21,
-      "change_pct": -0.85,
-      "trend_5d": "flat"
+      "price": 23.77,
+      "change": -1.63,
+      "change_pct": -6.42,
+      "trend_5d": "down"
     },
     {
       "ticker": "^TNX",
       "name": "US 10yr Yield",
-      "price": 4.86,
-      "change": -0.02,
-      "change_pct": -0.41,
-      "trend_5d": "flat"
+      "price": 4.89,
+      "change": 0.05,
+      "change_pct": 1.03,
+      "trend_5d": "down"
     }
   ],
   "asia_markets": [
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 58033.11,
-      "change": -650.45,
-      "change_pct": -1.11,
+      "price": 59071.94,
+      "change": 873.73,
+      "change_pct": 1.5,
       "trend_5d": "flat"
     },
     {
       "ticker": "^HSI",
       "name": "Hang Seng",
-      "price": 21956.81,
-      "change": -375.56,
-      "change_pct": -1.68,
+      "price": 22126.36,
+      "change": -206.01,
+      "change_pct": -0.92,
       "trend_5d": "flat"
     },
     {
       "ticker": "000001.SS",
       "name": "Shanghai Composite",
-      "price": 3622.14,
-      "change": -10.44,
-      "change_pct": -0.29,
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
       "trend_5d": "flat"
     },
     {
       "ticker": "^KS11",
       "name": "KOSPI",
-      "price": 5039.69,
-      "change": -91.55,
-      "change_pct": -1.78,
+      "price": 5141.25,
+      "change": 131.21,
+      "change_pct": 2.62,
       "trend_5d": "flat"
     }
   ],
@@ -79,61 +79,61 @@
     {
       "ticker": "GC=F",
       "name": "Gold",
-      "price": 3684.8,
-      "change_pct": -1.43
+      "price": 3687.2,
+      "change_pct": -1.36
     },
     {
       "ticker": "BZ=F",
       "name": "Brent Crude",
-      "price": 82.22,
-      "change_pct": -1.14
+      "price": 85.17,
+      "change_pct": 2.4
     },
     {
       "ticker": "CL=F",
       "name": "WTI Crude",
-      "price": 76.45,
-      "change_pct": 0.49
+      "price": 78.95,
+      "change_pct": 3.77
     }
   ],
   "asx200": {
-    "level": 8721.8,
-    "change_pct": -1.62
+    "level": 8734.1,
+    "change_pct": -1.18
   },
   "fx": [
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.6398,
-      "change_pct": -0.8701
+      "current_rate": 0.6403,
+      "change_pct": -0.425
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.5332,
-      "change_pct": -0.3268
+      "current_rate": 0.5318,
+      "change_pct": -0.8056
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.1998,
-      "change_pct": -0.5479
+      "current_rate": 1.2035,
+      "change_pct": 0.336
     }
   ],
   "world_news": [
     {
-      "headline": "Mapping the growing threats facing mosques across the US",
-      "summary": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
+      "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN position in the Golan Heights.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
-        "Al Jazeera"
+        "BBC World"
       ]
     },
     {
-      "headline": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief \u2013\u00a0Europe live",
-      "summary": "<p>The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine\u2019s leadership at G20 summit </p><p><strong>Ukraine\u2019s president Volodymyr Zelenskyy will visit France\u2019s Emmanuel Macron at the \u00c9lys\u00e9e Palace today,</strong> a day after the G20 leaders summit in Miami which ended with the US president, <strong>Donald Trump</strong>, making a series of critical comments about Ukraine\u2019s leadership.</p><p>In his closing press conference, <strong>Trump claimed Zelenskyy </strong>\u2013 unlike Russia\u2019s Vladimir Putin, the aggressor in this war \u2013<strong> was not willing to \u201cmake a deal\u201d to end the Russian invasion of Ukraine,</strong> and suggested he should make good on his comments that he would step down as president if it would help end the war.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news\">Continue reading...</a>",
+      "headline": "Australia cyber-attack live updates: Labor tells Australians to \u2018shop normally\u2019 as Woolworths CEO hopes online shopping back \u2018well before Easter\u2019",
+      "summary": "<p>With Woolworths online shopping down until 2027 after cyber-attacks, follow the latest news about data breaches today</p><p><strong>Parliamentary inquiry weighing up Australia\u2019s preparedness in face of crises</strong></p><p>Liberal senator <strong>Dave Sharma</strong>, who is the deputy chair of a parliamentary inquiry into the nation\u2019s civil preparedness and resilience, said diversity of supply was important.</p><p>In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance.</p><p>But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that\u2019s either conflict driven or it\u2019s crisis driven, like what we\u2019re seeing with cyber-attacks.</p><p>The advice is actually what I call \u2018enduring advice\u2019 because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and writing down things like phone numbers and so on, so that a cascading effects that happen from any of these events and cyber is just a new sort of more prevalent and public threat right now, but the cascading effects of those can take out a sector or a system and all of the critical infrastructure that we take for granted everyday.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -143,30 +143,8 @@
       ]
     },
     {
-      "headline": "Argentina\u2019s Milei rejects AI regulation at G20, backs Trump\u2019s stance",
-      "summary": "Argentina&#039;s Milei rejects AI regulation at G20, backs Trump&#039;s stance",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Genocide is Israel\u2019s crime, not Netanyahu\u2019s alone",
-      "summary": "By embracing Eisenkot\u2019s government, world leaders are helping Israel whitewash the genocide in Gaza.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Woolworths says online shopping won\u2019t return until 2027 after cyber-attacks",
-      "summary": "<p>In a statement to the ASX, the supermarket giant says customers won\u2019t be able to order online until next year and suggests DoorDash as alternative</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update\">Australia cyber-attacks: what we know so far</a></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/australian-reader-callout-woolworths-nab-australia-post-online-outage-cyber-attacks-data-breach\">Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks</a></p></li></ul><p>Woolworths says its online shopping services won\u2019t return until 2027 after two cyber-attacks, while the Nationals are calling for its chief executive to be hauled in front of an inquiry to explain why regional producers are paying the price for the supermarket chain\u2019s \u201cstuff-ups\u201d.</p><p>\u201cWe know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,\u201d Woolworths CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks\">Continue reading...</a>",
+      "headline": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+      "summary": "<p>Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb\">LIVE: Australia cyber-attack \u2013latest news and updates</a></p></li><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update\">Australia cyber-attacks: what we know so far</a></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/australian-reader-callout-woolworths-nab-australia-post-online-outage-cyber-attacks-data-breach\">Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul> <a href=\"https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -176,8 +154,30 @@
       ]
     },
     {
-      "headline": "Thousands gather in Thailand for Queen Mother Sirikit\u2019s funeral",
-      "summary": "Sirikit&#039;s remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
+      "headline": "Australia\u2019s unemployment rate drops to 4.8%, reversing recent run of job losses",
+      "summary": "<p>Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year </p><p>The unemployment rate has dropped to 4.8% in November, from 4.9%, reversing a recent run of job losses and offering some hope that the labour market has stabilised heading into the new year.</p><p>Full-time employment dropped by 41,800 people in the month, according to the Australian Bureau of Statistics. But this was more than offset by a big increase in part-time employment, of 59,700.</p> <a href=\"https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Israeli attack on UN troops raises questions over Syria mission",
+      "summary": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -187,8 +187,8 @@
       ]
     },
     {
-      "headline": "How Europe\u2019s Palestine allies have moved to normalise ties with Israel",
-      "summary": "Israel\u2019s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
+      "headline": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+      "summary": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -198,8 +198,8 @@
       ]
     },
     {
-      "headline": "In India\u2019s Assam, state-led demolitions leave Muslims homeless, vulnerable",
-      "summary": "Thousands of Bengali-origin Muslims have been displaced amid an intensified eviction drive in the past several months.",
+      "headline": "Outrage after Israeli strike on UN facility in Syria kills four",
+      "summary": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -209,8 +209,8 @@
       ]
     },
     {
-      "headline": "AI is opening a new frontier of exploitation in the Global South",
-      "summary": "Tech companies are extracting not just cheap labour but also skills and knowledge accumulated over generations.",
+      "headline": "Another miserable night in Gaza",
+      "summary": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter\u2019s night even worse.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -220,14 +220,14 @@
       ]
     },
     {
-      "headline": "Trump\u2019s G20 photo lineup sparks debate as UK\u2019s Burnham put at the back",
-      "summary": "US president takes centre stage in G20 photo, flanked by China&#039;s Xi and Turkiye&#039;s Erdogan.",
+      "headline": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+      "summary": "<p>Two leaders first spoke in December 1999 when concerns over civilian victims of Russia\u2019s war in Chechnya were growing</p><p>Tony Blair wished to \u201ccreate a firm basis for doing business\u201d with Vladimir Putin despite international concerns over civilian casualties in Russia\u2019s war against Chechnya at the time, newly released files show.</p><p>The two men first spoke on the telephone in December 1999, four months after Putin, then a relative unknown, was appointed prime minister, and shortly before he became acting president of the Russian Federation upon Boris Yeltsin\u2019s surprise New Year\u2019s Eve resignation.</p> <a href=\"https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
-        "Al Jazeera"
+        "The Guardian"
       ]
     }
   ],
@@ -237,9 +237,9 @@
   },
   "meta": {
     "briefing_type": "7am",
-    "generated_at": "2026-12-16T20:06:22.025844+11:00",
-    "date": "2026-12-16",
-    "display_date": "Wednesday 16 December 2026",
-    "display_time": "08:06 PM AEST"
+    "generated_at": "2026-12-17T12:16:57.614364+11:00",
+    "date": "2026-12-17",
+    "display_date": "Thursday 17 December 2026",
+    "display_time": "12:16 PM AEST"
   }
 }
