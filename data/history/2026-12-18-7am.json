@@ -1,0 +1,245 @@
+{
+  "us_markets": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "price": 7196.6,
+      "change": 222.52,
+      "change_pct": 3.19,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24420.18,
+      "change": 971.68,
+      "change_pct": 4.14,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones",
+      "price": 48973.79,
+      "change": 1057.37,
+      "change_pct": 2.21,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "price": 20.38,
+      "change": -3.39,
+      "change_pct": -14.26,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10yr Yield",
+      "price": 4.97,
+      "change": 0.08,
+      "change_pct": 1.63,
+      "trend_5d": "up"
+    }
+  ],
+  "asia_markets": [
+    {
+      "ticker": "^N225",
+      "name": "Nikkei 225",
+      "price": 58033.11,
+      "change": -165.1,
+      "change_pct": -0.28,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^HSI",
+      "name": "Hang Seng",
+      "price": 21956.81,
+      "change": -169.55,
+      "change_pct": -0.77,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "Shanghai Composite",
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^KS11",
+      "name": "KOSPI",
+      "price": 5039.69,
+      "change": 29.65,
+      "change_pct": 0.59,
+      "trend_5d": "flat"
+    }
+  ],
+  "commodities": [
+    {
+      "ticker": "GC=F",
+      "name": "Gold",
+      "price": 3712.9,
+      "change_pct": 2.04
+    },
+    {
+      "ticker": "BZ=F",
+      "name": "Brent Crude",
+      "price": 87.46,
+      "change_pct": 1.49
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude",
+      "price": 80.52,
+      "change_pct": 2.78
+    }
+  ],
+  "asx200": {
+    "level": 8721.8,
+    "change_pct": -1.32
+  },
+  "fx": [
+    {
+      "ticker": "AUDUSD=X",
+      "name": "AUD/USD",
+      "current_rate": 0.645,
+      "change_pct": 0.3071
+    },
+    {
+      "ticker": "NZDUSD=X",
+      "name": "NZD/USD",
+      "current_rate": 0.5349,
+      "change_pct": -0.222
+    },
+    {
+      "ticker": "AUDNZD=X",
+      "name": "AUD/NZD",
+      "current_rate": 1.2055,
+      "change_pct": 0.5011
+    }
+  ],
+  "world_news": [
+    {
+      "headline": "Former US marines pilot Daniel Duggan accused of \u2018profound betrayal\u2019 as he is extradited from Australia",
+      "summary": "<p>Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Friday, the United States Department of Justice has confirmed, after he was extradited from Australia over charges of allegedly training Chinese fighter pilots.</p><p>Duggan, a former US military pilot who became an Australian citizen in 2012, was taken to the US on Thursday. The US has sought the extradition of Duggan on charges of arms trafficking and money laundering arising from his alleged training of Chinese fighter pilots more than a decade ago.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Tunisians march against Saied on Arab Spring\u2019s 16th anniversary",
+      "summary": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Al Jazeera film on Hind Rajab\u2019s killing makes Oscars shortlist",
+      "summary": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Egypt to train new police force in Gaza after deal with Trump\u2019s Board of Peace",
+      "summary": "<p>The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory</p><p>Donald Trump\u2019s Board of Peace and a US-backed Palestinian administration have signed an agreement with \u2060Egypt to train a new \u2060civilian police force \u200bfor Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory.</p><p>The US-backed National Committee for the Administration of Gaza (NCAG), established \u2060to take over the territory\u2019s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours.</p> <a href=\"https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "summary": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+      "summary": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "At least 13 killed by mudslide in Peruvian Andes",
+      "summary": "Excessive rain exacerbated by El Ni\u00f1o caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    }
+  ],
+  "narrative": {
+    "us_narrative": "Market narrative unavailable.",
+    "asia_narrative": "Market narrative unavailable."
+  },
+  "meta": {
+    "briefing_type": "7am",
+    "generated_at": "2026-12-18T10:20:29.956886+11:00",
+    "date": "2026-12-18",
+    "display_date": "Friday 18 December 2026",
+    "display_time": "10:20 AM AEST"
+  }
+}

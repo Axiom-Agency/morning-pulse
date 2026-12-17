@@ -3,59 +3,59 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 6893.46,
-      "change": -91.12,
-      "change_pct": -1.3,
-      "trend_5d": "flat"
+      "price": 7196.6,
+      "change": 222.52,
+      "change_pct": 3.19,
+      "trend_5d": "up"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ",
-      "price": 23448.5,
-      "change": 342.07,
-      "change_pct": 1.48,
+      "price": 24420.18,
+      "change": 971.68,
+      "change_pct": 4.14,
       "trend_5d": "up"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 47916.42,
-      "change": 202.91,
-      "change_pct": 0.43,
-      "trend_5d": "down"
+      "price": 48973.79,
+      "change": 1057.37,
+      "change_pct": 2.21,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "price": 23.77,
-      "change": -1.63,
-      "change_pct": -6.42,
+      "price": 20.38,
+      "change": -3.39,
+      "change_pct": -14.26,
       "trend_5d": "down"
     },
     {
       "ticker": "^TNX",
       "name": "US 10yr Yield",
-      "price": 4.89,
-      "change": 0.05,
-      "change_pct": 1.03,
-      "trend_5d": "down"
+      "price": 4.97,
+      "change": 0.08,
+      "change_pct": 1.63,
+      "trend_5d": "up"
     }
   ],
   "asia_markets": [
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 59071.94,
-      "change": 873.73,
-      "change_pct": 1.5,
+      "price": 58033.11,
+      "change": -165.1,
+      "change_pct": -0.28,
       "trend_5d": "flat"
     },
     {
       "ticker": "^HSI",
       "name": "Hang Seng",
-      "price": 22126.36,
-      "change": -206.01,
-      "change_pct": -0.92,
+      "price": 21956.81,
+      "change": -169.55,
+      "change_pct": -0.77,
       "trend_5d": "flat"
     },
     {
@@ -69,9 +69,9 @@
     {
       "ticker": "^KS11",
       "name": "KOSPI",
-      "price": 5141.25,
-      "change": 131.21,
-      "change_pct": 2.62,
+      "price": 5039.69,
+      "change": 29.65,
+      "change_pct": 0.59,
       "trend_5d": "flat"
     }
   ],
@@ -79,50 +79,83 @@
     {
       "ticker": "GC=F",
       "name": "Gold",
-      "price": 3687.2,
-      "change_pct": -1.36
+      "price": 3712.9,
+      "change_pct": 2.04
     },
     {
       "ticker": "BZ=F",
       "name": "Brent Crude",
-      "price": 85.17,
-      "change_pct": 2.4
+      "price": 87.46,
+      "change_pct": 1.49
     },
     {
       "ticker": "CL=F",
       "name": "WTI Crude",
-      "price": 78.95,
-      "change_pct": 3.77
+      "price": 80.52,
+      "change_pct": 2.78
     }
   ],
   "asx200": {
-    "level": 8734.1,
-    "change_pct": -1.18
+    "level": 8721.8,
+    "change_pct": -1.32
   },
   "fx": [
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.6403,
-      "change_pct": -0.425
+      "current_rate": 0.645,
+      "change_pct": 0.3071
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.5318,
-      "change_pct": -0.8056
+      "current_rate": 0.5349,
+      "change_pct": -0.222
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.2035,
-      "change_pct": 0.336
+      "current_rate": 1.2055,
+      "change_pct": 0.5011
     }
   ],
   "world_news": [
     {
-      "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN position in the Golan Heights.",
+      "headline": "Former US marines pilot Daniel Duggan accused of \u2018profound betrayal\u2019 as he is extradited from Australia",
+      "summary": "<p>Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Friday, the United States Department of Justice has confirmed, after he was extradited from Australia over charges of allegedly training Chinese fighter pilots.</p><p>Duggan, a former US military pilot who became an Australian citizen in 2012, was taken to the US on Thursday. The US has sought the extradition of Duggan on charges of arms trafficking and money laundering arising from his alleged training of Chinese fighter pilots more than a decade ago.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Tunisians march against Saied on Arab Spring\u2019s 16th anniversary",
+      "summary": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Al Jazeera film on Hind Rajab\u2019s killing makes Oscars shortlist",
+      "summary": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -132,41 +165,8 @@
       ]
     },
     {
-      "headline": "Australia cyber-attack live updates: Labor tells Australians to \u2018shop normally\u2019 as Woolworths CEO hopes online shopping back \u2018well before Easter\u2019",
-      "summary": "<p>With Woolworths online shopping down until 2027 after cyber-attacks, follow the latest news about data breaches today</p><p><strong>Parliamentary inquiry weighing up Australia\u2019s preparedness in face of crises</strong></p><p>Liberal senator <strong>Dave Sharma</strong>, who is the deputy chair of a parliamentary inquiry into the nation\u2019s civil preparedness and resilience, said diversity of supply was important.</p><p>In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance.</p><p>But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that\u2019s either conflict driven or it\u2019s crisis driven, like what we\u2019re seeing with cyber-attacks.</p><p>The advice is actually what I call \u2018enduring advice\u2019 because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and writing down things like phone numbers and so on, so that a cascading effects that happen from any of these events and cyber is just a new sort of more prevalent and public threat right now, but the cascading effects of those can take out a sector or a system and all of the critical infrastructure that we take for granted everyday.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-      "summary": "<p>Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb\">LIVE: Australia cyber-attack \u2013latest news and updates</a></p></li><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update\">Australia cyber-attacks: what we know so far</a></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/australian-reader-callout-woolworths-nab-australia-post-online-outage-cyber-attacks-data-breach\">Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul> <a href=\"https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Australia\u2019s unemployment rate drops to 4.8%, reversing recent run of job losses",
-      "summary": "<p>Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year </p><p>The unemployment rate has dropped to 4.8% in November, from 4.9%, reversing a recent run of job losses and offering some hope that the labour market has stabilised heading into the new year.</p><p>Full-time employment dropped by 41,800 people in the month, according to the Australian Bureau of Statistics. But this was more than offset by a big increase in part-time employment, of 59,700.</p> <a href=\"https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+      "headline": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -176,58 +176,58 @@
       ]
     },
     {
-      "headline": "Israeli attack on UN troops raises questions over Syria mission",
-      "summary": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
-      "summary": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Outrage after Israeli strike on UN facility in Syria kills four",
-      "summary": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Another miserable night in Gaza",
-      "summary": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter\u2019s night even worse.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
-      "summary": "<p>Two leaders first spoke in December 1999 when concerns over civilian victims of Russia\u2019s war in Chechnya were growing</p><p>Tony Blair wished to \u201ccreate a firm basis for doing business\u201d with Vladimir Putin despite international concerns over civilian casualties in Russia\u2019s war against Chechnya at the time, newly released files show.</p><p>The two men first spoke on the telephone in December 1999, four months after Putin, then a relative unknown, was appointed prime minister, and shortly before he became acting president of the Russian Federation upon Boris Yeltsin\u2019s surprise New Year\u2019s Eve resignation.</p> <a href=\"https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives\">Continue reading...</a>",
+      "headline": "Egypt to train new police force in Gaza after deal with Trump\u2019s Board of Peace",
+      "summary": "<p>The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory</p><p>Donald Trump\u2019s Board of Peace and a US-backed Palestinian administration have signed an agreement with \u2060Egypt to train a new \u2060civilian police force \u200bfor Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory.</p><p>The US-backed National Committee for the Administration of Gaza (NCAG), established \u2060to take over the territory\u2019s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours.</p> <a href=\"https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
         "The Guardian"
+      ]
+    },
+    {
+      "headline": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "summary": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+      "summary": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "At least 13 killed by mudslide in Peruvian Andes",
+      "summary": "Excessive rain exacerbated by El Ni\u00f1o caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
       ]
     }
   ],
@@ -237,9 +237,9 @@
   },
   "meta": {
     "briefing_type": "7am",
-    "generated_at": "2026-12-17T12:16:57.614364+11:00",
-    "date": "2026-12-17",
-    "display_date": "Thursday 17 December 2026",
-    "display_time": "12:16 PM AEST"
+    "generated_at": "2026-12-18T10:20:29.956886+11:00",
+    "date": "2026-12-18",
+    "display_date": "Friday 18 December 2026",
+    "display_time": "10:20 AM AEST"
   }
 }
