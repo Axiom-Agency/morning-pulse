@@ -3,75 +3,75 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 6974.08,
-      "change": 80.62,
-      "change_pct": 1.17,
-      "trend_5d": "down"
+      "price": 7196.6,
+      "change": 222.52,
+      "change_pct": 3.19,
+      "trend_5d": "up"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ",
-      "price": 23448.5,
-      "change": 342.07,
-      "change_pct": 1.48,
+      "price": 24420.18,
+      "change": 971.68,
+      "change_pct": 4.14,
       "trend_5d": "up"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 47916.42,
-      "change": 202.91,
-      "change_pct": 0.43,
-      "trend_5d": "down"
+      "price": 48973.79,
+      "change": 1057.37,
+      "change_pct": 2.21,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "price": 23.77,
-      "change": -1.63,
-      "change_pct": -6.42,
+      "price": 20.38,
+      "change": -3.39,
+      "change_pct": -14.26,
       "trend_5d": "down"
     },
     {
       "ticker": "^TNX",
       "name": "US 10yr Yield",
-      "price": 4.89,
-      "change": 0.05,
-      "change_pct": 1.03,
-      "trend_5d": "down"
+      "price": 4.97,
+      "change": 0.08,
+      "change_pct": 1.63,
+      "trend_5d": "up"
     }
   ],
   "asia_markets": [
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 59135.8,
-      "change": 937.59,
-      "change_pct": 1.61,
+      "price": 60341.12,
+      "change": 2308.01,
+      "change_pct": 3.98,
       "trend_5d": "flat"
     },
     {
       "ticker": "^HSI",
       "name": "Hang Seng",
-      "price": 22126.36,
-      "change": -206.01,
-      "change_pct": -0.92,
+      "price": 21956.81,
+      "change": -169.55,
+      "change_pct": -0.77,
       "trend_5d": "flat"
     },
     {
       "ticker": "000001.SS",
       "name": "Shanghai Composite",
-      "price": 3627.56,
-      "change": -5.02,
-      "change_pct": -0.14,
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
       "trend_5d": "flat"
     },
     {
       "ticker": "^KS11",
       "name": "KOSPI",
-      "price": 5118.12,
-      "change": 108.08,
-      "change_pct": 2.16,
+      "price": 5039.69,
+      "change": 29.65,
+      "change_pct": 0.59,
       "trend_5d": "flat"
     }
   ],
@@ -80,14 +80,10 @@
       "coin_id": "bitcoin",
       "name": "Bitcoin",
       "symbol": "BTC",
-      "current_price": 70339,
-      "change_24h_pct": 1.7,
-      "yoy_change_pct": -45.91,
+      "current_price": 70172,
+      "change_24h_pct": 2.04,
+      "yoy_change_pct": -45.64,
       "history": [
-        {
-          "date": "2025-12-18",
-          "price": 130324.77
-        },
         {
           "date": "2025-12-19",
           "price": 129118.21
@@ -1545,8 +1541,12 @@
           "price": 68834.36
         },
         {
-          "date": "2026-12-17",
-          "price": 70495.19
+          "date": "2026-12-18",
+          "price": 69454.94
+        },
+        {
+          "date": "2026-12-18",
+          "price": 70193.16
         }
       ]
     },
@@ -1554,14 +1554,10 @@
       "coin_id": "ethereum",
       "name": "Ethereum",
       "symbol": "ETH",
-      "current_price": 2169.86,
-      "change_24h_pct": 0.72,
-      "yoy_change_pct": -49.24,
+      "current_price": 2251.42,
+      "change_24h_pct": 6.03,
+      "yoy_change_pct": -47.22,
       "history": [
-        {
-          "date": "2025-12-18",
-          "price": 4282.53
-        },
         {
           "date": "2025-12-19",
           "price": 4271.2
@@ -3019,8 +3015,12 @@
           "price": 2126.56
         },
         {
-          "date": "2026-12-17",
-          "price": 2173.84
+          "date": "2026-12-18",
+          "price": 2226.8
+        },
+        {
+          "date": "2026-12-18",
+          "price": 2254.24
         }
       ]
     }
@@ -3029,14 +3029,10 @@
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.6409,
-      "change_pct": -0.3357,
-      "yoy_change_pct": -3.4,
+      "current_rate": 0.6449,
+      "change_pct": 0.892,
+      "yoy_change_pct": -2.31,
       "history": [
-        {
-          "date": "2025-12-17",
-          "rate": 0.6634
-        },
         {
           "date": "2025-12-18",
           "rate": 0.6602
@@ -4071,21 +4067,21 @@
         },
         {
           "date": "2026-12-17",
-          "rate": 0.6409
+          "rate": 0.6392
+        },
+        {
+          "date": "2026-12-18",
+          "rate": 0.6449
         }
       ]
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.5316,
-      "change_pct": -0.832,
-      "yoy_change_pct": -8.12,
+      "current_rate": 0.5346,
+      "change_pct": 0.5764,
+      "yoy_change_pct": -7.39,
       "history": [
-        {
-          "date": "2025-12-17",
-          "rate": 0.5786
-        },
         {
           "date": "2025-12-18",
           "rate": 0.5773
@@ -5121,20 +5117,20 @@
         {
           "date": "2026-12-17",
           "rate": 0.5316
+        },
+        {
+          "date": "2026-12-18",
+          "rate": 0.5346
         }
       ]
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.2053,
-      "change_pct": 0.4886,
-      "yoy_change_pct": 5.11,
+      "current_rate": 1.2061,
+      "change_pct": 0.3027,
+      "yoy_change_pct": 5.43,
       "history": [
-        {
-          "date": "2025-12-17",
-          "rate": 1.1467
-        },
         {
           "date": "2025-12-18",
           "rate": 1.144
@@ -6169,59 +6165,30 @@
         },
         {
           "date": "2026-12-17",
-          "rate": 1.2053
+          "rate": 1.2025
+        },
+        {
+          "date": "2026-12-18",
+          "rate": 1.2061
         }
       ]
     }
   ],
   "world_news": [
     {
-      "headline": "Australia cyber-attack live updates: Labor tells Australians to \u2018shop normally\u2019 as Woolworths CEO hopes online shopping back \u2018well before Easter\u2019",
-      "summary": "<p>With Woolworths online shopping down until 2027 after cyber-attacks, follow the latest news about data breaches today</p><p><strong>Parliamentary inquiry weighing up Australia\u2019s preparedness in face of crises</strong></p><p>Liberal senator <strong>Dave Sharma</strong>, who is the deputy chair of a parliamentary inquiry into the nation\u2019s civil preparedness and resilience, said diversity of supply was important.</p><p>In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance.</p><p>But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that\u2019s either conflict driven or it\u2019s crisis driven, like what we\u2019re seeing with cyber-attacks.</p><p>The advice is actually what I call \u2018enduring advice\u2019 because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and writing down things like phone numbers and so on, so that a cascading effects that happen from any of these events and cyber is just a new sort of more prevalent and public threat right now, but the cascading effects of those can take out a sector or a system and all of the critical infrastructure that we take for granted everyday.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb\">Continue reading...</a>",
+      "headline": "Live: Aussies hunting quick wickets with Starc expected to bowl",
+      "summary": "Mitch Starc has overcome an injury concern from late on day one and will lead an Australian attack hunting quick wickets against New Zealand. Follow live.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
-        "The Guardian"
+        "ABC Australia"
       ]
     },
     {
-      "headline": "Young Africans hired to play video games for Chinese players",
-      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "headline": "Former US marines pilot Daniel Duggan extradited from Australia to US \u2013 reports",
-      "summary": "<p>Duggan, accused by the US of illegally training Chinese military pilots, is \u2018on his way to the US\u2019 according to his wife</p><p>Daniel Duggan has been extradited from Australia to the US, his wife said in a statement on Thursday.</p><p>The former US marines pilot is accused by the US of illegally training Chinese military pilots.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
-      "summary": "<p>Former Bachelor star has been in custody since being charged with two domestic violence offences while the couple were on holiday in Noosa</p><p>Former Bachelor star Sam Wood has pleaded guilty to strangling and assaulting his wife Snezana on a Queensland holiday in October.</p><p>Wood has been in custody since 4 October, when he was charged with two domestic violence offences: assault occasioning bodily harm and strangulation in a domestic setting.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Baghdad\u2019s balancing act: Iraq targets armed groups, courts US oil giants",
-      "summary": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
+      "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6231,58 +6198,91 @@
       ]
     },
     {
-      "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN position in the Golan Heights.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "headline": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-      "summary": "<p>Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb\">LIVE: Australia cyber-attack \u2013latest news and updates</a></p></li><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update\">Australia cyber-attacks: what we know so far</a></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/australian-reader-callout-woolworths-nab-australia-post-online-outage-cyber-attacks-data-breach\">Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul> <a href=\"https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Australia\u2019s unemployment rate drops to 4.8%, reversing recent run of job losses",
-      "summary": "<p>Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year </p><p>The unemployment rate has dropped to 4.8% in November, from 4.9%, reversing a recent run of job losses and offering some hope that the labour market has stabilised heading into the new year.</p><p>Full-time employment dropped by 41,800 people in the month, according to the Australian Bureau of Statistics. But this was more than offset by a big increase in part-time employment, of 59,700.</p> <a href=\"https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "headline": "Israeli attack on UN troops raises questions over Syria mission",
-      "summary": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
+      "headline": "New climate fund approves first tranche of $84m for five countries",
+      "summary": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
         "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Canada\u2019s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "summary": "In an onstage interview, the Canadian leader warned it was possible to see &#039;urban centres and others being shut off&#039;.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Former US marines pilot Daniel Duggan accused of \u2018profound betrayal\u2019 as he is extradited from Australia",
+      "summary": "<p>Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Friday, the United States Department of Justice has confirmed, after he was extradited from Australia over charges of allegedly training Chinese fighter pilots.</p><p>Duggan, a former US military pilot who became an Australian citizen in 2012, was taken to the US on Thursday. The US has sought the extradition of Duggan on charges of arms trafficking and money laundering arising from his alleged training of Chinese fighter pilots more than a decade ago.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Tunisians march against Saied on Arab Spring\u2019s 16th anniversary",
+      "summary": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Al Jazeera film on Hind Rajab\u2019s killing makes Oscars shortlist",
+      "summary": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
       ]
     }
   ],
@@ -6293,62 +6293,62 @@
   "asx_deep_dive": {
     "overview": "AI synthesis unavailable. Showing raw data.",
     "asx200": {
-      "level": 8742.2,
-      "change_pct": -1.09
+      "level": 8769.5,
+      "change_pct": 0.55
     },
     "sectors": [
       {
         "name": "Mining & Resources",
-        "change_pct": -0.46,
+        "change_pct": 1.0,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "FMG",
-            "name": "FMG.AX",
-            "price": 13.42,
-            "change_pct": -1.61,
+            "ticker": "MIN",
+            "name": "MIN.AX",
+            "price": 43.24,
+            "change_pct": 4.07,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "RIO",
-            "name": "RIO.AX",
-            "price": 144.42,
-            "change_pct": -1.46,
+            "ticker": "FMG",
+            "name": "FMG.AX",
+            "price": 13.3,
+            "change_pct": -2.21,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "BHP",
             "name": "BHP.AX",
-            "price": 55.92,
-            "change_pct": 0.88,
+            "price": 57.15,
+            "change_pct": 1.46,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Banks & Financials",
-        "change_pct": 0.37,
+        "change_pct": 0.96,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
             "ticker": "MQG",
             "name": "MQG.AX",
-            "price": 225.06,
-            "change_pct": 0.86,
-            "explanation": "No AI analysis available"
-          },
-          {
-            "ticker": "NAB",
-            "name": "NAB.AX",
-            "price": 35.03,
-            "change_pct": 0.34,
+            "price": 229.21,
+            "change_pct": 2.19,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "CBA",
             "name": "CBA.AX",
-            "price": 157.85,
-            "change_pct": 0.32,
+            "price": 156.48,
+            "change_pct": 1.33,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "WBC",
+            "name": "WBC.AX",
+            "price": 32.73,
+            "change_pct": 0.89,
             "explanation": "No AI analysis available"
           }
         ]
@@ -6359,108 +6359,108 @@
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "WTC",
-            "name": "WTC.AX",
-            "price": 56.36,
-            "change_pct": 1.94,
-            "explanation": "No AI analysis available"
-          },
-          {
-            "ticker": "XRO",
-            "name": "XRO.AX",
-            "price": 83.36,
-            "change_pct": 1.84,
-            "explanation": "No AI analysis available"
-          },
-          {
             "ticker": "TNE",
             "name": "TNE.AX",
-            "price": 30.35,
-            "change_pct": 1.2,
+            "price": 31.49,
+            "change_pct": 3.01,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "WTC",
+            "name": "WTC.AX",
+            "price": 57.4,
+            "change_pct": 1.59,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "REA",
+            "name": "REA.AX",
+            "price": 159.47,
+            "change_pct": 0.75,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Healthcare",
-        "change_pct": 0.68,
+        "change_pct": 0.86,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
             "ticker": "PME",
             "name": "PME.AX",
-            "price": 225.74,
-            "change_pct": 2.93,
+            "price": 240.52,
+            "change_pct": 7.42,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "RMD",
             "name": "RMD.AX",
-            "price": 37.16,
-            "change_pct": 0.54,
+            "price": 36.54,
+            "change_pct": -1.62,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "SHL",
-            "name": "SHL.AX",
-            "price": 22.66,
-            "change_pct": -0.53,
+            "ticker": "COH",
+            "name": "COH.AX",
+            "price": 160.06,
+            "change_pct": -1.11,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Energy",
-        "change_pct": 0.8,
+        "change_pct": 0.17,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "STO",
-            "name": "STO.AX",
-            "price": 9.11,
-            "change_pct": 1.9,
+            "ticker": "ORG",
+            "name": "ORG.AX",
+            "price": 12.36,
+            "change_pct": 0.9,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "WDS",
             "name": "WDS.AX",
-            "price": 31.61,
-            "change_pct": 1.25,
+            "price": 31.26,
+            "change_pct": -0.76,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "ORG",
-            "name": "ORG.AX",
-            "price": 12.23,
-            "change_pct": 0.49,
+            "ticker": "STO",
+            "name": "STO.AX",
+            "price": 9.23,
+            "change_pct": 0.33,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "REITs / Property",
-        "change_pct": -0.48,
+        "change_pct": 0.11,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "CHC",
-            "name": "CHC.AX",
-            "price": 20.16,
-            "change_pct": -1.56,
-            "explanation": "No AI analysis available"
-          },
-          {
-            "ticker": "SCG",
-            "name": "SCG.AX",
-            "price": 3.61,
-            "change_pct": -0.55,
-            "explanation": "No AI analysis available"
-          },
-          {
             "ticker": "GPT",
             "name": "GPT.AX",
-            "price": 4.86,
-            "change_pct": -0.41,
+            "price": 4.87,
+            "change_pct": 0.41,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "CHC",
+            "name": "CHC.AX",
+            "price": 20.3,
+            "change_pct": -0.39,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "MGR",
+            "name": "MGR.AX",
+            "price": 1.91,
+            "change_pct": 0.26,
             "explanation": "No AI analysis available"
           }
         ]
@@ -6471,9 +6471,9 @@
     {
       "ticker": "AMC",
       "name": "Amcor",
-      "price": 62.96,
-      "change_pct": -1.42,
-      "volume_vs_avg": 1.37,
+      "price": 62.72,
+      "change_pct": -0.57,
+      "volume_vs_avg": 0.32,
       "week52_high": 68.71,
       "week52_low": 49.12,
       "news_digest": "AI synthesis unavailable",
@@ -6482,9 +6482,9 @@
     {
       "ticker": "IHVV",
       "name": "iShares S&P500 ETF",
-      "price": 60.93,
-      "change_pct": 0.36,
-      "volume_vs_avg": 0.81,
+      "price": 62.68,
+      "change_pct": 2.32,
+      "volume_vs_avg": 0.27,
       "week52_high": 68.68,
       "week52_low": 55.76,
       "news_digest": "AI synthesis unavailable",
@@ -6493,9 +6493,9 @@
     {
       "ticker": "JHX",
       "name": "James Hardie",
-      "price": 37.5,
-      "change_pct": -1.99,
-      "volume_vs_avg": 0.57,
+      "price": 37.1,
+      "change_pct": -0.54,
+      "volume_vs_avg": 0.3,
       "week52_high": 43.85,
       "week52_low": 26.02,
       "news_digest": "AI synthesis unavailable",
@@ -6504,9 +6504,9 @@
     {
       "ticker": "LTR",
       "name": "Liontown Resources",
-      "price": 0.55,
-      "change_pct": -2.65,
-      "volume_vs_avg": 0.53,
+      "price": 0.58,
+      "change_pct": 4.5,
+      "volume_vs_avg": 0.3,
       "week52_high": 2.64,
       "week52_low": 0.51,
       "news_digest": "AI synthesis unavailable",
@@ -6515,9 +6515,9 @@
     {
       "ticker": "MQG",
       "name": "Macquarie Group",
-      "price": 225.03,
-      "change_pct": 0.84,
-      "volume_vs_avg": 0.6,
+      "price": 229.21,
+      "change_pct": 2.19,
+      "volume_vs_avg": 0.51,
       "week52_high": 263.8,
       "week52_low": 185.79,
       "news_digest": "AI synthesis unavailable",
@@ -6527,8 +6527,8 @@
       "ticker": "NIC",
       "name": "Nickel Industries",
       "price": 0.55,
-      "change_pct": -1.79,
-      "volume_vs_avg": 0.46,
+      "change_pct": -0.0,
+      "volume_vs_avg": 0.28,
       "week52_high": 1.1,
       "week52_low": 0.55,
       "news_digest": "AI synthesis unavailable",
@@ -6537,9 +6537,9 @@
     {
       "ticker": "PLS",
       "name": "Pilbara Minerals",
-      "price": 2.63,
-      "change_pct": -1.13,
-      "volume_vs_avg": 0.26,
+      "price": 2.74,
+      "change_pct": 5.79,
+      "volume_vs_avg": 0.22,
       "week52_high": 6.68,
       "week52_low": 2.4,
       "news_digest": "AI synthesis unavailable",
@@ -6548,9 +6548,9 @@
     {
       "ticker": "QRE",
       "name": "Qualitas Real Estate",
-      "price": 9.5,
-      "change_pct": 0.32,
-      "volume_vs_avg": 0.04,
+      "price": 9.6,
+      "change_pct": 0.63,
+      "volume_vs_avg": 0.03,
       "week52_high": 11.04,
       "week52_low": 8.39,
       "news_digest": "AI synthesis unavailable",
@@ -6559,9 +6559,9 @@
     {
       "ticker": "TLS",
       "name": "Telstra",
-      "price": 5.2,
-      "change_pct": 0.78,
-      "volume_vs_avg": 0.55,
+      "price": 5.13,
+      "change_pct": -0.77,
+      "volume_vs_avg": 0.26,
       "week52_high": 5.43,
       "week52_low": 4.52,
       "news_digest": "AI synthesis unavailable",
@@ -6570,9 +6570,9 @@
     {
       "ticker": "WEB",
       "name": "Webjet",
-      "price": 2.88,
-      "change_pct": 0.7,
-      "volume_vs_avg": 0.16,
+      "price": 2.91,
+      "change_pct": 1.04,
+      "volume_vs_avg": 0.08,
       "week52_high": 5.03,
       "week52_low": 2.23,
       "news_digest": "AI synthesis unavailable",
@@ -6581,9 +6581,9 @@
     {
       "ticker": "WOW",
       "name": "Woolworths",
-      "price": 36.04,
-      "change_pct": -3.12,
-      "volume_vs_avg": 0.82,
+      "price": 35.4,
+      "change_pct": -1.01,
+      "volume_vs_avg": 0.49,
       "week52_high": 42.69,
       "week52_low": 28.12,
       "news_digest": "AI synthesis unavailable",
@@ -6592,9 +6592,9 @@
     {
       "ticker": "WQG",
       "name": "WCM Quality Global Growth",
-      "price": 1.94,
-      "change_pct": 1.84,
-      "volume_vs_avg": 0.31,
+      "price": 1.92,
+      "change_pct": 0.79,
+      "volume_vs_avg": 0.77,
       "week52_high": 2.14,
       "week52_low": 1.57,
       "news_digest": "AI synthesis unavailable",
@@ -6604,9 +6604,9 @@
   "culture": [],
   "meta": {
     "briefing_type": "8am",
-    "generated_at": "2026-12-17T12:45:16.198312+11:00",
-    "date": "2026-12-17",
-    "display_date": "Thursday 17 December 2026",
-    "display_time": "12:45 PM AEST"
+    "generated_at": "2026-12-18T11:18:37.558505+11:00",
+    "date": "2026-12-18",
+    "display_date": "Friday 18 December 2026",
+    "display_time": "11:18 AM AEST"
   }
 }
