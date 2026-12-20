@@ -1,0 +1,245 @@
+{
+  "us_markets": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "price": 7301.33,
+      "change": 104.73,
+      "change_pct": 1.46,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones",
+      "price": 49574.63,
+      "change": 600.84,
+      "change_pct": 1.23,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "price": 17.39,
+      "change": -2.99,
+      "change_pct": -14.67,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10yr Yield",
+      "price": 4.98,
+      "change": 0.01,
+      "change_pct": 0.2,
+      "trend_5d": "up"
+    }
+  ],
+  "asia_markets": [
+    {
+      "ticker": "^N225",
+      "name": "Nikkei 225",
+      "price": 60482.35,
+      "change": 716.39,
+      "change_pct": 1.2,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^HSI",
+      "name": "Hang Seng",
+      "price": 22006.64,
+      "change": 133.97,
+      "change_pct": 0.61,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "Shanghai Composite",
+      "price": 3619.74,
+      "change": 3.7,
+      "change_pct": 0.1,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^KS11",
+      "name": "KOSPI",
+      "price": 5150.48,
+      "change": -3.18,
+      "change_pct": -0.06,
+      "trend_5d": "up"
+    }
+  ],
+  "commodities": [
+    {
+      "ticker": "GC=F",
+      "name": "Gold",
+      "price": 3677.9,
+      "change_pct": -1.52
+    },
+    {
+      "ticker": "BZ=F",
+      "name": "Brent Crude",
+      "price": 87.8,
+      "change_pct": -2.07
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude",
+      "price": 80.69,
+      "change_pct": -1.01
+    }
+  ],
+  "asx200": {
+    "level": 8788.3,
+    "change_pct": 0.73
+  },
+  "fx": [
+    {
+      "ticker": "AUDUSD=X",
+      "name": "AUD/USD",
+      "current_rate": 0.6462,
+      "change_pct": 0.2423
+    },
+    {
+      "ticker": "NZDUSD=X",
+      "name": "NZD/USD",
+      "current_rate": 0.5354,
+      "change_pct": 0.1323
+    },
+    {
+      "ticker": "AUDNZD=X",
+      "name": "AUD/NZD",
+      "current_rate": 1.2063,
+      "change_pct": 0.0664
+    }
+  ],
+  "world_news": [
+    {
+      "headline": "Greaves's stunning comeback equals best world championship result by female",
+      "summary": "Rising darts star Beau Greaves has produced a stunning comeback to win her second-round match at the PDC World Darts Championship, equalling the best result from a female at the marquee event.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "ABC Australia"
+      ]
+    },
+    {
+      "headline": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "What will the end of the UN mission in Lebanon mean?",
+      "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Skier gives up maiden podium after 'vile, hurtful and devastating' comments",
+      "summary": "French skier Antoine Azzolin has surrendered the first World Cup podium of his career after video footage showed he straddled a gate in last weekend's Val d'Isere slalom, a decision he said he made reluctantly after intense online harassment.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "ABC Australia"
+      ]
+    },
+    {
+      "headline": "Jerusalem\u2019s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "summary": "Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Local New York governments sue Trump over Lake Ontario name change",
+      "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Who is Iran\u2019s new oil minister, Hamid Bovard?",
+      "summary": "Iran&#039;s parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Australian athletics great Pam Kilborn-Ryan dies aged 87",
+      "summary": "Hurdler Pam Kilborn-Ryan won six Commonwealth Games gold medals and two Olympic medals, and set eight world records in the 1960s and 70s.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "ABC Australia"
+      ]
+    },
+    {
+      "headline": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    }
+  ],
+  "narrative": {
+    "us_narrative": "Market narrative unavailable.",
+    "asia_narrative": "Market narrative unavailable."
+  },
+  "meta": {
+    "briefing_type": "7am",
+    "generated_at": "2026-12-21T10:03:00.911994+11:00",
+    "date": "2026-12-21",
+    "display_date": "Monday 21 December 2026",
+    "display_time": "10:03 AM AEST"
+  }
+}
