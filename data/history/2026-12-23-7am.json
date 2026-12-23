@@ -1,0 +1,245 @@
+{
+  "us_markets": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "price": 7318.07,
+      "change": -31.09,
+      "change_pct": -0.42,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24745.98,
+      "change": -271.3,
+      "change_pct": -1.08,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones",
+      "price": 49781.23,
+      "change": -18.6,
+      "change_pct": -0.04,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "price": 17.35,
+      "change": 0.35,
+      "change_pct": 2.06,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10yr Yield",
+      "price": 5.01,
+      "change": -0.0,
+      "change_pct": -0.0,
+      "trend_5d": "up"
+    }
+  ],
+  "asia_markets": [
+    {
+      "ticker": "^N225",
+      "name": "Nikkei 225",
+      "price": 61438.76,
+      "change": 956.41,
+      "change_pct": 1.58,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^HSI",
+      "name": "Hang Seng",
+      "price": 22214.8,
+      "change": 208.16,
+      "change_pct": 0.95,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "Shanghai Composite",
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^KS11",
+      "name": "KOSPI",
+      "price": 5290.34,
+      "change": 139.86,
+      "change_pct": 2.72,
+      "trend_5d": "flat"
+    }
+  ],
+  "commodities": [
+    {
+      "ticker": "GC=F",
+      "name": "Gold",
+      "price": 3620.6,
+      "change_pct": -0.42
+    },
+    {
+      "ticker": "BZ=F",
+      "name": "Brent Crude",
+      "price": 91.35,
+      "change_pct": 0.82
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude",
+      "price": 84.31,
+      "change_pct": 2.89
+    }
+  ],
+  "asx200": {
+    "level": 8979.5,
+    "change_pct": 1.17
+  },
+  "fx": [
+    {
+      "ticker": "AUDUSD=X",
+      "name": "AUD/USD",
+      "current_rate": 0.6506,
+      "change_pct": 0.1919
+    },
+    {
+      "ticker": "NZDUSD=X",
+      "name": "NZD/USD",
+      "current_rate": 0.5391,
+      "change_pct": 0.3375
+    },
+    {
+      "ticker": "AUDNZD=X",
+      "name": "AUD/NZD",
+      "current_rate": 1.2068,
+      "change_pct": -0.1514
+    }
+  ],
+  "world_news": [
+    {
+      "headline": "NBA set for expansion with new Las Vegas team",
+      "summary": "The NBA has agreed to a 31st franchise to be set up in Las Vegas, with a 32nd team possible in Seattle.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "ABC Australia"
+      ]
+    },
+    {
+      "headline": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "\u2018A win for patients\u2019: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
+      "summary": "<p>Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Tens of thousands of women are closer to accessing cheaper medication to manage a type of pregnancy loss known as a missed miscarriage.</p><p>The Pharmaceutical Benefits Advisory Committee recommended at its November meeting that MS-2 Step, a combination of mifepristone and misoprostol, be subsidised under the PBS.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+      "summary": "<p>US president welcomes new leader to Mar-a-Lago, with private discussions likely to include ensuring Iran does not acquire nuclear weapon</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates\">US politics: live updates</a></p></li></ul><p>Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza and violence in the West Bank.</p><p>The US president has spoken positively about Eisenkot and indicated he is not ready to back <a href=\"https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests\">Netanyahu\u2019s protest campaign</a> meant to weaken the new government, while looking to maintain pressure on Iran and reduce regional tensions.</p> <a href=\"https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+      "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Cool change brings some relief as Australia\u2019s Christmas Day weather forecast comes into focus",
+      "summary": "<p>Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Substantial rain and a cool change overnight has helped firefighters battling grassfires in regional Victoria after heatwave temperatures and dangerous conditions sparked blazes across the south-east of Australia on Tuesday.</p><p>Two days of extreme temperatures spurred by a pocket of hot air peaked on Tuesday afternoon for South Australia, Victoria and Tasmania, with capitals hitting close to 40C.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "summary": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Durant 'heartbroken' after Nike split, reports LeBron James could be next",
+      "summary": "Houston Rockets forward Kevin Durant says he is shocked and heartbroken after Nike terminated their lifetime partnership, ending a relationship spanning nearly two decades.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "ABC Australia"
+      ]
+    },
+    {
+      "headline": "Crane falls onto six-storey apartment building in Istanbul",
+      "summary": "A construction crane toppled onto a six-storey apartment building in Istanbul\u2019s Silivri district.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    }
+  ],
+  "narrative": {
+    "us_narrative": "Market narrative unavailable.",
+    "asia_narrative": "Market narrative unavailable."
+  },
+  "meta": {
+    "briefing_type": "7am",
+    "generated_at": "2026-12-23T11:09:11.341937+11:00",
+    "date": "2026-12-23",
+    "display_date": "Wednesday 23 December 2026",
+    "display_time": "11:09 AM AEST"
+  }
+}
