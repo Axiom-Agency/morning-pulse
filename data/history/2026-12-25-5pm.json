@@ -1,0 +1,382 @@
+{
+  "us_markets": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "price": 7378.44,
+      "change": 60.37,
+      "change_pct": 0.82,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "price": 25028.96,
+      "change": 282.98,
+      "change_pct": 1.14,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones",
+      "price": 50106.46,
+      "change": 325.23,
+      "change_pct": 0.65,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "price": 15.56,
+      "change": -0.12,
+      "change_pct": -0.77,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10yr Yield",
+      "price": 5.03,
+      "change": 0.02,
+      "change_pct": 0.4,
+      "trend_5d": "up"
+    }
+  ],
+  "asx_deep_dive": {
+    "overview": "AI synthesis unavailable. Showing raw data.",
+    "asx200": {
+      "level": 9026.9,
+      "change_pct": 0.65
+    },
+    "sectors": [
+      {
+        "name": "Mining & Resources",
+        "change_pct": 1.88,
+        "summary": "AI synthesis unavailable",
+        "movers": [
+          {
+            "ticker": "FMG",
+            "name": "FMG.AX",
+            "price": 14.4,
+            "change_pct": 6.51,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "BHP",
+            "name": "BHP.AX",
+            "price": 58.66,
+            "change_pct": 1.47,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "RIO",
+            "name": "RIO.AX",
+            "price": 149.2,
+            "change_pct": 0.93,
+            "explanation": "No AI analysis available"
+          }
+        ]
+      },
+      {
+        "name": "Banks & Financials",
+        "change_pct": 0.71,
+        "summary": "AI synthesis unavailable",
+        "movers": [
+          {
+            "ticker": "ANZ",
+            "name": "ANZ.AX",
+            "price": 38.07,
+            "change_pct": 1.12,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "NAB",
+            "name": "NAB.AX",
+            "price": 35.87,
+            "change_pct": 1.04,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "WBC",
+            "name": "WBC.AX",
+            "price": 33.9,
+            "change_pct": 0.53,
+            "explanation": "No AI analysis available"
+          }
+        ]
+      },
+      {
+        "name": "Tech",
+        "change_pct": -0.47,
+        "summary": "AI synthesis unavailable",
+        "movers": [
+          {
+            "ticker": "REA",
+            "name": "REA.AX",
+            "price": 162.13,
+            "change_pct": -1.26,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "XRO",
+            "name": "XRO.AX",
+            "price": 82.38,
+            "change_pct": -0.84,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "WTC",
+            "name": "WTC.AX",
+            "price": 60.03,
+            "change_pct": -0.3,
+            "explanation": "No AI analysis available"
+          }
+        ]
+      },
+      {
+        "name": "Healthcare",
+        "change_pct": 0.37,
+        "summary": "AI synthesis unavailable",
+        "movers": [
+          {
+            "ticker": "PME",
+            "name": "PME.AX",
+            "price": 268.73,
+            "change_pct": 0.84,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "CSL",
+            "name": "CSL.AX",
+            "price": 199.85,
+            "change_pct": 0.38,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "RMD",
+            "name": "RMD.AX",
+            "price": 37.15,
+            "change_pct": 0.3,
+            "explanation": "No AI analysis available"
+          }
+        ]
+      },
+      {
+        "name": "Energy",
+        "change_pct": 0.03,
+        "summary": "AI synthesis unavailable",
+        "movers": [
+          {
+            "ticker": "AGL",
+            "name": "AGL.AX",
+            "price": 9.39,
+            "change_pct": 0.75,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "WDS",
+            "name": "WDS.AX",
+            "price": 33.09,
+            "change_pct": -0.6,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "STO",
+            "name": "STO.AX",
+            "price": 9.59,
+            "change_pct": -0.21,
+            "explanation": "No AI analysis available"
+          }
+        ]
+      },
+      {
+        "name": "REITs / Property",
+        "change_pct": 0.81,
+        "summary": "AI synthesis unavailable",
+        "movers": [
+          {
+            "ticker": "CHC",
+            "name": "CHC.AX",
+            "price": 21.14,
+            "change_pct": 1.44,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "GMG",
+            "name": "GMG.AX",
+            "price": 29.41,
+            "change_pct": 1.27,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "SCG",
+            "name": "SCG.AX",
+            "price": 3.64,
+            "change_pct": 1.11,
+            "explanation": "No AI analysis available"
+          }
+        ]
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "ticker": "AMC",
+      "name": "Amcor",
+      "price": 63.26,
+      "change_pct": 0.22,
+      "volume_vs_avg": 0.25,
+      "week52_high": 68.71,
+      "week52_low": 49.12,
+      "news_digest": "AI synthesis unavailable",
+      "has_announcement": false
+    },
+    {
+      "ticker": "IHVV",
+      "name": "iShares S&P500 ETF",
+      "price": 64.74,
+      "change_pct": 1.11,
+      "volume_vs_avg": 1.04,
+      "week52_high": 68.68,
+      "week52_low": 55.76,
+      "news_digest": "AI synthesis unavailable",
+      "has_announcement": false
+    },
+    {
+      "ticker": "JHX",
+      "name": "James Hardie",
+      "price": 37.13,
+      "change_pct": -0.32,
+      "volume_vs_avg": 0.55,
+      "week52_high": 43.85,
+      "week52_low": 26.02,
+      "news_digest": "AI synthesis unavailable",
+      "has_announcement": false
+    },
+    {
+      "ticker": "LTR",
+      "name": "Liontown Resources",
+      "price": 0.62,
+      "change_pct": 2.48,
+      "volume_vs_avg": 0.59,
+      "week52_high": 2.64,
+      "week52_low": 0.51,
+      "news_digest": "AI synthesis unavailable",
+      "has_announcement": false
+    },
+    {
+      "ticker": "MQG",
+      "name": "Macquarie Group",
+      "price": 233.87,
+      "change_pct": 0.46,
+      "volume_vs_avg": 0.32,
+      "week52_high": 263.8,
+      "week52_low": 185.79,
+      "news_digest": "AI synthesis unavailable",
+      "has_announcement": false
+    },
+    {
+      "ticker": "NIC",
+      "name": "Nickel Industries",
+      "price": 0.57,
+      "change_pct": 0.88,
+      "volume_vs_avg": 0.57,
+      "week52_high": 1.1,
+      "week52_low": 0.55,
+      "news_digest": "AI synthesis unavailable",
+      "has_announcement": false
+    },
+    {
+      "ticker": "PLS",
+      "name": "Pilbara Minerals",
+      "price": 2.84,
+      "change_pct": 0.71,
+      "volume_vs_avg": 0.26,
+      "week52_high": 6.68,
+      "week52_low": 2.4,
+      "news_digest": "AI synthesis unavailable",
+      "has_announcement": false
+    },
+    {
+      "ticker": "QRE",
+      "name": "Qualitas Real Estate",
+      "price": 9.85,
+      "change_pct": 0.92,
+      "volume_vs_avg": 0.14,
+      "week52_high": 11.04,
+      "week52_low": 8.56,
+      "news_digest": "AI synthesis unavailable",
+      "has_announcement": false
+    },
+    {
+      "ticker": "TLS",
+      "name": "Telstra",
+      "price": 5.3,
+      "change_pct": 0.19,
+      "volume_vs_avg": 0.3,
+      "week52_high": 5.43,
+      "week52_low": 4.52,
+      "news_digest": "AI synthesis unavailable",
+      "has_announcement": false
+    },
+    {
+      "ticker": "WEB",
+      "name": "Webjet",
+      "price": 2.86,
+      "change_pct": -0.35,
+      "volume_vs_avg": 0.17,
+      "week52_high": 4.94,
+      "week52_low": 2.23,
+      "news_digest": "AI synthesis unavailable",
+      "has_announcement": false
+    },
+    {
+      "ticker": "WOW",
+      "name": "Woolworths",
+      "price": 36.6,
+      "change_pct": 0.3,
+      "volume_vs_avg": 0.4,
+      "week52_high": 42.69,
+      "week52_low": 28.12,
+      "news_digest": "AI synthesis unavailable",
+      "has_announcement": false
+    },
+    {
+      "ticker": "WQG",
+      "name": "WCM Quality Global Growth",
+      "price": 2.05,
+      "change_pct": -0.97,
+      "volume_vs_avg": 0.2,
+      "week52_high": 2.14,
+      "week52_low": 1.57,
+      "news_digest": "AI synthesis unavailable",
+      "has_announcement": false
+    }
+  ],
+  "fx": [
+    {
+      "ticker": "AUDUSD=X",
+      "name": "AUD/USD",
+      "current_rate": 0.6519,
+      "change_pct": 0.2157
+    },
+    {
+      "ticker": "NZDUSD=X",
+      "name": "NZD/USD",
+      "current_rate": 0.5389,
+      "change_pct": -0.0119
+    },
+    {
+      "ticker": "AUDNZD=X",
+      "name": "AUD/NZD",
+      "current_rate": 1.2095,
+      "change_pct": 0.2113
+    }
+  ],
+  "meta": {
+    "briefing_type": "5pm",
+    "generated_at": "2026-12-25T00:22:52.835343+11:00",
+    "date": "2026-12-25",
+    "display_date": "Friday 25 December 2026",
+    "display_time": "12:22 AM AEST"
+  }
+}
