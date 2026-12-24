@@ -1,0 +1,245 @@
+{
+  "us_markets": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "price": 25187.15,
+      "change": 158.19,
+      "change_pct": 0.63,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones",
+      "price": 50539.15,
+      "change": 432.69,
+      "change_pct": 0.86,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "price": 14.82,
+      "change": -0.86,
+      "change_pct": -5.48,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10yr Yield",
+      "price": 5.03,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "trend_5d": "up"
+    }
+  ],
+  "asia_markets": [
+    {
+      "ticker": "^N225",
+      "name": "Nikkei 225",
+      "price": 60196.63,
+      "change": -816.97,
+      "change_pct": -1.34,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^HSI",
+      "name": "Hang Seng",
+      "price": 22593.49,
+      "change": 362.81,
+      "change_pct": 1.63,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "Shanghai Composite",
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^KS11",
+      "name": "KOSPI",
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
+    }
+  ],
+  "commodities": [
+    {
+      "ticker": "GC=F",
+      "name": "Gold",
+      "price": 3646.7,
+      "change_pct": 0.78
+    },
+    {
+      "ticker": "BZ=F",
+      "name": "Brent Crude",
+      "price": 88.22,
+      "change_pct": -2.68
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude",
+      "price": 80.93,
+      "change_pct": -0.44
+    }
+  ],
+  "asx200": {
+    "level": 9026.9,
+    "change_pct": 0.65
+  },
+  "fx": [
+    {
+      "ticker": "AUDUSD=X",
+      "name": "AUD/USD",
+      "current_rate": 0.6518,
+      "change_pct": 0.1961
+    },
+    {
+      "ticker": "NZDUSD=X",
+      "name": "NZD/USD",
+      "current_rate": 0.5393,
+      "change_pct": 0.0475
+    },
+    {
+      "ticker": "AUDNZD=X",
+      "name": "AUD/NZD",
+      "current_rate": 1.2078,
+      "change_pct": 0.0737
+    }
+  ],
+  "world_news": [
+    {
+      "headline": "Australian mainland set for first white Christmas in 20 years",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Christmas Day warnings issued to avoid dangerous surf on NSW beaches amid windy, wet weather",
+      "summary": "<p>Damaging winds, dangerous surf conditions and abnormally high tides dampen  festivities in Australia\u2019s south-east, including Sydney</p><p>Australians have woken to heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions.</p><p>While many on the east coast have shivered through a wet \u2013 if not white \u2013 Christmas morning, in Western Australia the day is likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Cummins and Hazlewood return for Boxing Day Test",
+      "summary": "Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "ABC Australia"
+      ]
+    },
+    {
+      "headline": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "What\u2019s behind the $1 trillion US holiday shopping spree?",
+      "summary": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "The UN\u2019s blue helmets: Who risks their lives to keep the peace?",
+      "summary": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+      "summary": "Palestinians mark a muted Christmas Eve under occupation.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    }
+  ],
+  "narrative": {
+    "us_narrative": "Market narrative unavailable.",
+    "asia_narrative": "Market narrative unavailable."
+  },
+  "meta": {
+    "briefing_type": "7am",
+    "generated_at": "2026-12-25T10:53:58.448902+11:00",
+    "date": "2026-12-25",
+    "display_date": "Friday 25 December 2026",
+    "display_time": "10:53 AM AEST"
+  }
+}
