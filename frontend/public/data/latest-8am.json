@@ -30,7 +30,7 @@
       "price": 14.82,
       "change": -0.86,
       "change_pct": -5.48,
-      "trend_5d": "down"
+      "trend_5d": "flat"
     },
     {
       "ticker": "^TNX",
@@ -45,34 +45,34 @@
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 60517.58,
-      "change": 320.95,
-      "change_pct": 0.53,
-      "trend_5d": "flat"
+      "price": 60068.22,
+      "change": -176.82,
+      "change_pct": -0.29,
+      "trend_5d": "down"
     },
     {
       "ticker": "^HSI",
       "name": "Hang Seng",
-      "price": 22593.49,
-      "change": 362.81,
-      "change_pct": 1.63,
-      "trend_5d": "flat"
+      "price": 22697.41,
+      "change": 103.92,
+      "change_pct": 0.46,
+      "trend_5d": "up"
     },
     {
       "ticker": "000001.SS",
       "name": "Shanghai Composite",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "trend_5d": "flat"
+      "price": 3557.74,
+      "change": -25.98,
+      "change_pct": -0.72,
+      "trend_5d": "down"
     },
     {
       "ticker": "^KS11",
       "name": "KOSPI",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "trend_5d": "flat"
+      "price": 5185.6,
+      "change": -60.83,
+      "change_pct": -1.16,
+      "trend_5d": "down"
     }
   ],
   "crypto": [
@@ -80,22 +80,10 @@
       "coin_id": "bitcoin",
       "name": "Bitcoin",
       "symbol": "BTC",
-      "current_price": 75724,
-      "change_24h_pct": 4.69,
-      "yoy_change_pct": -41.68,
+      "current_price": 75392,
+      "change_24h_pct": -0.26,
+      "yoy_change_pct": -42.53,
       "history": [
-        {
-          "date": "2025-12-26",
-          "price": 129807.44
-        },
-        {
-          "date": "2025-12-27",
-          "price": 129973.28
-        },
-        {
-          "date": "2025-12-28",
-          "price": 130846.39
-        },
         {
           "date": "2025-12-29",
           "price": 131261.67
@@ -1545,8 +1533,20 @@
           "price": 75470.49
         },
         {
-          "date": "2026-12-25",
-          "price": 75707.84
+          "date": "2026-12-26",
+          "price": 76461.91
+        },
+        {
+          "date": "2026-12-27",
+          "price": 75560.4
+        },
+        {
+          "date": "2026-12-28",
+          "price": 75646.06
+        },
+        {
+          "date": "2026-12-28",
+          "price": 75434.55
         }
       ]
     },
@@ -1554,22 +1554,10 @@
       "coin_id": "ethereum",
       "name": "Ethereum",
       "symbol": "ETH",
-      "current_price": 2396.41,
-      "change_24h_pct": 2.17,
-      "yoy_change_pct": -44.53,
+      "current_price": 2416.08,
+      "change_24h_pct": -0.17,
+      "yoy_change_pct": -45.12,
       "history": [
-        {
-          "date": "2025-12-26",
-          "price": 4319.88
-        },
-        {
-          "date": "2025-12-27",
-          "price": 4356.81
-        },
-        {
-          "date": "2025-12-28",
-          "price": 4390.26
-        },
         {
           "date": "2025-12-29",
           "price": 4405.16
@@ -3019,8 +3007,20 @@
           "price": 2393.86
         },
         {
-          "date": "2026-12-25",
-          "price": 2396.41
+          "date": "2026-12-26",
+          "price": 2435.05
+        },
+        {
+          "date": "2026-12-27",
+          "price": 2418.42
+        },
+        {
+          "date": "2026-12-28",
+          "price": 2423.69
+        },
+        {
+          "date": "2026-12-28",
+          "price": 2417.44
         }
       ]
     }
@@ -3029,14 +3029,10 @@
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.6519,
-      "change_pct": 0.249,
-      "yoy_change_pct": -2.78,
+      "current_rate": 0.6515,
+      "change_pct": 0.1772,
+      "yoy_change_pct": -2.97,
       "history": [
-        {
-          "date": "2025-12-26",
-          "rate": 0.6706
-        },
         {
           "date": "2025-12-29",
           "rate": 0.6714
@@ -4070,22 +4066,18 @@
           "rate": 0.6503
         },
         {
-          "date": "2026-12-25",
-          "rate": 0.6519
+          "date": "2026-12-28",
+          "rate": 0.6515
         }
       ]
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.5391,
-      "change_pct": 0.2534,
-      "yoy_change_pct": -7.63,
+      "current_rate": 0.5388,
+      "change_pct": 0.1939,
+      "yoy_change_pct": -7.53,
       "history": [
-        {
-          "date": "2025-12-26",
-          "rate": 0.5836
-        },
         {
           "date": "2025-12-29",
           "rate": 0.5826
@@ -5119,22 +5111,18 @@
           "rate": 0.5377
         },
         {
-          "date": "2026-12-25",
-          "rate": 0.5391
+          "date": "2026-12-28",
+          "rate": 0.5388
         }
       ]
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.2068,
-      "change_pct": -0.2191,
-      "yoy_change_pct": 5.04,
+      "current_rate": 1.209,
+      "change_pct": -0.0306,
+      "yoy_change_pct": 4.92,
       "history": [
-        {
-          "date": "2025-12-26",
-          "rate": 1.1488
-        },
         {
           "date": "2025-12-29",
           "rate": 1.1524
@@ -6168,16 +6156,49 @@
           "rate": 1.2094
         },
         {
-          "date": "2026-12-25",
-          "rate": 1.2068
+          "date": "2026-12-28",
+          "rate": 1.209
         }
       ]
     }
   ],
   "world_news": [
     {
-      "headline": "\u2018People should stay well away\u2019: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-      "summary": "<p>Unseasonal conditions dampen festivities in Australia\u2019s south-east but WA is hot and dry with potential for extreme fire danger</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Australians have woken to heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions.</p><p>While many on the east coast have shivered through a wet \u2013 if not white \u2013 Christmas morning, in Western Australia the day is likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather\">Continue reading...</a>",
+      "headline": "How Trump\u2019s fuel embargo is devastating healthcare in Cuba",
+      "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Trump refuses to sign US Congress\u2019s effort to restrict chip sales to China",
+      "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US&#039;s relationship with China.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+      "summary": "Iran says it shot down a US drone and that two oil tankers have caught fire after hitting mines in the Strait of Hormuz.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Queensland tropical low downgraded and now \u2018unlikely\u2019 to form first cyclone of season",
+      "summary": "<p>Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly Wednesday</p><p>A tropical low is now \u201cunlikely\u201d to form into Australia\u2019s first cyclone of the season before crossing the Queensland coast on Monday, the Bureau of Meteorology says, but could still bring flash flooding alongside heavy rain and damaging wind.</p><p>Sarah Scully from the BoM said it was \u201cunlikely\u201d for the storm to reach tropical cyclone strength before reaching the coast \u201cbut it is still going to be very wet and windy\u201d.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6187,8 +6208,8 @@
       ]
     },
     {
-      "headline": "A Christmas message from the International Space Station",
-      "summary": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
+      "headline": "Deadly riots rock Bangladesh ahead of Sheikh Hasina\u2019s anticipated return",
+      "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6198,8 +6219,8 @@
       ]
     },
     {
-      "headline": "Trump says Rubio talks to Cuba \u2018a lot\u2019, calls island a \u2018failed nation\u2019",
-      "summary": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
+      "headline": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+      "summary": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6209,63 +6230,8 @@
       ]
     },
     {
-      "headline": "Iran war live: US says Iran \u2018lying\u2019 about tankers hitting mines in Hormuz",
-      "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Australian mainland set for first white Christmas in 20 years",
-      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "headline": "In call with Macron, Iranian president rejects cyberattack accusations",
-      "summary": "French president urges Tehran to stop &#039;hostile actions&#039; as Paris blames the IRGC for hacks on supermarket fridges.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Libya\u2019s eastern commander hands military command to son in succession move",
-      "summary": "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Christmas Eve storm bring flight chaos and flood warnings to US",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "BBC World"
-      ]
-    },
-    {
-      "headline": "Cummins and Hazlewood return for Boxing Day Test",
-      "summary": "Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.",
+      "headline": "Popovic departs as Socceroos coach",
+      "summary": "Tony Popovic will leave his role as Socceroos coach as he looks to \"pursue a new opportunity in club football\".",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6275,14 +6241,36 @@
       ]
     },
     {
-      "headline": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "headline": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+      "summary": "Kai Havertz opener cancelled out by Axel Disasi&#039;s dramatic equaliser as Premier League leaders and holders frustrated.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
-        "BBC World"
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Live: Murphy strikes as Black Caps battle for fluency on day three",
+      "summary": "Todd Murphy dismisses Rachin Ravindra after nightwatchman Michael Rae is run-out in the opening over of day three at the MCG. Follow live.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "ABC Australia"
+      ]
+    },
+    {
+      "headline": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+      "summary": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
       ]
     }
   ],
@@ -6604,9 +6592,9 @@
   "culture": [],
   "meta": {
     "briefing_type": "8am",
-    "generated_at": "2026-12-25T12:08:58.680630+11:00",
-    "date": "2026-12-25",
-    "display_date": "Friday 25 December 2026",
-    "display_time": "12:08 PM AEST"
+    "generated_at": "2026-12-28T11:45:13.660428+11:00",
+    "date": "2026-12-28",
+    "display_date": "Monday 28 December 2026",
+    "display_time": "11:45 AM AEST"
   }
 }
