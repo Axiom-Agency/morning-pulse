@@ -3,33 +3,33 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7430.93,
-      "change": 52.49,
-      "change_pct": 0.71,
+      "price": 7396.94,
+      "change": -33.99,
+      "change_pct": -0.46,
       "trend_5d": "up"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ",
-      "price": 25187.15,
-      "change": 158.19,
-      "change_pct": 0.63,
-      "trend_5d": "up"
+      "price": 24980.34,
+      "change": -206.81,
+      "change_pct": -0.82,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 50539.15,
-      "change": 432.69,
-      "change_pct": 0.86,
+      "price": 50444.18,
+      "change": -94.97,
+      "change_pct": -0.19,
       "trend_5d": "up"
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "price": 14.82,
-      "change": -0.86,
-      "change_pct": -5.48,
+      "price": 16.16,
+      "change": 1.34,
+      "change_pct": 9.04,
       "trend_5d": "flat"
     },
     {
@@ -356,27 +356,27 @@
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.6526,
-      "change_pct": 0.3472
+      "current_rate": 0.651,
+      "change_pct": 0.112
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.5399,
-      "change_pct": 0.4049
+      "current_rate": 0.538,
+      "change_pct": 0.0484
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.2081,
-      "change_pct": -0.1067
+      "current_rate": 1.2099,
+      "change_pct": 0.0397
     }
   ],
   "meta": {
     "briefing_type": "5pm",
-    "generated_at": "2026-12-27T23:46:09.832186+11:00",
-    "date": "2026-12-27",
-    "display_date": "Sunday 27 December 2026",
-    "display_time": "11:46 PM AEST"
+    "generated_at": "2026-12-29T02:44:37.400036+11:00",
+    "date": "2026-12-29",
+    "display_date": "Tuesday 29 December 2026",
+    "display_time": "02:44 AM AEST"
   }
 }
