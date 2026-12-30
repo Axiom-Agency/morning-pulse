@@ -3,41 +3,41 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7418.97,
-      "change": -11.96,
-      "change_pct": -0.16,
+      "price": 7393.4,
+      "change": -25.57,
+      "change_pct": -0.34,
       "trend_5d": "up"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ",
-      "price": 25090.63,
-      "change": -96.52,
-      "change_pct": -0.38,
+      "price": 24936.33,
+      "change": -154.3,
+      "change_pct": -0.61,
       "trend_5d": "up"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 50481.92,
-      "change": -57.23,
-      "change_pct": -0.11,
+      "price": 50455.94,
+      "change": -25.98,
+      "change_pct": -0.05,
       "trend_5d": "up"
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "price": 15.43,
-      "change": 0.61,
-      "change_pct": 4.12,
+      "price": 15.55,
+      "change": 0.12,
+      "change_pct": 0.78,
       "trend_5d": "flat"
     },
     {
       "ticker": "^TNX",
       "name": "US 10yr Yield",
-      "price": 5.04,
-      "change": 0.01,
-      "change_pct": 0.2,
+      "price": 5.06,
+      "change": 0.02,
+      "change_pct": 0.4,
       "trend_5d": "up"
     }
   ],
@@ -45,117 +45,84 @@
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 60565.61,
-      "change": 618.34,
-      "change_pct": 1.03,
-      "trend_5d": "up"
+      "price": 60915.99,
+      "change": 968.72,
+      "change_pct": 1.62,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^HSI",
       "name": "Hang Seng",
-      "price": 22626.63,
-      "change": 243.08,
-      "change_pct": 1.09,
-      "trend_5d": "up"
+      "price": 22383.55,
+      "change": -313.86,
+      "change_pct": -1.38,
+      "trend_5d": "flat"
     },
     {
       "ticker": "000001.SS",
       "name": "Shanghai Composite",
-      "price": 3553.95,
-      "change": 0.28,
-      "change_pct": 0.01,
-      "trend_5d": "down"
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^KS11",
       "name": "KOSPI",
-      "price": 5206.39,
-      "change": 67.3,
-      "change_pct": 1.31,
-      "trend_5d": "up"
+      "price": 5160.35,
+      "change": 21.26,
+      "change_pct": 0.41,
+      "trend_5d": "flat"
     }
   ],
   "commodities": [
     {
       "ticker": "GC=F",
       "name": "Gold",
-      "price": 3619.3,
-      "change_pct": -0.75
+      "price": 3557.0,
+      "change_pct": -1.28
     },
     {
       "ticker": "BZ=F",
       "name": "Brent Crude",
-      "price": 88.84,
-      "change_pct": -2.16
+      "price": 86.66,
+      "change_pct": -3.87
     },
     {
       "ticker": "CL=F",
       "name": "WTI Crude",
-      "price": 80.79,
-      "change_pct": -0.17
+      "price": 78.52,
+      "change_pct": -1.71
     }
   ],
   "asx200": {
-    "level": 9082.3,
-    "change_pct": 0.61
+    "level": 9044.7,
+    "change_pct": 0.2
   },
   "fx": [
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.6514,
-      "change_pct": 0.0599
+      "current_rate": 0.6497,
+      "change_pct": -0.2735
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.5381,
-      "change_pct": -0.1663
+      "current_rate": 0.5367,
+      "change_pct": -0.2861
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.2102,
-      "change_pct": 0.2087
+      "current_rate": 1.2105,
+      "change_pct": 0.0132
     }
   ],
   "world_news": [
     {
-      "headline": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-      "summary": "UN chief warns of &#039;devastating consequences&#039; if Sudan, Ethiopia and regional powers fail to end hostilities.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Eastern Libya\u2019s new military commander Saddam Haftar takes oath",
-      "summary": "Eastern Libya\u2019s new military commander Saddam Haftar takes oath",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "What does the US stand to gain from attacking Cuba?",
-      "summary": "Experts question Trump\u2019s security rationale, pointing instead to US political and economic interests in Cuba.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
-      "summary": "<ul><li><p>NSW police locate body of man believed to be 31-year-old player</p></li><li><p>AFL working with club and relevant authorities to support family</p></li><li><p><strong>Warning: </strong><em>This article contains references to an Indigenous Australian who has died</em></p></li></ul><p>A man\u2019s body has been found in the search for AFL player Jarman Impey, who had been missing following a boating accident on the Murray River.</p><p>Emergency services were called to the river at Torrumbarry, in Victoria\u2019s far north, at about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb\">Continue reading...</a>",
+      "headline": "Sydney swelters ahead of cool change as BoM forecasts chilly \u2018jacket\u2019 weather for many on New Year\u2019s Eve",
+      "summary": "<p>Bureau of Meteorology records 35C at Sydney\u2019s Observatory Hill weather station before 11am on Wednesday</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Temperatures were expected to soar past 40C in parts of New South Wales as firefighters prepared for high to extreme conditions, with no relief from \u201cbrutal\u201d heat in western Sydney until later in the afternoon.</p><p>It was hot in Sydney by mid-morning on Wednesday, with the Bureau of Meteorology recording 35C at the Observatory Hill weather station at 10.50am.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -165,8 +132,8 @@
       ]
     },
     {
-      "headline": "\u2018Loved by everyone\u2019: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
-      "summary": "<p>Dallas man Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by an out-of-control jetski at Altona beach</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A 66-year-old man who was killed alongside a 16-year-old girl by an out-of-control jetski at a Melbourne beach has been remembered as a humble and down-to-earth person.</p><p>In a video posted on social media, Islamic preacher Abu Hamza paid tribute to Walid Akoumi after news broke that the Dallas man and a Melton West girl, who is yet to be identified, were struck and killed by a jetski at Altona beach on Monday.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb\">Continue reading...</a>",
+      "headline": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+      "summary": "<p>Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena\u2019s Law</p><p>Philomena Lee, whose search for her son inspired an Oscar-nominated film, has died aged 93, her family said.</p><p>Lee was forced to give up her three-year-old child, Anthony, to Irish nuns in 1955, <a href=\"https://www.theguardian.com/lifeandstyle/2009/sep/19/catholic-church-sold-child\">who sold him to a wealthy American couple</a>.</p> <a href=\"https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -176,8 +143,52 @@
       ]
     },
     {
-      "headline": "Veteran ABC Sport broadcaster Jim Maxwell to retire from cricket commentary",
-      "summary": "Long-time ABC Sport broadcaster Jim Maxwell announces his retirement from the cricket commentary box, having called Test matches for the last 53 years.",
+      "headline": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "summary": "Border residents weigh security concerns against family ties and livelihoods.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Iran war live: Trump says Tehran \u2018desperate\u2019 for deal; Yemen fighting rages",
+      "summary": "US president says Iran &#039;holding out&#039; over Democratic &#039;retribution&#039; threats once the party takes Congress on January 3.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Astronauts complete spacewalk to repair ISS cooling system",
+      "summary": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Manchester City draw at Everton to stumble in Premier League title race",
+      "summary": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Hawks players gather at club HQ following death of Jarman Impey",
+      "summary": "Tributes are continuing to flow for Hawthorn AFL player Jarman Impey, with Tom Mitchell describing his ex-teammate as the \"most caring and encouraging person\".",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -187,8 +198,19 @@
       ]
     },
     {
-      "headline": "Southern Australia warned of \u2018catastrophic\u2019 bushfire risk",
-      "summary": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
+      "headline": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+      "summary": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -198,30 +220,8 @@
       ]
     },
     {
-      "headline": "US \u2018may go all the way\u2019, says Trump as world leaders condemn strikes on Cuba",
-      "summary": "<p>President refuses to rule out further action, signalling possible push to topple island\u2019s government</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates\">US attacks Cuba \u2013 live updates</a></p></li><li><p><a href=\"https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next\">Why has the US attacked Cuba?</a></p></li></ul><p><a href=\"https://www.theguardian.com/us-news/donaldtrump\">Donald Trump</a> has warned the US \u201cmay go all the way\u201d after Monday\u2019s <a href=\"https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next\">airstrikes</a> on <a href=\"https://www.theguardian.com/world/cuba\">Cuba</a>, signalling a possible push to topple the island\u2019s communist government despite furious global criticism of the US president\u2019s latest unilateral military action.</p><p>Although Trump had claimed that <a href=\"https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration\">the \u201cprecision strike\u201d</a>, launched in the early hours of Monday morning, had been intended to eliminate what he said was Cuba\u2019s \u201csignificant\u201d offensive drone and missile programme, he refused to rule out further action should diplomatic solutions fail.</p> <a href=\"https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
-      "summary": "<p>Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb\">Follow our Australia politics live blog for latest updates</a></p></li></ul><p>Victoria and South Australia are preparing for a day of catastrophic fire danger on Tuesday, as firefighting aircraft is deployed, national parks closed and transport services cancelled.</p><p>The catastrophic conditions were expected along the SA-Victoria border, including the Riverland, Murraylands and upper and lower south-east in SA and the Mallee, Wimmera and south-west regions in Victoria.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "Trump blames Cuba for funding Black Lives Matter protests",
-      "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+      "headline": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "summary": "South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -237,9 +237,9 @@
   },
   "meta": {
     "briefing_type": "7am",
-    "generated_at": "2026-12-29T13:45:14.969985+11:00",
-    "date": "2026-12-29",
-    "display_date": "Tuesday 29 December 2026",
-    "display_time": "01:45 PM AEST"
+    "generated_at": "2026-12-30T12:11:07.884791+11:00",
+    "date": "2026-12-30",
+    "display_date": "Wednesday 30 December 2026",
+    "display_time": "12:11 PM AEST"
   }
 }

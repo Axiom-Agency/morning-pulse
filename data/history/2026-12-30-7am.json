@@ -1,0 +1,245 @@
+{
+  "us_markets": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "price": 7393.4,
+      "change": -25.57,
+      "change_pct": -0.34,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24936.33,
+      "change": -154.3,
+      "change_pct": -0.61,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones",
+      "price": 50455.94,
+      "change": -25.98,
+      "change_pct": -0.05,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "price": 15.55,
+      "change": 0.12,
+      "change_pct": 0.78,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10yr Yield",
+      "price": 5.06,
+      "change": 0.02,
+      "change_pct": 0.4,
+      "trend_5d": "up"
+    }
+  ],
+  "asia_markets": [
+    {
+      "ticker": "^N225",
+      "name": "Nikkei 225",
+      "price": 60915.99,
+      "change": 968.72,
+      "change_pct": 1.62,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^HSI",
+      "name": "Hang Seng",
+      "price": 22383.55,
+      "change": -313.86,
+      "change_pct": -1.38,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "Shanghai Composite",
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^KS11",
+      "name": "KOSPI",
+      "price": 5160.35,
+      "change": 21.26,
+      "change_pct": 0.41,
+      "trend_5d": "flat"
+    }
+  ],
+  "commodities": [
+    {
+      "ticker": "GC=F",
+      "name": "Gold",
+      "price": 3557.0,
+      "change_pct": -1.28
+    },
+    {
+      "ticker": "BZ=F",
+      "name": "Brent Crude",
+      "price": 86.66,
+      "change_pct": -3.87
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude",
+      "price": 78.52,
+      "change_pct": -1.71
+    }
+  ],
+  "asx200": {
+    "level": 9044.7,
+    "change_pct": 0.2
+  },
+  "fx": [
+    {
+      "ticker": "AUDUSD=X",
+      "name": "AUD/USD",
+      "current_rate": 0.6497,
+      "change_pct": -0.2735
+    },
+    {
+      "ticker": "NZDUSD=X",
+      "name": "NZD/USD",
+      "current_rate": 0.5367,
+      "change_pct": -0.2861
+    },
+    {
+      "ticker": "AUDNZD=X",
+      "name": "AUD/NZD",
+      "current_rate": 1.2105,
+      "change_pct": 0.0132
+    }
+  ],
+  "world_news": [
+    {
+      "headline": "Sydney swelters ahead of cool change as BoM forecasts chilly \u2018jacket\u2019 weather for many on New Year\u2019s Eve",
+      "summary": "<p>Bureau of Meteorology records 35C at Sydney\u2019s Observatory Hill weather station before 11am on Wednesday</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Temperatures were expected to soar past 40C in parts of New South Wales as firefighters prepared for high to extreme conditions, with no relief from \u201cbrutal\u201d heat in western Sydney until later in the afternoon.</p><p>It was hot in Sydney by mid-morning on Wednesday, with the Bureau of Meteorology recording 35C at the Observatory Hill weather station at 10.50am.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+      "summary": "<p>Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena\u2019s Law</p><p>Philomena Lee, whose search for her son inspired an Oscar-nominated film, has died aged 93, her family said.</p><p>Lee was forced to give up her three-year-old child, Anthony, to Irish nuns in 1955, <a href=\"https://www.theguardian.com/lifeandstyle/2009/sep/19/catholic-church-sold-child\">who sold him to a wealthy American couple</a>.</p> <a href=\"https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "summary": "Border residents weigh security concerns against family ties and livelihoods.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Iran war live: Trump says Tehran \u2018desperate\u2019 for deal; Yemen fighting rages",
+      "summary": "US president says Iran &#039;holding out&#039; over Democratic &#039;retribution&#039; threats once the party takes Congress on January 3.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Astronauts complete spacewalk to repair ISS cooling system",
+      "summary": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Manchester City draw at Everton to stumble in Premier League title race",
+      "summary": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Hawks players gather at club HQ following death of Jarman Impey",
+      "summary": "Tributes are continuing to flow for Hawthorn AFL player Jarman Impey, with Tom Mitchell describing his ex-teammate as the \"most caring and encouraging person\".",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "ABC Australia"
+      ]
+    },
+    {
+      "headline": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+      "summary": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "summary": "South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    }
+  ],
+  "narrative": {
+    "us_narrative": "Market narrative unavailable.",
+    "asia_narrative": "Market narrative unavailable."
+  },
+  "meta": {
+    "briefing_type": "7am",
+    "generated_at": "2026-12-30T12:11:07.884791+11:00",
+    "date": "2026-12-30",
+    "display_date": "Wednesday 30 December 2026",
+    "display_time": "12:11 PM AEST"
+  }
+}
