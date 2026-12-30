@@ -3,41 +3,41 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7418.97,
-      "change": -11.96,
-      "change_pct": -0.16,
+      "price": 7393.4,
+      "change": -25.57,
+      "change_pct": -0.34,
       "trend_5d": "up"
     },
     {
       "ticker": "^IXIC",
       "name": "NASDAQ",
-      "price": 25090.63,
-      "change": -96.52,
-      "change_pct": -0.38,
+      "price": 24936.33,
+      "change": -154.3,
+      "change_pct": -0.61,
       "trend_5d": "up"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 50481.92,
-      "change": -57.23,
-      "change_pct": -0.11,
+      "price": 50455.94,
+      "change": -25.98,
+      "change_pct": -0.05,
       "trend_5d": "up"
     },
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "price": 15.43,
-      "change": 0.61,
-      "change_pct": 4.12,
+      "price": 15.55,
+      "change": 0.12,
+      "change_pct": 0.78,
       "trend_5d": "flat"
     },
     {
       "ticker": "^TNX",
       "name": "US 10yr Yield",
-      "price": 5.04,
-      "change": 0.01,
-      "change_pct": 0.2,
+      "price": 5.06,
+      "change": 0.02,
+      "change_pct": 0.4,
       "trend_5d": "up"
     }
   ],
@@ -45,34 +45,34 @@
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 60563.83,
-      "change": 616.56,
-      "change_pct": 1.03,
-      "trend_5d": "up"
+      "price": 61146.52,
+      "change": 1199.25,
+      "change_pct": 2.0,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^HSI",
       "name": "Hang Seng",
-      "price": 22621.04,
-      "change": 237.49,
-      "change_pct": 1.06,
-      "trend_5d": "up"
+      "price": 22482.25,
+      "change": 98.7,
+      "change_pct": 0.44,
+      "trend_5d": "flat"
     },
     {
       "ticker": "000001.SS",
       "name": "Shanghai Composite",
-      "price": 3566.91,
-      "change": 13.24,
-      "change_pct": 0.37,
-      "trend_5d": "down"
+      "price": 3558.43,
+      "change": 4.76,
+      "change_pct": 0.13,
+      "trend_5d": "flat"
     },
     {
       "ticker": "^KS11",
       "name": "KOSPI",
-      "price": 5218.02,
-      "change": 78.93,
-      "change_pct": 1.54,
-      "trend_5d": "up"
+      "price": 5154.81,
+      "change": 15.72,
+      "change_pct": 0.31,
+      "trend_5d": "flat"
     }
   ],
   "crypto": [
@@ -80,14 +80,10 @@
       "coin_id": "bitcoin",
       "name": "Bitcoin",
       "symbol": "BTC",
-      "current_price": 75143,
-      "change_24h_pct": 0.6,
-      "yoy_change_pct": -42.32,
+      "current_price": 74211,
+      "change_24h_pct": -1.31,
+      "yoy_change_pct": -43.95,
       "history": [
-        {
-          "date": "2025-12-30",
-          "price": 130155.93
-        },
         {
           "date": "2025-12-31",
           "price": 132476.22
@@ -1545,8 +1541,12 @@
           "price": 75199.49
         },
         {
-          "date": "2026-12-29",
-          "price": 75074.31
+          "date": "2026-12-30",
+          "price": 73963.68
+        },
+        {
+          "date": "2026-12-30",
+          "price": 74255.01
         }
       ]
     },
@@ -1554,14 +1554,10 @@
       "coin_id": "ethereum",
       "name": "Ethereum",
       "symbol": "ETH",
-      "current_price": 2422.62,
-      "change_24h_pct": 0.9,
-      "yoy_change_pct": -44.78,
+      "current_price": 2372.31,
+      "change_24h_pct": -1.78,
+      "yoy_change_pct": -46.65,
       "history": [
-        {
-          "date": "2025-12-30",
-          "price": 4382.14
-        },
         {
           "date": "2025-12-31",
           "price": 4449.64
@@ -3019,8 +3015,12 @@
           "price": 2415.32
         },
         {
-          "date": "2026-12-29",
-          "price": 2419.79
+          "date": "2026-12-30",
+          "price": 2365.78
+        },
+        {
+          "date": "2026-12-30",
+          "price": 2373.67
         }
       ]
     }
@@ -3029,14 +3029,10 @@
     {
       "ticker": "AUDUSD=X",
       "name": "AUD/USD",
-      "current_rate": 0.6506,
-      "change_pct": -0.0638,
-      "yoy_change_pct": -3.1,
+      "current_rate": 0.6504,
+      "change_pct": -0.1698,
+      "yoy_change_pct": -2.87,
       "history": [
-        {
-          "date": "2025-12-29",
-          "rate": 0.6714
-        },
         {
           "date": "2025-12-30",
           "rate": 0.6696
@@ -4071,21 +4067,21 @@
         },
         {
           "date": "2026-12-29",
-          "rate": 0.6506
+          "rate": 0.6515
+        },
+        {
+          "date": "2026-12-30",
+          "rate": 0.6504
         }
       ]
     },
     {
       "ticker": "NZDUSD=X",
       "name": "NZD/USD",
-      "current_rate": 0.5371,
-      "change_pct": -0.3486,
-      "yoy_change_pct": -7.8,
+      "current_rate": 0.537,
+      "change_pct": -0.2272,
+      "yoy_change_pct": -7.55,
       "history": [
-        {
-          "date": "2025-12-29",
-          "rate": 0.5826
-        },
         {
           "date": "2025-12-30",
           "rate": 0.5809
@@ -5120,21 +5116,21 @@
         },
         {
           "date": "2026-12-29",
-          "rate": 0.5371
+          "rate": 0.5382
+        },
+        {
+          "date": "2026-12-30",
+          "rate": 0.537
         }
       ]
     },
     {
       "ticker": "AUDNZD=X",
       "name": "AUD/NZD",
-      "current_rate": 1.2111,
-      "change_pct": 0.2774,
-      "yoy_change_pct": 5.09,
+      "current_rate": 1.2109,
+      "change_pct": 0.0446,
+      "yoy_change_pct": 5.06,
       "history": [
-        {
-          "date": "2025-12-29",
-          "rate": 1.1524
-        },
         {
           "date": "2025-12-30",
           "rate": 1.1526
@@ -6169,37 +6165,19 @@
         },
         {
           "date": "2026-12-29",
-          "rate": 1.2111
+          "rate": 1.2104
+        },
+        {
+          "date": "2026-12-30",
+          "rate": 1.2109
         }
       ]
     }
   ],
   "world_news": [
     {
-      "headline": "At least two dead, several missing in western Germany building collapse",
-      "summary": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Rising star Gibson just getting started after breakout year",
-      "summary": "Australian Talia Gibson rockets to number 36 in the world by the end of 2026 and the young gun is just getting started.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "ABC Australia"
-      ]
-    },
-    {
-      "headline": "Why has the US struck Cuba and what do we know so far?",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "headline": "Cuba backlash puts distance between US and European allies",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6209,8 +6187,52 @@
       ]
     },
     {
-      "headline": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
-      "summary": "<p>Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state\u2019s south.</p><p>NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb\">Continue reading...</a>",
+      "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "summary": "UN Secretary General Ant\u00f3nio Guterres accused the US of breaching international law with the strike.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "US arrests businessman with alleged ties to Venezuela\u2019s Nicolas Maduro",
+      "summary": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro&#039;s tenure.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "The end of the world? Why some experts are worried - and others aren't",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Sydney swelters ahead of cool change as BoM forecasts chilly \u2018jacket\u2019 weather for many on New Year\u2019s Eve",
+      "summary": "<p>Bureau of Meteorology records 35C at Sydney\u2019s Observatory Hill weather station before 11am on Wednesday</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Temperatures are expected to soar past 40C in parts of New South Wales as firefighters prepare for high to extreme conditions, with no relief from \u201cbrutal\u201d heat in western Sydney until later in the afternoon.</p><p>It was hot in Sydney by mid-morning on Wednesday, with the Bureau of Meteorology recording 35C at the Observatory Hill weather station at 10.50am.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve\">Continue reading...</a>",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6220,8 +6242,8 @@
       ]
     },
     {
-      "headline": "Asia\u2019s stock markets climb, shrugging off US strikes on Cuba",
-      "summary": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
+      "headline": "Muslims in German town to lose prayer space after AfD resolution",
+      "summary": "Velten&#039;s Muslim and Christian leaders criticise the town council&#039;s decision to drop the group&#039;s prayer lease.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6231,8 +6253,19 @@
       ]
     },
     {
-      "headline": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-      "summary": "UN chief warns of &#039;devastating consequences&#039; if Sudan, Ethiopia and regional powers fail to end hostilities.",
+      "headline": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "\u2018Keeps hope alive\u2019: A year of seeking accountability for US foreign policy",
+      "summary": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
@@ -6242,47 +6275,14 @@
       ]
     },
     {
-      "headline": "Eastern Libya\u2019s new military commander Saddam Haftar takes oath",
-      "summary": "Eastern Libya\u2019s new military commander Saddam Haftar takes oath",
+      "headline": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "summary": "Border residents weigh security concerns against family ties and livelihoods.",
       "severity": "medium",
       "region": "Global",
       "aus_impact": false,
       "aus_impact_note": "",
       "sources": [
         "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "What does the US stand to gain from attacking Cuba?",
-      "summary": "Experts question Trump\u2019s security rationale, pointing instead to US political and economic interests in Cuba.",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "Al Jazeera"
-      ]
-    },
-    {
-      "headline": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
-      "summary": "<ul><li><p>NSW police locate body of man believed to be 31-year-old player</p></li><li><p>AFL working with club and relevant authorities to support family</p></li><li><p><strong>Warning: </strong><em>This article contains references to an Indigenous Australian believed to have died</em></p></li></ul><p>A man\u2019s body has been found in the search for AFL player Jarman Impey, who had been missing following a boating accident on the Murray River.</p><p>Emergency services were called to the river at Torrumbarry, in Victoria\u2019s far north, at about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "headline": "\u2018Loved by everyone\u2019: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
-      "summary": "<p>Dallas man Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by an out-of-control jetski at Altona beach</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A 66-year-old man who was killed alongside a 16-year-old girl by an out-of-control jetski at a Melbourne beach has been remembered as a humble and down-to-earth person.</p><p>In a video posted on social media, Islamic preacher Abu Hamza paid tribute to Walid Akoumi after news broke that the Dallas man and a Melton West girl, who is yet to be identified, were struck and killed by a jetski at Altona beach on Monday.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb\">Continue reading...</a>",
-      "severity": "medium",
-      "region": "Global",
-      "aus_impact": false,
-      "aus_impact_note": "",
-      "sources": [
-        "The Guardian"
       ]
     }
   ],
@@ -6293,118 +6293,118 @@
   "asx_deep_dive": {
     "overview": "AI synthesis unavailable. Showing raw data.",
     "asx200": {
-      "level": 9081.1,
-      "change_pct": 0.6
+      "level": 9054.9,
+      "change_pct": 0.31
     },
     "sectors": [
       {
         "name": "Mining & Resources",
-        "change_pct": -0.61,
+        "change_pct": -0.64,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
             "ticker": "FMG",
             "name": "FMG.AX",
-            "price": 14.05,
-            "change_pct": -2.43,
+            "price": 13.7,
+            "change_pct": -1.58,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "RIO",
-            "name": "RIO.AX",
-            "price": 147.41,
-            "change_pct": -1.2,
+            "ticker": "MIN",
+            "name": "MIN.AX",
+            "price": 44.06,
+            "change_pct": -0.5,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "S32",
-            "name": "S32.AX",
-            "price": 4.75,
-            "change_pct": 0.85,
+            "ticker": "BHP",
+            "name": "BHP.AX",
+            "price": 58.14,
+            "change_pct": -0.48,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Banks & Financials",
-        "change_pct": 0.73,
+        "change_pct": -0.26,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "CBA",
-            "name": "CBA.AX",
-            "price": 163.14,
-            "change_pct": 1.27,
+            "ticker": "WBC",
+            "name": "WBC.AX",
+            "price": 33.99,
+            "change_pct": -0.67,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "ANZ",
+            "name": "ANZ.AX",
+            "price": 38.04,
+            "change_pct": -0.29,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "MQG",
             "name": "MQG.AX",
-            "price": 236.18,
-            "change_pct": 0.99,
-            "explanation": "No AI analysis available"
-          },
-          {
-            "ticker": "WBC",
-            "name": "WBC.AX",
-            "price": 34.09,
-            "change_pct": 0.56,
+            "price": 235.68,
+            "change_pct": -0.29,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Tech",
-        "change_pct": 1.8,
+        "change_pct": 0.4,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "TNE",
-            "name": "TNE.AX",
-            "price": 32.94,
-            "change_pct": 3.0,
-            "explanation": "No AI analysis available"
-          },
-          {
-            "ticker": "XRO",
-            "name": "XRO.AX",
-            "price": 84.42,
-            "change_pct": 2.48,
+            "ticker": "CPU",
+            "name": "CPU.AX",
+            "price": 51.71,
+            "change_pct": 0.76,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "WTC",
             "name": "WTC.AX",
-            "price": 60.92,
-            "change_pct": 1.48,
+            "price": 61.28,
+            "change_pct": 0.69,
+            "explanation": "No AI analysis available"
+          },
+          {
+            "ticker": "TNE",
+            "name": "TNE.AX",
+            "price": 33.05,
+            "change_pct": 0.49,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "Healthcare",
-        "change_pct": 0.49,
+        "change_pct": 0.01,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "PME",
-            "name": "PME.AX",
-            "price": 271.35,
-            "change_pct": 0.97,
+            "ticker": "RMD",
+            "name": "RMD.AX",
+            "price": 36.89,
+            "change_pct": -0.94,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "CSL",
             "name": "CSL.AX",
-            "price": 201.75,
-            "change_pct": 0.95,
+            "price": 203.0,
+            "change_pct": 0.53,
             "explanation": "No AI analysis available"
           },
           {
-            "ticker": "COH",
-            "name": "COH.AX",
-            "price": 164.95,
-            "change_pct": 0.29,
+            "ticker": "PME",
+            "name": "PME.AX",
+            "price": 271.96,
+            "change_pct": 0.36,
             "explanation": "No AI analysis available"
           }
         ]
@@ -6415,52 +6415,52 @@
         "summary": "AI synthesis unavailable",
         "movers": [
           {
-            "ticker": "AGL",
-            "name": "AGL.AX",
-            "price": 9.51,
-            "change_pct": 1.28,
+            "ticker": "WDS",
+            "name": "WDS.AX",
+            "price": 33.81,
+            "change_pct": 1.32,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "ORG",
             "name": "ORG.AX",
-            "price": 12.55,
-            "change_pct": 0.8,
+            "price": 12.66,
+            "change_pct": 1.04,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "STO",
             "name": "STO.AX",
-            "price": 9.65,
-            "change_pct": 0.63,
+            "price": 9.77,
+            "change_pct": 1.03,
             "explanation": "No AI analysis available"
           }
         ]
       },
       {
         "name": "REITs / Property",
-        "change_pct": 0.6,
+        "change_pct": -0.89,
         "summary": "AI synthesis unavailable",
         "movers": [
           {
+            "ticker": "CHC",
+            "name": "CHC.AX",
+            "price": 20.5,
+            "change_pct": -1.33,
+            "explanation": "No AI analysis available"
+          },
+          {
             "ticker": "GPT",
             "name": "GPT.AX",
-            "price": 5.01,
-            "change_pct": 1.21,
+            "price": 4.86,
+            "change_pct": -1.17,
             "explanation": "No AI analysis available"
           },
           {
             "ticker": "GMG",
             "name": "GMG.AX",
-            "price": 29.74,
-            "change_pct": 1.12,
-            "explanation": "No AI analysis available"
-          },
-          {
-            "ticker": "SCG",
-            "name": "SCG.AX",
-            "price": 3.66,
-            "change_pct": 0.55,
+            "price": 29.31,
+            "change_pct": -0.85,
             "explanation": "No AI analysis available"
           }
         ]
@@ -6471,9 +6471,9 @@
     {
       "ticker": "AMC",
       "name": "Amcor",
-      "price": 63.43,
-      "change_pct": 0.27,
-      "volume_vs_avg": 0.14,
+      "price": 63.53,
+      "change_pct": 0.11,
+      "volume_vs_avg": 0.09,
       "week52_high": 68.71,
       "week52_low": 49.12,
       "news_digest": "AI synthesis unavailable",
@@ -6482,9 +6482,9 @@
     {
       "ticker": "IHVV",
       "name": "iShares S&P500 ETF",
-      "price": 65.0,
-      "change_pct": 0.4,
-      "volume_vs_avg": 0.22,
+      "price": 64.81,
+      "change_pct": -0.35,
+      "volume_vs_avg": 0.08,
       "week52_high": 68.68,
       "week52_low": 55.76,
       "news_digest": "AI synthesis unavailable",
@@ -6493,9 +6493,9 @@
     {
       "ticker": "JHX",
       "name": "James Hardie",
-      "price": 37.42,
-      "change_pct": 0.78,
-      "volume_vs_avg": 0.25,
+      "price": 37.21,
+      "change_pct": -0.45,
+      "volume_vs_avg": 0.09,
       "week52_high": 43.85,
       "week52_low": 26.02,
       "news_digest": "AI synthesis unavailable",
@@ -6504,9 +6504,9 @@
     {
       "ticker": "LTR",
       "name": "Liontown Resources",
-      "price": 0.59,
-      "change_pct": -4.84,
-      "volume_vs_avg": 0.83,
+      "price": 0.58,
+      "change_pct": 0.0,
+      "volume_vs_avg": 0.37,
       "week52_high": 2.64,
       "week52_low": 0.51,
       "news_digest": "AI synthesis unavailable",
@@ -6515,9 +6515,9 @@
     {
       "ticker": "MQG",
       "name": "Macquarie Group",
-      "price": 236.18,
-      "change_pct": 0.99,
-      "volume_vs_avg": 0.5,
+      "price": 235.66,
+      "change_pct": -0.3,
+      "volume_vs_avg": 0.09,
       "week52_high": 263.8,
       "week52_low": 185.79,
       "news_digest": "AI synthesis unavailable",
@@ -6526,20 +6526,20 @@
     {
       "ticker": "NIC",
       "name": "Nickel Industries",
-      "price": 0.55,
-      "change_pct": -3.51,
-      "volume_vs_avg": 0.54,
+      "price": 0.54,
+      "change_pct": -0.92,
+      "volume_vs_avg": 0.19,
       "week52_high": 1.1,
-      "week52_low": 0.55,
+      "week52_low": 0.54,
       "news_digest": "AI synthesis unavailable",
       "has_announcement": false
     },
     {
       "ticker": "PLS",
       "name": "Pilbara Minerals",
-      "price": 2.78,
-      "change_pct": -2.11,
-      "volume_vs_avg": 0.28,
+      "price": 2.81,
+      "change_pct": 0.72,
+      "volume_vs_avg": 0.33,
       "week52_high": 6.68,
       "week52_low": 2.4,
       "news_digest": "AI synthesis unavailable",
@@ -6548,8 +6548,8 @@
     {
       "ticker": "QRE",
       "name": "Qualitas Real Estate",
-      "price": 9.86,
-      "change_pct": 0.1,
+      "price": 9.78,
+      "change_pct": -0.61,
       "volume_vs_avg": 0.06,
       "week52_high": 11.04,
       "week52_low": 8.56,
@@ -6559,9 +6559,9 @@
     {
       "ticker": "TLS",
       "name": "Telstra",
-      "price": 5.32,
-      "change_pct": 0.38,
-      "volume_vs_avg": 0.21,
+      "price": 5.36,
+      "change_pct": 0.94,
+      "volume_vs_avg": 0.15,
       "week52_high": 5.43,
       "week52_low": 4.52,
       "news_digest": "AI synthesis unavailable",
@@ -6570,9 +6570,9 @@
     {
       "ticker": "WEB",
       "name": "Webjet",
-      "price": 2.85,
-      "change_pct": -0.35,
-      "volume_vs_avg": 0.11,
+      "price": 2.75,
+      "change_pct": -2.48,
+      "volume_vs_avg": 0.07,
       "week52_high": 4.87,
       "week52_low": 2.23,
       "news_digest": "AI synthesis unavailable",
@@ -6581,9 +6581,9 @@
     {
       "ticker": "WOW",
       "name": "Woolworths",
-      "price": 37.1,
-      "change_pct": 1.37,
-      "volume_vs_avg": 0.23,
+      "price": 37.42,
+      "change_pct": 0.89,
+      "volume_vs_avg": 0.12,
       "week52_high": 42.69,
       "week52_low": 28.12,
       "news_digest": "AI synthesis unavailable",
@@ -6592,9 +6592,9 @@
     {
       "ticker": "WQG",
       "name": "WCM Quality Global Growth",
-      "price": 2.1,
-      "change_pct": 2.44,
-      "volume_vs_avg": 0.39,
+      "price": 2.09,
+      "change_pct": 0.0,
+      "volume_vs_avg": 0.0,
       "week52_high": 2.14,
       "week52_low": 1.57,
       "news_digest": "AI synthesis unavailable",
@@ -6604,9 +6604,9 @@
   "culture": [],
   "meta": {
     "briefing_type": "8am",
-    "generated_at": "2026-12-29T14:31:49.057366+11:00",
-    "date": "2026-12-29",
-    "display_date": "Tuesday 29 December 2026",
-    "display_time": "02:31 PM AEST"
+    "generated_at": "2026-12-30T12:49:01.594840+11:00",
+    "date": "2026-12-30",
+    "display_date": "Wednesday 30 December 2026",
+    "display_time": "12:49 PM AEST"
   }
 }
