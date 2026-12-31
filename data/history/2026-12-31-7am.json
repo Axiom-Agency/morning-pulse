@@ -1,0 +1,242 @@
+{
+  "us_markets": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "price": 7331.44,
+      "change": -61.96,
+      "change_pct": -0.84,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24729.82,
+      "change": -206.51,
+      "change_pct": -0.83,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones",
+      "price": 49962.51,
+      "change": -493.43,
+      "change_pct": -0.98,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "price": 16.82,
+      "change": 1.27,
+      "change_pct": 8.17,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10yr Yield",
+      "price": 5.06,
+      "change": -0.0,
+      "change_pct": -0.0,
+      "trend_5d": "up"
+    }
+  ],
+  "asia_markets": [
+    {
+      "ticker": "^N225",
+      "name": "Nikkei 225",
+      "price": 60755.81,
+      "change": 808.54,
+      "change_pct": 1.35,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^HSI",
+      "name": "Hang Seng",
+      "price": 22496.09,
+      "change": 112.54,
+      "change_pct": 0.5,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "Shanghai Composite",
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^KS11",
+      "name": "KOSPI",
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
+    }
+  ],
+  "commodities": [
+    {
+      "ticker": "GC=F",
+      "name": "Gold",
+      "error": "No data"
+    },
+    {
+      "ticker": "BZ=F",
+      "name": "Brent Crude",
+      "error": "No data"
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude",
+      "error": "No data"
+    }
+  ],
+  "asx200": {
+    "level": 9011.3,
+    "change_pct": -0.73
+  },
+  "fx": [
+    {
+      "ticker": "AUDUSD=X",
+      "name": "AUD/USD",
+      "current_rate": 0.6477,
+      "change_pct": -0.2801
+    },
+    {
+      "ticker": "NZDUSD=X",
+      "name": "NZD/USD",
+      "current_rate": 0.535,
+      "change_pct": -0.2242
+    },
+    {
+      "ticker": "AUDNZD=X",
+      "name": "AUD/NZD",
+      "current_rate": 1.2102,
+      "change_pct": -0.0826
+    }
+  ],
+  "world_news": [
+    {
+      "headline": "Organisers halt Rose Parade as California pummelled by relentless storm",
+      "summary": "It marked the first time the parade, a popular New Year's Day event with flower-covered floats, was cancelled due to weather in it's 137-year history.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+      "summary": "This is a breaking news story.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "California hit with record breaking storm, impacting millions",
+      "summary": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Why does Gadarif matter in Sudan\u2019s war?",
+      "summary": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Hong Kong lights up skies with its largest-ever drone show",
+      "summary": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "summary": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "summary": "Herzog tells Palestinian citizens of Israel that there is \u2018zero tolerance\u2019 for racism in any form.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "summary": "<p>Russian attacks came as Trump said call with Putin had left him with \u2018strong feeling\u2019 that Moscow wanted to end war</p><p>Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday.</p><p>The latest deadly Russian strikes were continuing even as the US president, Donald Trump, announced he had spoken to Vladimir Putin earlier on Wednesday and had come away with a \u201cthe strong feeling\u201d that Russia\u2019s president would like \u201cpeace\u201d.</p> <a href=\"https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "The 'quiet' Indian films that made a mark in 2026",
+      "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+      "summary": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings&#039;s dismissal late in the first half.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    }
+  ],
+  "narrative": {
+    "us_narrative": "Market narrative unavailable.",
+    "asia_narrative": "Market narrative unavailable."
+  },
+  "meta": {
+    "briefing_type": "7am",
+    "generated_at": "2026-12-31T11:52:53.473945+11:00",
+    "date": "2026-12-31",
+    "display_date": "Thursday 31 December 2026",
+    "display_time": "11:52 AM AEST"
+  }
+}
