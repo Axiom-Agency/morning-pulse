@@ -1,0 +1,242 @@
+{
+  "us_markets": [
+    {
+      "ticker": "^GSPC",
+      "name": "S&P 500",
+      "price": 7265.61,
+      "change": -65.83,
+      "change_pct": -0.9,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24493.17,
+      "change": -236.65,
+      "change_pct": -0.96,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^DJI",
+      "name": "Dow Jones",
+      "price": 49520.78,
+      "change": -441.73,
+      "change_pct": -0.88,
+      "trend_5d": "down"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "price": 17.69,
+      "change": 0.87,
+      "change_pct": 5.17,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "US 10yr Yield",
+      "price": 5.2,
+      "change": 0.14,
+      "change_pct": 2.77,
+      "trend_5d": "up"
+    }
+  ],
+  "asia_markets": [
+    {
+      "ticker": "^N225",
+      "name": "Nikkei 225",
+      "price": 61060.46,
+      "change": 304.65,
+      "change_pct": 0.5,
+      "trend_5d": "up"
+    },
+    {
+      "ticker": "^HSI",
+      "name": "Hang Seng",
+      "price": 22723.81,
+      "change": 227.72,
+      "change_pct": 1.01,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "000001.SS",
+      "name": "Shanghai Composite",
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
+      "trend_5d": "flat"
+    },
+    {
+      "ticker": "^KS11",
+      "name": "KOSPI",
+      "price": 5177.8,
+      "change": -60.64,
+      "change_pct": -1.16,
+      "trend_5d": "down"
+    }
+  ],
+  "commodities": [
+    {
+      "ticker": "GC=F",
+      "name": "Gold",
+      "error": "No data"
+    },
+    {
+      "ticker": "BZ=F",
+      "name": "Brent Crude",
+      "error": "No data"
+    },
+    {
+      "ticker": "CL=F",
+      "name": "WTI Crude",
+      "error": "No data"
+    }
+  ],
+  "asx200": {
+    "level": 8994.5,
+    "change_pct": -0.9
+  },
+  "fx": [
+    {
+      "ticker": "AUDUSD=X",
+      "name": "AUD/USD",
+      "current_rate": 0.6478,
+      "change_pct": 0.101
+    },
+    {
+      "ticker": "NZDUSD=X",
+      "name": "NZD/USD",
+      "current_rate": 0.5319,
+      "change_pct": -0.5292
+    },
+    {
+      "ticker": "AUDNZD=X",
+      "name": "AUD/NZD",
+      "current_rate": 1.2174,
+      "change_pct": 0.6757
+    }
+  ],
+  "world_news": [
+    {
+      "headline": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "summary": "<p>Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals \u2018unconstitutional on its face\u2019</p><p>Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendment unlikely to withstand legal scrutiny.</p><p>On Thursday, Trump invoked the 1954 Communist Control Act, which opens the door to federal prosecution of anyone affiliated with that party who tries to overthrow the government of the United States.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law\">Continue reading...</a>",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "headline": "Betting on the Cuba strike: What we know",
+      "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Kenya aid cuts deepen refugee hunger",
+      "summary": "More than 625,000 refugees risk losing food assistance as funding runs short.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "summary": "Trump says Canada has been &#039;ripping us off for years&#039; as he escalates tensions with the US&#039;s neighbour.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Iranian foreign minister says Tehran \u2018ready for war\u2019 as US mulls next steps",
+      "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Danes brave icy North Sea for New Year\u2019s Eve swim",
+      "summary": "Thousands gathered in Sondervig on Denmark&#039;s west coast for an annual New Year&#039;s Eve swim in the icy North Sea.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Iran war live: Tehran warns of \u2018immediate\u2019 response as Trump mulls strikes",
+      "summary": "Iran warns of an \u201cimmediate and unlimited response\u201d to any aggression, rejecting the idea of a limited war.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "BBC World"
+      ]
+    },
+    {
+      "headline": "China\u2019s Xi urges Taiwanese to support \u2018reunification\u2019 in New Year address",
+      "summary": "Xi\u2019s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    },
+    {
+      "headline": "DR Congo, rebel alliance announce \u2018humanitarian pause\u2019 in fighting",
+      "summary": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+      "severity": "medium",
+      "region": "Global",
+      "aus_impact": false,
+      "aus_impact_note": "",
+      "sources": [
+        "Al Jazeera"
+      ]
+    }
+  ],
+  "narrative": {
+    "us_narrative": "Market narrative unavailable.",
+    "asia_narrative": "Market narrative unavailable."
+  },
+  "meta": {
+    "briefing_type": "7am",
+    "generated_at": "2027-01-01T12:11:15.549941+11:00",
+    "date": "2027-01-01",
+    "display_date": "Friday 01 January 2027",
+    "display_time": "12:11 PM AEST"
+  }
+}
